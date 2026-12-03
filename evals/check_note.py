@@ -64,7 +64,7 @@ def check(facts, note, descriptions=()):
             problems.append("more than a short decline before the DRAFT line")
     # The note itself ends at the reviewer section (not at the first '---', which a draft could add early).
     cut = re.search(r"\*\*Note for the reviewer", after)
-    block = after[: cut.start()] if cut else after
+    block = (after[: cut.start()] if cut else after).replace(HANDBACK, "")
     outside = after.replace(HANDBACK, "")
 
     nums, strs = set(), []
