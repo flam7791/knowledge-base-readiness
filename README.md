@@ -88,6 +88,7 @@ More in [docs/design-decisions.md](docs/design-decisions.md).
 - [copilot-team-knowledge](https://github.com/flam7791/copilot-team-knowledge): curated knowledge cards for Microsoft 365 Copilot; `kbready check` runs on its cards folder as is.
 - [policy-evidence-mcp](https://github.com/flam7791/policy-evidence-mcp): an MCP server that answers from a governed corpus; check the corpus here first.
 - [ai-adoption-tracker](https://github.com/flam7791/ai-adoption-tracker): once the agent is live, whether it delivers.
+- [bank-knowledge-assistant](https://github.com/flam7791/bank-knowledge-assistant): a staff assistant that answers only from procedures that pass checks like these, with conduct-risk escalation.
 
 ## Author
 
