@@ -1,0 +1,241 @@
+{
+  "meta": {
+    "tool": "kbready",
+    "version": "0.1.0",
+    "rules_version": "0.1.0",
+    "sample_data": true
+  },
+  "as_of": "2026-11-30",
+  "knowledge_base": {
+    "total": 5,
+    "ready": 5,
+    "fix": 0,
+    "not_usable": 0,
+    "ready_threshold": 90,
+    "by_rule": [],
+    "articles": [
+      {
+        "id": "KB0001",
+        "title": "Reset your password",
+        "category": "Access and accounts",
+        "owner": "Identity team lead",
+        "status": "ready",
+        "score": 100,
+        "failed": []
+      },
+      {
+        "id": "KB0003",
+        "title": "Move multi-factor sign-in to a new phone",
+        "category": "Access and accounts",
+        "owner": "Identity team lead",
+        "status": "ready",
+        "score": 100,
+        "failed": []
+      },
+      {
+        "id": "KB0007",
+        "title": "Connect a second monitor to a docking station",
+        "category": "Hardware",
+        "owner": "End-user computing lead",
+        "status": "ready",
+        "score": 100,
+        "failed": []
+      },
+      {
+        "id": "KB0008",
+        "title": "Add a network printer",
+        "category": "Hardware",
+        "owner": "End-user computing lead",
+        "status": "ready",
+        "score": 100,
+        "failed": []
+      },
+      {
+        "id": "KB0010",
+        "title": "Fix audio and video in Teams calls",
+        "category": "Software",
+        "owner": "Collaboration team",
+        "status": "ready",
+        "score": 100,
+        "failed": []
+      }
+    ]
+  },
+  "demand": {
+    "tickets": 1424,
+    "handle_hours": 291.0,
+    "linked_to_article": 421,
+    "coverage_pct": {
+      "ready": 100.0,
+      "not ready": 0.0,
+      "none": 0.0
+    },
+    "categories": [
+      {
+        "category": "Access and accounts",
+        "tickets": 879,
+        "handle_hours": 155.0,
+        "covered_ready_pct": 100.0,
+        "covered_not_ready_pct": 0.0,
+        "uncovered_pct": 0.0
+      },
+      {
+        "category": "Hardware",
+        "tickets": 358,
+        "handle_hours": 88.7,
+        "covered_ready_pct": 100.0,
+        "covered_not_ready_pct": 0.0,
+        "uncovered_pct": 0.0
+      },
+      {
+        "category": "Software",
+        "tickets": 187,
+        "handle_hours": 47.3,
+        "covered_ready_pct": 100.0,
+        "covered_not_ready_pct": 0.0,
+        "uncovered_pct": 0.0
+      }
+    ],
+    "gaps": [],
+    "fix_first": [],
+    "months_covered": 6.02
+  },
+  "business_case": {
+    "status": "estimate",
+    "label": "ESTIMATE from measured ticket demand and the assumptions below; nothing here is a measured saving.",
+    "currency": "EUR",
+    "measured": {
+      "tickets_in_file": 1424,
+      "months_covered": 6.02
+    },
+    "assumptions": {
+      "currency": "EUR",
+      "loaded_cost_per_agent_hour": 55.0,
+      "deflection_rate": {
+        "low": 0.1,
+        "base": 0.2,
+        "high": 0.3
+      },
+      "agent_cost_per_conversation": 0.06,
+      "conversations_per_deflected_ticket": 2.0,
+      "build_cost": 15000.0,
+      "hours_to_fix_article": 3.0,
+      "hours_to_write_article": 6.0,
+      "maintenance_hours_per_article_per_year": 2.0
+    },
+    "deflection_rate_meaning": "Share of tickets on a topic with a ready article that a knowledge agent resolves without a person handling them.",
+    "scopes": {
+      "as_is": {
+        "tickets_in_scope_per_year": 2839,
+        "handle_hours_in_scope_per_year": 580,
+        "articles_in_scope": 5,
+        "content_hours_one_off": 0.0,
+        "one_off_cost": 15000,
+        "maintenance_cost_per_year": 550,
+        "scenarios": {
+          "low": {
+            "deflection_rate_pct": 10.0,
+            "tickets_deflected_per_year": 284,
+            "hours_saved_per_year": 58,
+            "benefit_per_year": 3191,
+            "agent_run_cost_per_year": 34,
+            "net_first_year": -12394,
+            "payback_months": 69.1
+          },
+          "base": {
+            "deflection_rate_pct": 20.0,
+            "tickets_deflected_per_year": 568,
+            "hours_saved_per_year": 116,
+            "benefit_per_year": 6381,
+            "agent_run_cost_per_year": 68,
+            "net_first_year": -9237,
+            "payback_months": 31.2
+          },
+          "high": {
+            "deflection_rate_pct": 30.0,
+            "tickets_deflected_per_year": 852,
+            "hours_saved_per_year": 174,
+            "benefit_per_year": 9572,
+            "agent_run_cost_per_year": 102,
+            "net_first_year": -6081,
+            "payback_months": 20.2
+          }
+        }
+      },
+      "after_fixes": {
+        "tickets_in_scope_per_year": 2839,
+        "handle_hours_in_scope_per_year": 580,
+        "articles_in_scope": 5,
+        "content_hours_one_off": 0.0,
+        "one_off_cost": 15000,
+        "maintenance_cost_per_year": 550,
+        "scenarios": {
+          "low": {
+            "deflection_rate_pct": 10.0,
+            "tickets_deflected_per_year": 284,
+            "hours_saved_per_year": 58,
+            "benefit_per_year": 3191,
+            "agent_run_cost_per_year": 34,
+            "net_first_year": -12394,
+            "payback_months": 69.1
+          },
+          "base": {
+            "deflection_rate_pct": 20.0,
+            "tickets_deflected_per_year": 568,
+            "hours_saved_per_year": 116,
+            "benefit_per_year": 6381,
+            "agent_run_cost_per_year": 68,
+            "net_first_year": -9237,
+            "payback_months": 31.2
+          },
+          "high": {
+            "deflection_rate_pct": 30.0,
+            "tickets_deflected_per_year": 852,
+            "hours_saved_per_year": 174,
+            "benefit_per_year": 9572,
+            "agent_run_cost_per_year": 102,
+            "net_first_year": -6081,
+            "payback_months": 20.2
+          }
+        }
+      },
+      "after_gaps": {
+        "tickets_in_scope_per_year": 2839,
+        "handle_hours_in_scope_per_year": 580,
+        "articles_in_scope": 5,
+        "content_hours_one_off": 0.0,
+        "one_off_cost": 15000,
+        "maintenance_cost_per_year": 550,
+        "scenarios": {
+          "low": {
+            "deflection_rate_pct": 10.0,
+            "tickets_deflected_per_year": 284,
+            "hours_saved_per_year": 58,
+            "benefit_per_year": 3191,
+            "agent_run_cost_per_year": 34,
+            "net_first_year": -12394,
+            "payback_months": 69.1
+          },
+          "base": {
+            "deflection_rate_pct": 20.0,
+            "tickets_deflected_per_year": 568,
+            "hours_saved_per_year": 116,
+            "benefit_per_year": 6381,
+            "agent_run_cost_per_year": 68,
+            "net_first_year": -9237,
+            "payback_months": 31.2
+          },
+          "high": {
+            "deflection_rate_pct": 30.0,
+            "tickets_deflected_per_year": 852,
+            "hours_saved_per_year": 174,
+            "benefit_per_year": 9572,
+            "agent_run_cost_per_year": 102,
+            "net_first_year": -6081,
+            "payback_months": 20.2
+          }
+        }
+      }
+    }
+  }
+}

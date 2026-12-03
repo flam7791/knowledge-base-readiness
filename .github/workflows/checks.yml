@@ -1,0 +1,38 @@
+name: checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Unit tests (rules, loading, matching, gaps, business case, note checker)
+        run: python -m unittest discover -s tests -v
+      - name: Synthetic service desk is reproducible
+        run: |
+          PYTHONPATH=src python -m kbready sample --out /tmp/sample
+          diff -r /tmp/sample data/sample
+      - name: End-to-end run on the sample
+        run: PYTHONPATH=src python -m kbready run --articles data/sample/kb --tickets data/sample/tickets.csv --as-of 2026-11-30 --out reports/latest --sample
+      - name: Example output is reproducible
+        run: diff -r -x note.md reports/latest reports/example
+      - name: No ticket text, secret or personal value in the outputs
+        run: |
+          ! grep -E '@|Harbour-Visit|5550 1234' reports/latest/facts.json reports/latest/readiness.md reports/latest/matches.csv
+          python - <<'PY'
+          import csv
+          out = open("reports/latest/facts.json").read() + open("reports/latest/readiness.md").read()
+          texts = {r["short_description"] for r in csv.DictReader(open("data/sample/tickets.csv"))}
+          leaked = [t for t in texts if len(t.split()) >= 4 and t in out]
+          assert not leaked, leaked[:3]
+          PY
+      - name: Note eval (example note uses only figures and IDs from facts.json)
+        run: python evals/check_note.py reports/example/facts.json reports/example/note.md data/sample/tickets.csv
+      - name: Skill limits
+        run: python tools/check_limits.py --platform claude-skill agent/readiness-brief
+      - name: Scrub for internal material
+        run: python tools/scrub_check.py .

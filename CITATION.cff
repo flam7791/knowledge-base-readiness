@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or refer to this software, please cite it as below."
+type: software
+title: knowledge-base-readiness
+abstract: "Readiness of a knowledge base for an AI agent: eleven readiness rules with blockers, ticket demand matched to articles, gaps and a fix-first list, a business case under labelled assumptions, and an agent that drafts the service owner's decision note."
+authors:
+  - given-names: Flavio
+    family-names: Mericio
+version: 0.1.0
+date-released: "2026-12-03"
+license: MIT
+repository-code: "https://github.com/flam7791/knowledge-base-readiness"
+url: "https://github.com/flam7791/knowledge-base-readiness"
+keywords:
+  - knowledge-management
+  - ai-agents
+  - service-desk
+  - rag
+  - ai-readiness

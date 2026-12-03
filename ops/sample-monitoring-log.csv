@@ -1,0 +1,5 @@
+# SAMPLE DATA - invented to show the log format. Not from any real deployment.
+month,articles,ready,not_usable,ready_coverage_pct,uncovered_pct,matches_reviewed,matches_judged_right,notes_drafted,check_note_failures,notes
+2026-09,15,5,4,39.6,17.3,50,41,1,0,baseline
+2026-10,17,9,1,58.2,12.0,0,0,1,1,a note rounded a payback figure not in facts.json; added as eval case
+2026-11,19,13,0,71.4,6.5,50,44,1,0,VPN and parental leave articles published

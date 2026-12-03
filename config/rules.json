@@ -1,0 +1,182 @@
+{
+  "version": "0.1.0",
+  "ready_threshold": 90,
+  "note": "Each rule an article fails costs its weight. A blocker makes the article unusable by an agent whatever its score.",
+  "rules": [
+    {
+      "id": "R01",
+      "name": "Named owner",
+      "severity": "fix",
+      "weight": 15,
+      "why": "An answer nobody owns cannot be corrected when it goes wrong."
+    },
+    {
+      "id": "R02",
+      "name": "Reviewed recently",
+      "severity": "fix",
+      "weight": 15,
+      "max_age_days": 365,
+      "why": "An agent repeats stale steps with full confidence."
+    },
+    {
+      "id": "R03",
+      "name": "Published",
+      "severity": "blocker",
+      "usable_statuses": [
+        "published",
+        "active"
+      ],
+      "why": "Drafts and retired articles must never be served as answers."
+    },
+    {
+      "id": "R04",
+      "name": "Clear title",
+      "severity": "fix",
+      "weight": 10,
+      "min_words": 3,
+      "max_words": 14,
+      "vague_titles": [
+        "faq",
+        "misc",
+        "miscellaneous",
+        "info",
+        "notes",
+        "general",
+        "other",
+        "final",
+        "copy",
+        "draft",
+        "v1",
+        "v2",
+        "v3",
+        "old",
+        "tbd"
+      ],
+      "why": "Retrieval matches questions to titles first."
+    },
+    {
+      "id": "R05",
+      "name": "Answerable length",
+      "severity": "fix",
+      "weight": 10,
+      "min_words": 40,
+      "max_words": 1200,
+      "why": "Stubs give the agent nothing to say; very long articles mix topics and retrieve badly."
+    },
+    {
+      "id": "R06",
+      "name": "Steps for a task",
+      "severity": "fix",
+      "weight": 15,
+      "task_types": [
+        "howto",
+        "how-to",
+        "procedure"
+      ],
+      "task_title_starts": [
+        "how to",
+        "how do",
+        "request",
+        "reset",
+        "set up",
+        "install",
+        "submit",
+        "connect",
+        "change",
+        "book",
+        "claim"
+      ],
+      "why": "A task article without numbered steps turns into a vague paragraph in the answer."
+    },
+    {
+      "id": "R07",
+      "name": "Self-contained",
+      "severity": "fix",
+      "weight": 15,
+      "phrases": [
+        "see attached",
+        "see attachment",
+        "see the attachment",
+        "click here",
+        "as discussed",
+        "contact me",
+        "ask me",
+        "see screenshot",
+        "see the screenshot",
+        "file://",
+        "\\\\"
+      ],
+      "why": "The agent cannot open an attachment, a screenshot or a file share, and cannot know who 'me' is."
+    },
+    {
+      "id": "R08",
+      "name": "No relative dates",
+      "severity": "fix",
+      "weight": 10,
+      "phrases": [
+        "last year",
+        "next year",
+        "this year",
+        "last month",
+        "next month",
+        "this month",
+        "next week",
+        "last week",
+        "recently",
+        "soon",
+        "until further notice"
+      ],
+      "why": "Relative dates are wrong the day after they are written, and the agent cannot tell."
+    },
+    {
+      "id": "R09",
+      "name": "No personal data or secrets",
+      "severity": "blocker",
+      "why": "Anything in the knowledge base can be quoted to anyone who asks."
+    },
+    {
+      "id": "R10",
+      "name": "Acronyms defined",
+      "severity": "fix",
+      "weight": 5,
+      "max_reported": 3,
+      "why": "Users ask in plain words; an undefined acronym breaks the match and the answer."
+    },
+    {
+      "id": "R11",
+      "name": "Not a duplicate",
+      "severity": "fix",
+      "weight": 15,
+      "similarity": 0.55,
+      "why": "Two versions of the same answer will eventually disagree, and the agent may pick the wrong one."
+    }
+  ],
+  "glossary": [
+    "IT",
+    "HR",
+    "PC",
+    "PIN",
+    "URL",
+    "PDF",
+    "VPN",
+    "MFA",
+    "SSO",
+    "ID",
+    "OK",
+    "EUR",
+    "USB",
+    "FAQ",
+    "AI",
+    "UK",
+    "EU",
+    "IBAN",
+    "SAP",
+    "BYOD",
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "HDMI",
+    "UTC"
+  ]
+}

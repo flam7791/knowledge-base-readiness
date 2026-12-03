@@ -1,0 +1,3601 @@
+number,category,article,how,similarity,coverage
+INC0010265,HR and payroll,,none,0.0,none
+INC0010670,Email and calendar,KB0005,matched,0.5877,not ready
+INC0010897,Access and accounts,KB0001,matched,0.3032,ready
+INC0010930,Access and accounts,KB0001,linked,,ready
+INC0010972,Access and accounts,KB0001,matched,0.4383,ready
+INC0011463,Software,KB0009,matched,0.2951,not ready
+INC0011743,Expenses and travel,KB0014,linked,,not ready
+INC0011953,Network and remote access,,none,0.1202,none
+INC0012165,Hardware,KB0006,linked,,not ready
+INC0012449,Software,KB0010,linked,,ready
+INC0012543,Access and accounts,KB0003,matched,0.4594,ready
+INC0012565,Access and accounts,KB0001,matched,0.3161,ready
+INC0012741,Software,KB0010,matched,0.4797,ready
+INC0012770,Access and accounts,KB0015,linked,,not ready
+INC0012795,HR and payroll,KB0012,matched,0.3337,not ready
+INC0013084,Expenses and travel,,none,0.0981,none
+INC0013296,HR and payroll,KB0012,matched,0.5592,not ready
+INC0010052,Access and accounts,KB0003,matched,0.4146,ready
+INC0010250,Software,KB0009,linked,,not ready
+INC0010531,Email and calendar,KB0004,matched,0.5633,not ready
+INC0010849,Hardware,KB0008,matched,0.544,ready
+INC0011499,HR and payroll,,none,0.0,none
+INC0011636,Hardware,KB0006,matched,0.4283,not ready
+INC0012115,Access and accounts,KB0003,matched,0.3584,ready
+INC0012286,Hardware,KB0006,linked,,not ready
+INC0012315,Email and calendar,KB0004,matched,0.5762,not ready
+INC0012333,Access and accounts,KB0015,linked,,not ready
+INC0013012,Hardware,KB0006,matched,0.4265,not ready
+INC0013212,Network and remote access,KB0011,linked,,not ready
+INC0013301,Access and accounts,KB0001,matched,0.2495,ready
+INC0010074,Hardware,KB0006,matched,0.3588,not ready
+INC0010158,Hardware,KB0006,matched,0.4833,not ready
+INC0010380,Hardware,KB0006,linked,,not ready
+INC0010505,Access and accounts,KB0015,linked,,not ready
+INC0010965,Network and remote access,KB0011,matched,0.4344,not ready
+INC0011027,Access and accounts,KB0001,matched,0.3161,ready
+INC0011120,Network and remote access,,none,0.1779,none
+INC0011241,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0011577,Access and accounts,KB0003,linked,,ready
+INC0011694,HR and payroll,KB0012,linked,,not ready
+INC0011972,Email and calendar,KB0004,matched,0.5762,not ready
+INC0012301,Access and accounts,KB0001,matched,0.3189,ready
+INC0012462,Network and remote access,,none,0.0691,none
+INC0012919,Expenses and travel,,none,0.1387,none
+INC0013039,Expenses and travel,,none,0.0987,none
+INC0013107,Network and remote access,,none,0.0,none
+INC0013294,Network and remote access,KB0011,matched,0.46,not ready
+INC0013295,Access and accounts,KB0001,linked,,ready
+INC0011553,Software,KB0010,matched,0.5004,ready
+INC0011868,Hardware,KB0006,matched,0.4283,not ready
+INC0012059,Hardware,KB0006,linked,,not ready
+INC0012112,Email and calendar,KB0004,matched,0.4291,not ready
+INC0012622,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0012701,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0012845,Access and accounts,KB0001,matched,0.3372,ready
+INC0012865,Software,KB0010,matched,0.5004,ready
+INC0013292,Hardware,KB0006,matched,0.4833,not ready
+INC0013567,Email and calendar,KB0004,linked,,not ready
+INC0010491,HR and payroll,,none,0.0,none
+INC0010961,Access and accounts,KB0003,matched,0.4302,ready
+INC0010968,Access and accounts,KB0001,linked,,ready
+INC0011256,Access and accounts,KB0001,matched,0.2739,ready
+INC0011410,Access and accounts,KB0001,matched,0.3161,ready
+INC0011475,Access and accounts,KB0003,matched,0.4146,ready
+INC0011712,Software,KB0010,linked,,ready
+INC0012075,Hardware,KB0008,matched,0.3277,ready
+INC0013112,Hardware,KB0007,linked,,ready
+INC0013265,Software,KB0009,matched,0.308,not ready
+INC0013437,HR and payroll,KB0012,linked,,not ready
+INC0010037,Access and accounts,KB0001,linked,,ready
+INC0010046,Expenses and travel,,none,0.0981,none
+INC0010207,Access and accounts,KB0001,matched,0.3161,ready
+INC0010241,Hardware,KB0007,matched,0.337,ready
+INC0010291,Hardware,KB0008,matched,0.6204,ready
+INC0010381,Expenses and travel,,none,0.1387,none
+INC0010460,Software,KB0010,linked,,ready
+INC0010751,HR and payroll,KB0012,matched,0.4943,not ready
+INC0010939,Network and remote access,,none,0.1202,none
+INC0011299,Access and accounts,KB0001,matched,0.3161,ready
+INC0011695,Access and accounts,,none,0.1338,none
+INC0011724,Access and accounts,KB0001,matched,0.2355,ready
+INC0011794,Access and accounts,KB0001,matched,0.3161,ready
+INC0011948,Access and accounts,KB0003,linked,,ready
+INC0012203,Access and accounts,KB0001,matched,0.3864,ready
+INC0012573,HR and payroll,,none,0.0,none
+INC0012672,Email and calendar,KB0005,linked,,not ready
+INC0012719,Software,KB0009,matched,0.5026,not ready
+INC0012799,Access and accounts,KB0015,matched,0.3103,not ready
+INC0012985,Software,KB0010,linked,,ready
+INC0013015,Software,KB0009,matched,0.3615,not ready
+INC0013016,Network and remote access,,none,0.1202,none
+INC0013117,Access and accounts,KB0001,matched,0.341,ready
+INC0013288,Access and accounts,KB0003,matched,0.4302,ready
+INC0013302,Access and accounts,KB0001,matched,0.341,ready
+INC0013357,Hardware,KB0008,linked,,ready
+INC0013580,Software,KB0010,matched,0.5004,ready
+INC0010217,Hardware,KB0008,matched,0.4865,ready
+INC0010364,Software,KB0009,matched,0.4864,not ready
+INC0010513,Hardware,KB0006,matched,0.4361,not ready
+INC0010585,Email and calendar,KB0004,linked,,not ready
+INC0010685,Hardware,KB0008,matched,0.6204,ready
+INC0010741,Expenses and travel,KB0014,matched,0.5122,not ready
+INC0010742,Hardware,KB0008,matched,0.4634,ready
+INC0010745,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0010926,Hardware,KB0007,matched,0.4816,ready
+INC0011082,Access and accounts,KB0003,linked,,ready
+INC0011871,Access and accounts,KB0001,matched,0.3161,ready
+INC0011903,Access and accounts,KB0001,matched,0.2355,ready
+INC0011939,Access and accounts,KB0015,matched,0.3559,not ready
+INC0012235,HR and payroll,KB0012,linked,,not ready
+INC0012353,HR and payroll,KB0012,matched,0.5592,not ready
+INC0012370,Access and accounts,KB0003,linked,,ready
+INC0012600,HR and payroll,KB0012,linked,,not ready
+INC0012768,Access and accounts,KB0001,matched,0.341,ready
+INC0012793,Software,KB0009,linked,,not ready
+INC0012879,Access and accounts,KB0015,matched,0.3559,not ready
+INC0012983,Access and accounts,,none,0.1024,none
+INC0013399,Hardware,KB0007,matched,0.5644,ready
+INC0010076,Network and remote access,,none,0.0,none
+INC0010083,Network and remote access,KB0011,matched,0.3541,not ready
+INC0010267,HR and payroll,,none,0.0,none
+INC0010445,Access and accounts,KB0001,linked,,ready
+INC0010494,Access and accounts,KB0015,matched,0.3498,not ready
+INC0010709,Network and remote access,,none,0.0,none
+INC0010788,Access and accounts,KB0003,matched,0.4146,ready
+INC0011189,Expenses and travel,KB0013,matched,0.396,not ready
+INC0011309,Software,KB0010,matched,0.4797,ready
+INC0011555,HR and payroll,KB0012,linked,,not ready
+INC0011585,Hardware,KB0008,matched,0.4634,ready
+INC0012487,Hardware,KB0006,linked,,not ready
+INC0012566,Hardware,KB0006,matched,0.4833,not ready
+INC0012851,Software,KB0010,linked,,ready
+INC0013422,Network and remote access,,none,0.1202,none
+INC0013524,Software,KB0010,linked,,ready
+INC0010416,Email and calendar,KB0004,matched,0.4291,not ready
+INC0010763,Expenses and travel,,none,0.1387,none
+INC0010850,Hardware,KB0006,matched,0.4361,not ready
+INC0011122,Expenses and travel,KB0014,linked,,not ready
+INC0011630,Expenses and travel,KB0014,linked,,not ready
+INC0011838,HR and payroll,,none,0.0,none
+INC0011866,Email and calendar,KB0004,matched,0.494,not ready
+INC0011898,Access and accounts,KB0001,matched,0.341,ready
+INC0011999,Access and accounts,KB0003,matched,0.4594,ready
+INC0012049,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0012057,Email and calendar,KB0005,matched,0.6861,not ready
+INC0012233,Email and calendar,KB0004,matched,0.4414,not ready
+INC0012326,Access and accounts,KB0003,linked,,ready
+INC0012984,HR and payroll,KB0012,linked,,not ready
+INC0013026,Access and accounts,KB0001,matched,0.4383,ready
+INC0013194,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0013218,Hardware,KB0006,matched,0.4361,not ready
+INC0013369,Access and accounts,KB0001,matched,0.3189,ready
+INC0013372,Email and calendar,KB0004,linked,,not ready
+INC0013493,HR and payroll,KB0012,linked,,not ready
+INC0013586,HR and payroll,,none,0.0,none
+INC0010072,Software,KB0010,matched,0.5004,ready
+INC0010203,Access and accounts,KB0015,matched,0.4571,not ready
+INC0010274,Access and accounts,KB0001,linked,,ready
+INC0010522,Access and accounts,KB0001,matched,0.3189,ready
+INC0011107,Access and accounts,KB0001,matched,0.3032,ready
+INC0011316,Access and accounts,KB0003,linked,,ready
+INC0011582,Access and accounts,KB0015,linked,,not ready
+INC0011661,Network and remote access,,none,0.0,none
+INC0011720,Software,KB0010,matched,0.4797,ready
+INC0012105,Access and accounts,KB0003,matched,0.4146,ready
+INC0012153,HR and payroll,,none,0.0,none
+INC0012237,Network and remote access,,none,0.0756,none
+INC0012281,Hardware,KB0007,linked,,ready
+INC0012304,HR and payroll,KB0012,matched,0.3337,not ready
+INC0012664,Access and accounts,KB0015,linked,,not ready
+INC0012667,Email and calendar,KB0004,linked,,not ready
+INC0012854,Hardware,KB0007,matched,0.5384,ready
+INC0012942,Software,KB0010,matched,0.5004,ready
+INC0013070,Email and calendar,KB0004,matched,0.494,not ready
+INC0013140,Hardware,KB0008,matched,0.452,ready
+INC0013208,Access and accounts,KB0001,matched,0.341,ready
+INC0013278,Hardware,KB0006,matched,0.4361,not ready
+INC0010183,Software,KB0010,matched,0.4223,ready
+INC0010198,Software,KB0009,matched,0.4864,not ready
+INC0010240,Access and accounts,KB0015,matched,0.3559,not ready
+INC0010454,Software,KB0009,linked,,not ready
+INC0010492,Network and remote access,KB0011,linked,,not ready
+INC0010648,Hardware,KB0008,linked,,ready
+INC0010677,Network and remote access,,none,0.1202,none
+INC0010721,Access and accounts,KB0001,linked,,ready
+INC0011259,Email and calendar,KB0004,linked,,not ready
+INC0011482,Hardware,KB0006,linked,,not ready
+INC0011506,Email and calendar,KB0004,matched,0.5762,not ready
+INC0011648,HR and payroll,KB0012,matched,0.3337,not ready
+INC0012064,Access and accounts,KB0003,matched,0.4146,ready
+INC0012365,Access and accounts,KB0001,matched,0.4383,ready
+INC0012640,HR and payroll,,none,0.0,none
+INC0012747,Access and accounts,KB0015,linked,,not ready
+INC0012861,Access and accounts,KB0015,matched,0.3559,not ready
+INC0013387,HR and payroll,KB0012,matched,0.5592,not ready
+INC0010374,Access and accounts,KB0001,matched,0.3161,ready
+INC0010405,Access and accounts,KB0001,matched,0.3161,ready
+INC0010592,Email and calendar,KB0005,linked,,not ready
+INC0010654,Expenses and travel,KB0014,linked,,not ready
+INC0011705,Access and accounts,KB0001,linked,,ready
+INC0011839,HR and payroll,KB0012,matched,0.3337,not ready
+INC0011997,Access and accounts,KB0001,matched,0.3161,ready
+INC0012122,Network and remote access,,none,0.0,none
+INC0012713,Access and accounts,,none,0.1024,none
+INC0012777,Network and remote access,,none,0.0,none
+INC0012801,Access and accounts,KB0001,matched,0.3372,ready
+INC0012912,Access and accounts,KB0003,matched,0.4146,ready
+INC0012967,Access and accounts,KB0015,matched,0.3559,not ready
+INC0013569,Network and remote access,KB0011,matched,0.356,not ready
+INC0013574,Software,KB0009,matched,0.5846,not ready
+INC0010242,Hardware,KB0006,matched,0.4833,not ready
+INC0010386,Access and accounts,KB0001,linked,,ready
+INC0010722,Hardware,KB0007,matched,0.337,ready
+INC0011341,Access and accounts,KB0003,matched,0.3819,ready
+INC0011943,Email and calendar,KB0004,matched,0.5501,not ready
+INC0011947,Hardware,KB0008,matched,0.4634,ready
+INC0012246,Access and accounts,KB0003,matched,0.3693,ready
+INC0012250,HR and payroll,KB0012,matched,0.4728,not ready
+INC0012398,Hardware,KB0006,matched,0.4265,not ready
+INC0012599,Access and accounts,KB0003,matched,0.4048,ready
+INC0012790,Access and accounts,KB0001,matched,0.3217,ready
+INC0012965,Network and remote access,,none,0.0,none
+INC0013213,Expenses and travel,KB0014,matched,0.4991,not ready
+INC0013319,Email and calendar,KB0004,matched,0.5633,not ready
+INC0013339,HR and payroll,,none,0.0,none
+INC0013459,Software,KB0009,linked,,not ready
+INC0013509,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0010088,Email and calendar,KB0005,linked,,not ready
+INC0010159,Hardware,KB0007,matched,0.5384,ready
+INC0010253,Access and accounts,KB0001,matched,0.4383,ready
+INC0010498,Expenses and travel,,none,0.1054,none
+INC0010657,Network and remote access,KB0011,matched,0.4344,not ready
+INC0011044,Hardware,KB0008,matched,0.3277,ready
+INC0011108,Network and remote access,,none,0.0,none
+INC0011247,Hardware,KB0008,linked,,ready
+INC0011287,Network and remote access,KB0011,matched,0.3362,not ready
+INC0011685,HR and payroll,KB0012,matched,0.5592,not ready
+INC0011775,Email and calendar,KB0004,matched,0.5762,not ready
+INC0011831,Hardware,KB0008,matched,0.4865,ready
+INC0012126,Access and accounts,KB0001,matched,0.3346,ready
+INC0012362,Access and accounts,KB0001,matched,0.3864,ready
+INC0012414,Hardware,KB0006,matched,0.4283,not ready
+INC0012477,Hardware,KB0008,linked,,ready
+INC0013000,Expenses and travel,KB0014,matched,0.4999,not ready
+INC0013101,Software,KB0010,linked,,ready
+INC0013430,Network and remote access,KB0011,linked,,not ready
+INC0013544,Software,KB0009,matched,0.5846,not ready
+INC0010042,Email and calendar,KB0004,linked,,not ready
+INC0010509,HR and payroll,KB0012,matched,0.4728,not ready
+INC0010558,Email and calendar,KB0004,matched,0.5633,not ready
+INC0010615,Hardware,KB0007,linked,,ready
+INC0010739,Access and accounts,KB0001,matched,0.3864,ready
+INC0010814,HR and payroll,KB0012,matched,0.5592,not ready
+INC0010865,Access and accounts,KB0015,matched,0.4571,not ready
+INC0011070,Access and accounts,KB0001,matched,0.3189,ready
+INC0011078,Hardware,KB0008,matched,0.4634,ready
+INC0011124,Network and remote access,KB0011,matched,0.4344,not ready
+INC0011155,Access and accounts,KB0001,matched,0.341,ready
+INC0011489,Access and accounts,KB0001,matched,0.3189,ready
+INC0011853,Access and accounts,KB0001,matched,0.3032,ready
+INC0012069,Software,KB0009,linked,,not ready
+INC0012188,Access and accounts,KB0015,matched,0.4571,not ready
+INC0012319,Hardware,KB0006,linked,,not ready
+INC0012520,Network and remote access,,none,0.1779,none
+INC0012601,Software,KB0009,matched,0.3615,not ready
+INC0012646,Access and accounts,KB0015,linked,,not ready
+INC0012786,Access and accounts,KB0001,matched,0.3161,ready
+INC0012930,Access and accounts,KB0001,matched,0.341,ready
+INC0013482,Network and remote access,KB0011,linked,,not ready
+INC0010296,Expenses and travel,,none,0.1387,none
+INC0010401,Access and accounts,KB0001,matched,0.4383,ready
+INC0010464,Hardware,KB0007,linked,,ready
+INC0010577,Software,KB0010,matched,0.5004,ready
+INC0010704,Access and accounts,KB0001,matched,0.341,ready
+INC0010924,Software,KB0009,matched,0.4864,not ready
+INC0011106,Access and accounts,KB0003,matched,0.4146,ready
+INC0011251,Network and remote access,KB0011,matched,0.6535,not ready
+INC0011372,Hardware,KB0007,matched,0.6183,ready
+INC0011651,Email and calendar,KB0005,linked,,not ready
+INC0011683,Email and calendar,KB0004,matched,0.5633,not ready
+INC0011900,Email and calendar,KB0005,matched,0.6574,not ready
+INC0012000,Email and calendar,KB0004,matched,0.4291,not ready
+INC0012118,Hardware,KB0006,matched,0.4283,not ready
+INC0012221,Expenses and travel,KB0014,matched,0.4991,not ready
+INC0012964,Access and accounts,KB0001,matched,0.3161,ready
+INC0013520,Software,KB0009,matched,0.308,not ready
+INC0010060,Expenses and travel,,none,0.1387,none
+INC0010258,Hardware,KB0006,matched,0.4361,not ready
+INC0010465,Expenses and travel,,none,0.1387,none
+INC0010619,Access and accounts,KB0001,linked,,ready
+INC0010635,Hardware,KB0006,matched,0.4361,not ready
+INC0010669,Network and remote access,KB0011,matched,0.46,not ready
+INC0010756,Access and accounts,KB0001,matched,0.2355,ready
+INC0010985,HR and payroll,,none,0.0,none
+INC0011176,HR and payroll,,none,0.0,none
+INC0011240,Software,KB0009,matched,0.3615,not ready
+INC0011689,Hardware,KB0006,matched,0.4283,not ready
+INC0011983,Software,KB0010,matched,0.4797,ready
+INC0012043,Software,KB0009,matched,0.5846,not ready
+INC0012190,Hardware,KB0006,matched,0.4283,not ready
+INC0012677,Expenses and travel,,none,0.1387,none
+INC0013220,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0013366,Expenses and travel,KB0013,matched,0.4758,not ready
+INC0013446,HR and payroll,,none,0.0,none
+INC0013535,Hardware,KB0007,linked,,ready
+INC0013596,Access and accounts,KB0003,matched,0.3908,ready
+INC0010829,HR and payroll,KB0012,matched,0.3337,not ready
+INC0010907,Expenses and travel,KB0013,linked,,not ready
+INC0010971,Hardware,KB0006,matched,0.4361,not ready
+INC0011022,Access and accounts,KB0001,matched,0.3217,ready
+INC0011133,Hardware,KB0006,linked,,not ready
+INC0011294,Access and accounts,KB0001,matched,0.3189,ready
+INC0011649,Network and remote access,,none,0.1202,none
+INC0011870,Hardware,KB0008,matched,0.4865,ready
+INC0011882,Email and calendar,KB0004,linked,,not ready
+INC0011949,HR and payroll,,none,0.0,none
+INC0012145,Network and remote access,,none,0.1202,none
+INC0012258,Email and calendar,KB0004,matched,0.5633,not ready
+INC0012482,Network and remote access,,none,0.1779,none
+INC0012542,Network and remote access,,none,0.0,none
+INC0012704,Expenses and travel,KB0014,matched,0.4991,not ready
+INC0012760,Email and calendar,KB0005,matched,0.6861,not ready
+INC0013027,Hardware,KB0007,matched,0.5644,ready
+INC0013346,Hardware,KB0007,matched,0.4127,ready
+INC0013445,Email and calendar,KB0004,matched,0.5762,not ready
+INC0010061,Access and accounts,KB0003,matched,0.3693,ready
+INC0010472,Access and accounts,KB0003,linked,,ready
+INC0010933,Access and accounts,KB0003,matched,0.3693,ready
+INC0010990,Access and accounts,KB0015,matched,0.3559,not ready
+INC0011171,HR and payroll,KB0012,matched,0.4943,not ready
+INC0011199,Expenses and travel,KB0013,matched,0.4456,not ready
+INC0011821,Access and accounts,KB0015,linked,,not ready
+INC0011829,Hardware,KB0007,matched,0.4127,ready
+INC0012305,Access and accounts,KB0015,matched,0.3498,not ready
+INC0012556,HR and payroll,KB0012,matched,0.2663,not ready
+INC0012654,Hardware,KB0006,linked,,not ready
+INC0012806,Network and remote access,,none,0.1779,none
+INC0012904,Network and remote access,,none,0.1202,none
+INC0013008,Access and accounts,KB0001,linked,,ready
+INC0013040,Hardware,KB0006,linked,,not ready
+INC0013283,Network and remote access,KB0011,matched,0.3541,not ready
+INC0013510,Access and accounts,KB0001,matched,0.3161,ready
+INC0013518,Access and accounts,KB0015,matched,0.3559,not ready
+INC0010082,Hardware,KB0008,matched,0.4865,ready
+INC0010275,Expenses and travel,KB0013,linked,,not ready
+INC0010370,Expenses and travel,KB0013,matched,0.4547,not ready
+INC0010441,Network and remote access,,none,0.1202,none
+INC0010514,Access and accounts,KB0003,matched,0.4302,ready
+INC0010687,Access and accounts,KB0001,linked,,ready
+INC0010846,Access and accounts,KB0015,matched,0.4571,not ready
+INC0010934,Hardware,KB0008,matched,0.4865,ready
+INC0011095,Access and accounts,KB0001,linked,,ready
+INC0011110,Email and calendar,KB0004,matched,0.5762,not ready
+INC0011342,Expenses and travel,KB0013,linked,,not ready
+INC0011344,Access and accounts,KB0001,linked,,ready
+INC0011980,Expenses and travel,KB0014,matched,0.5635,not ready
+INC0012014,Email and calendar,KB0004,matched,0.5633,not ready
+INC0012312,Hardware,KB0006,linked,,not ready
+INC0012503,Software,KB0009,linked,,not ready
+INC0012694,Network and remote access,KB0011,linked,,not ready
+INC0012852,Expenses and travel,,none,0.1396,none
+INC0013060,Access and accounts,KB0001,matched,0.4383,ready
+INC0013335,Network and remote access,,none,0.0,none
+INC0013428,Access and accounts,KB0001,linked,,ready
+INC0010190,HR and payroll,,none,0.0,none
+INC0010283,Network and remote access,,none,0.0691,none
+INC0010313,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0010450,Email and calendar,KB0004,linked,,not ready
+INC0010862,Software,KB0009,matched,0.5026,not ready
+INC0011055,Network and remote access,,none,0.1779,none
+INC0011147,Hardware,KB0008,matched,0.4865,ready
+INC0011221,Access and accounts,KB0001,linked,,ready
+INC0011591,Network and remote access,,none,0.0,none
+INC0011601,Access and accounts,KB0001,matched,0.4383,ready
+INC0011813,Software,KB0009,matched,0.5846,not ready
+INC0011825,Expenses and travel,,none,0.1047,none
+INC0011826,Access and accounts,KB0001,matched,0.4383,ready
+INC0011867,Access and accounts,KB0001,matched,0.2739,ready
+INC0012294,Hardware,KB0007,linked,,ready
+INC0012296,Access and accounts,KB0015,linked,,not ready
+INC0012313,Access and accounts,KB0003,matched,0.4302,ready
+INC0012481,Network and remote access,KB0011,matched,0.46,not ready
+INC0012594,Access and accounts,KB0003,matched,0.4302,ready
+INC0012733,Hardware,KB0006,matched,0.4833,not ready
+INC0012929,Access and accounts,KB0001,linked,,ready
+INC0013085,Access and accounts,KB0003,matched,0.4146,ready
+INC0013332,Expenses and travel,KB0014,linked,,not ready
+INC0013385,Access and accounts,KB0001,matched,0.341,ready
+INC0013448,Hardware,KB0006,matched,0.4361,not ready
+INC0010075,Email and calendar,KB0004,matched,0.5762,not ready
+INC0010141,Software,KB0010,linked,,ready
+INC0010150,Expenses and travel,KB0013,matched,0.4547,not ready
+INC0010350,Access and accounts,KB0001,linked,,ready
+INC0010367,Expenses and travel,KB0014,matched,0.4991,not ready
+INC0010391,Access and accounts,KB0001,matched,0.341,ready
+INC0010732,Access and accounts,KB0001,matched,0.3217,ready
+INC0011175,HR and payroll,,none,0.0,none
+INC0011188,Access and accounts,KB0003,matched,0.4594,ready
+INC0011204,Software,KB0010,matched,0.5004,ready
+INC0011312,Hardware,KB0007,matched,0.6183,ready
+INC0011329,HR and payroll,KB0012,matched,0.2791,not ready
+INC0011598,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0011624,Access and accounts,KB0001,matched,0.341,ready
+INC0011641,Access and accounts,KB0003,matched,0.4302,ready
+INC0011674,Software,KB0010,matched,0.4797,ready
+INC0011680,Expenses and travel,KB0014,matched,0.4991,not ready
+INC0011772,Hardware,KB0007,linked,,ready
+INC0011921,Hardware,KB0006,matched,0.4283,not ready
+INC0011984,Software,KB0009,matched,0.308,not ready
+INC0012021,Access and accounts,KB0001,matched,0.2934,ready
+INC0012846,Access and accounts,KB0001,matched,0.3189,ready
+INC0012970,Hardware,KB0007,linked,,ready
+INC0013415,Network and remote access,,none,0.0,none
+INC0013423,Hardware,KB0007,linked,,ready
+INC0010047,Software,KB0009,matched,0.3615,not ready
+INC0010063,Hardware,KB0008,linked,,ready
+INC0010121,HR and payroll,KB0012,matched,0.3337,not ready
+INC0010260,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0010425,Hardware,KB0007,matched,0.6183,ready
+INC0011058,Email and calendar,KB0005,matched,0.8051,not ready
+INC0011139,Hardware,KB0007,matched,0.6346,ready
+INC0011324,Hardware,KB0006,matched,0.4833,not ready
+INC0011483,Software,KB0010,matched,0.4253,ready
+INC0011719,Access and accounts,KB0001,matched,0.4383,ready
+INC0011767,Hardware,KB0006,matched,0.4361,not ready
+INC0011807,Email and calendar,KB0005,linked,,not ready
+INC0011938,Email and calendar,KB0004,linked,,not ready
+INC0012140,Email and calendar,KB0004,linked,,not ready
+INC0012895,HR and payroll,KB0012,matched,0.3337,not ready
+INC0013013,Expenses and travel,KB0014,matched,0.4991,not ready
+INC0013024,Hardware,KB0006,matched,0.4361,not ready
+INC0013262,Software,KB0009,matched,0.2951,not ready
+INC0013429,Software,KB0009,matched,0.3615,not ready
+INC0010119,Hardware,KB0008,linked,,ready
+INC0010261,Access and accounts,KB0003,matched,0.4594,ready
+INC0010306,Access and accounts,KB0001,linked,,ready
+INC0010316,Software,KB0009,matched,0.3615,not ready
+INC0010532,Network and remote access,,none,0.1779,none
+INC0010884,Access and accounts,KB0003,matched,0.4594,ready
+INC0010886,Email and calendar,KB0005,linked,,not ready
+INC0011135,Expenses and travel,KB0014,matched,0.5635,not ready
+INC0011258,Network and remote access,,none,0.1279,none
+INC0011533,Access and accounts,KB0015,linked,,not ready
+INC0011959,Software,KB0009,matched,0.3615,not ready
+INC0011994,Access and accounts,KB0001,matched,0.2495,ready
+INC0012120,Access and accounts,,none,0.108,none
+INC0012199,HR and payroll,,none,0.0,none
+INC0012231,Access and accounts,KB0001,matched,0.2355,ready
+INC0012328,Email and calendar,KB0004,matched,0.4291,not ready
+INC0012885,HR and payroll,KB0012,matched,0.3337,not ready
+INC0012960,Access and accounts,KB0001,matched,0.4383,ready
+INC0013116,Access and accounts,KB0003,linked,,ready
+INC0013549,Email and calendar,KB0004,matched,0.4291,not ready
+INC0010223,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0010811,Software,KB0009,matched,0.5846,not ready
+INC0011219,Software,KB0010,matched,0.4797,ready
+INC0011599,Access and accounts,KB0003,linked,,ready
+INC0011758,HR and payroll,KB0012,matched,0.5592,not ready
+INC0011919,Access and accounts,KB0003,matched,0.4594,ready
+INC0012080,Email and calendar,KB0004,matched,0.494,not ready
+INC0012169,Access and accounts,KB0001,linked,,ready
+INC0012196,Expenses and travel,,none,0.1396,none
+INC0012416,Network and remote access,,none,0.1779,none
+INC0012448,Access and accounts,KB0001,matched,0.3168,ready
+INC0012811,Software,KB0010,matched,0.5004,ready
+INC0012999,Network and remote access,KB0011,linked,,not ready
+INC0013436,Access and accounts,KB0001,matched,0.3864,ready
+INC0010145,Email and calendar,KB0005,matched,0.5144,not ready
+INC0010841,Hardware,KB0006,matched,0.4283,not ready
+INC0010977,Access and accounts,KB0001,matched,0.3864,ready
+INC0011071,Network and remote access,,none,0.0,none
+INC0012213,Hardware,KB0006,linked,,not ready
+INC0012557,Expenses and travel,KB0013,linked,,not ready
+INC0012680,Hardware,KB0006,matched,0.4321,not ready
+INC0012862,Access and accounts,KB0003,matched,0.4302,ready
+INC0012938,Network and remote access,,none,0.0,none
+INC0013132,Network and remote access,,none,0.0,none
+INC0013539,Network and remote access,,none,0.0,none
+INC0010149,HR and payroll,,none,0.0,none
+INC0010202,Network and remote access,KB0011,matched,0.3749,not ready
+INC0010331,Software,KB0010,matched,0.4797,ready
+INC0010332,Hardware,KB0006,linked,,not ready
+INC0010397,Software,KB0010,matched,0.5004,ready
+INC0010430,HR and payroll,,none,0.0,none
+INC0010446,Access and accounts,KB0015,linked,,not ready
+INC0010683,HR and payroll,,none,0.0,none
+INC0010688,Hardware,KB0006,linked,,not ready
+INC0011157,Access and accounts,KB0001,linked,,ready
+INC0011205,Access and accounts,KB0003,linked,,ready
+INC0011253,Access and accounts,KB0001,matched,0.3372,ready
+INC0011257,Hardware,KB0008,linked,,ready
+INC0011319,Access and accounts,KB0015,matched,0.3559,not ready
+INC0011332,Network and remote access,KB0011,matched,0.5336,not ready
+INC0011395,Access and accounts,KB0015,matched,0.3559,not ready
+INC0011510,Access and accounts,KB0003,matched,0.4594,ready
+INC0011532,Network and remote access,,none,0.1779,none
+INC0011563,Access and accounts,KB0003,linked,,ready
+INC0011589,Software,KB0009,matched,0.4864,not ready
+INC0012045,Access and accounts,KB0001,linked,,ready
+INC0012361,Email and calendar,KB0005,matched,0.8051,not ready
+INC0012389,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0013076,Email and calendar,KB0005,matched,0.8051,not ready
+INC0013405,Access and accounts,KB0001,matched,0.3864,ready
+INC0010098,HR and payroll,,none,0.0,none
+INC0010162,Access and accounts,KB0001,linked,,ready
+INC0010501,Network and remote access,KB0011,linked,,not ready
+INC0010506,Access and accounts,KB0001,linked,,ready
+INC0010686,HR and payroll,KB0012,matched,0.5592,not ready
+INC0010776,Hardware,KB0006,linked,,not ready
+INC0010828,Network and remote access,,none,0.0,none
+INC0010920,Hardware,KB0007,matched,0.4816,ready
+INC0011261,Access and accounts,KB0003,linked,,ready
+INC0011571,Email and calendar,KB0004,matched,0.4291,not ready
+INC0012040,Hardware,KB0008,matched,0.6204,ready
+INC0012260,Software,KB0010,linked,,ready
+INC0012490,HR and payroll,KB0012,matched,0.4943,not ready
+INC0012501,HR and payroll,KB0012,matched,0.4943,not ready
+INC0013051,Software,KB0009,matched,0.5846,not ready
+INC0013205,Access and accounts,KB0001,linked,,ready
+INC0013236,Access and accounts,KB0001,matched,0.3032,ready
+INC0013365,Expenses and travel,,none,0.1387,none
+INC0013571,Access and accounts,KB0001,matched,0.341,ready
+INC0013576,Software,KB0009,matched,0.5846,not ready
+INC0010393,Access and accounts,KB0001,matched,0.3032,ready
+INC0010640,Software,KB0010,matched,0.5004,ready
+INC0010998,Expenses and travel,KB0014,matched,0.4991,not ready
+INC0011072,Hardware,KB0007,matched,0.5384,ready
+INC0011144,Access and accounts,KB0003,linked,,ready
+INC0011669,HR and payroll,,none,0.0,none
+INC0011729,Network and remote access,,none,0.0,none
+INC0011935,HR and payroll,KB0012,linked,,not ready
+INC0012166,Software,KB0009,linked,,not ready
+INC0012412,Access and accounts,KB0001,matched,0.4383,ready
+INC0012413,Access and accounts,KB0001,matched,0.3864,ready
+INC0012486,HR and payroll,,none,0.0,none
+INC0012731,Network and remote access,KB0011,matched,0.46,not ready
+INC0012920,Email and calendar,KB0004,matched,0.4291,not ready
+INC0013020,Network and remote access,,none,0.1202,none
+INC0010271,Email and calendar,KB0004,linked,,not ready
+INC0010326,Access and accounts,KB0001,linked,,ready
+INC0010356,Software,KB0010,linked,,ready
+INC0011100,Network and remote access,KB0011,matched,0.3362,not ready
+INC0011725,Hardware,KB0007,matched,0.5384,ready
+INC0011771,Network and remote access,,none,0.0,none
+INC0011789,Hardware,KB0007,matched,0.5384,ready
+INC0012148,Access and accounts,KB0003,matched,0.4146,ready
+INC0012256,Access and accounts,KB0003,matched,0.4302,ready
+INC0012849,Email and calendar,KB0005,matched,0.5877,not ready
+INC0013327,Access and accounts,KB0001,matched,0.3161,ready
+INC0010184,HR and payroll,,none,0.0,none
+INC0010214,Network and remote access,,none,0.0,none
+INC0010219,HR and payroll,KB0012,matched,0.5592,not ready
+INC0010304,Expenses and travel,KB0014,matched,0.4197,not ready
+INC0010412,Access and accounts,KB0001,matched,0.3346,ready
+INC0010474,Software,KB0009,matched,0.5026,not ready
+INC0010678,Access and accounts,KB0003,matched,0.4594,ready
+INC0010771,Access and accounts,KB0001,matched,0.3217,ready
+INC0010833,Expenses and travel,KB0013,linked,,not ready
+INC0010879,Access and accounts,KB0001,linked,,ready
+INC0010919,Network and remote access,KB0011,linked,,not ready
+INC0011213,Access and accounts,KB0001,matched,0.3161,ready
+INC0011595,Expenses and travel,,none,0.0981,none
+INC0011700,Access and accounts,KB0001,matched,0.3161,ready
+INC0012042,Access and accounts,KB0015,linked,,not ready
+INC0012056,Expenses and travel,KB0013,linked,,not ready
+INC0012183,Expenses and travel,,none,0.1387,none
+INC0012265,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0012332,Access and accounts,KB0001,matched,0.2739,ready
+INC0012616,Network and remote access,,none,0.0,none
+INC0012711,HR and payroll,,none,0.0,none
+INC0012737,Software,KB0009,matched,0.5846,not ready
+INC0012949,Network and remote access,KB0011,linked,,not ready
+INC0013014,Network and remote access,,none,0.1279,none
+INC0013104,HR and payroll,KB0012,linked,,not ready
+INC0013256,Email and calendar,KB0004,matched,0.5633,not ready
+INC0013401,Hardware,KB0006,linked,,not ready
+INC0013489,Software,KB0009,matched,0.4864,not ready
+INC0010041,Access and accounts,KB0001,matched,0.3864,ready
+INC0010155,Access and accounts,KB0015,matched,0.4571,not ready
+INC0010220,Software,KB0009,linked,,not ready
+INC0010447,Email and calendar,KB0004,matched,0.5762,not ready
+INC0010518,Network and remote access,,none,0.0,none
+INC0010544,HR and payroll,KB0012,matched,0.3337,not ready
+INC0010582,Software,KB0009,linked,,not ready
+INC0010606,Access and accounts,KB0001,linked,,ready
+INC0010695,Software,KB0010,matched,0.4253,ready
+INC0010822,Network and remote access,,none,0.1779,none
+INC0011405,Hardware,KB0006,matched,0.4283,not ready
+INC0011616,Hardware,KB0006,matched,0.4283,not ready
+INC0012093,Access and accounts,KB0001,matched,0.3864,ready
+INC0012247,Hardware,KB0008,matched,0.6204,ready
+INC0012521,Network and remote access,,none,0.1202,none
+INC0012674,Access and accounts,KB0003,matched,0.4594,ready
+INC0012921,Email and calendar,KB0004,linked,,not ready
+INC0012958,Software,KB0009,matched,0.3615,not ready
+INC0012962,Access and accounts,KB0015,matched,0.3559,not ready
+INC0013078,Access and accounts,KB0001,linked,,ready
+INC0013145,Software,KB0010,linked,,ready
+INC0013408,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0013414,Hardware,KB0008,matched,0.4865,ready
+INC0013593,HR and payroll,,none,0.0,none
+INC0010126,Expenses and travel,KB0013,linked,,not ready
+INC0010167,Hardware,KB0007,matched,0.5384,ready
+INC0010196,Hardware,KB0007,matched,0.5384,ready
+INC0010226,Software,KB0010,linked,,ready
+INC0010246,Access and accounts,KB0001,matched,0.3217,ready
+INC0010251,Hardware,KB0008,matched,0.544,ready
+INC0010366,Network and remote access,,none,0.1202,none
+INC0010415,Access and accounts,KB0015,matched,0.4571,not ready
+INC0010587,Hardware,KB0007,linked,,ready
+INC0010647,HR and payroll,KB0012,matched,0.4943,not ready
+INC0010740,Hardware,KB0008,matched,0.5246,ready
+INC0010858,Software,KB0010,linked,,ready
+INC0011068,Network and remote access,,none,0.1779,none
+INC0011130,Access and accounts,KB0001,matched,0.3189,ready
+INC0011275,Expenses and travel,KB0013,linked,,not ready
+INC0011731,Hardware,KB0007,matched,0.4127,ready
+INC0012330,Hardware,KB0006,matched,0.348,not ready
+INC0012775,HR and payroll,KB0012,matched,0.4943,not ready
+INC0013081,Email and calendar,KB0004,linked,,not ready
+INC0013083,Access and accounts,KB0003,matched,0.4302,ready
+INC0013086,Email and calendar,KB0004,matched,0.385,not ready
+INC0013230,Hardware,KB0008,matched,0.452,ready
+INC0013270,Access and accounts,KB0003,linked,,ready
+INC0010086,Software,KB0010,matched,0.5004,ready
+INC0010235,Access and accounts,KB0001,linked,,ready
+INC0010511,Hardware,KB0008,matched,0.6204,ready
+INC0010546,Hardware,KB0006,linked,,not ready
+INC0010663,HR and payroll,KB0012,matched,0.4943,not ready
+INC0010674,Hardware,KB0007,matched,0.337,ready
+INC0010881,Software,KB0009,linked,,not ready
+INC0011579,Access and accounts,KB0001,matched,0.4383,ready
+INC0011620,Email and calendar,KB0005,matched,0.8051,not ready
+INC0011668,Hardware,KB0008,matched,0.4634,ready
+INC0011742,HR and payroll,KB0012,matched,0.4943,not ready
+INC0011827,Access and accounts,KB0003,matched,0.4302,ready
+INC0011851,Expenses and travel,KB0014,matched,0.5235,not ready
+INC0011930,Network and remote access,KB0011,matched,0.4344,not ready
+INC0011937,Hardware,KB0007,matched,0.5384,ready
+INC0012017,Access and accounts,KB0001,linked,,ready
+INC0012063,Software,KB0009,matched,0.4864,not ready
+INC0012232,Hardware,KB0006,linked,,not ready
+INC0012308,Hardware,KB0008,linked,,ready
+INC0012807,Network and remote access,,none,0.0,none
+INC0013087,Access and accounts,KB0001,matched,0.3864,ready
+INC0013204,Email and calendar,KB0004,matched,0.5762,not ready
+INC0013558,Network and remote access,,none,0.0,none
+INC0013590,Access and accounts,KB0015,linked,,not ready
+INC0010312,Hardware,KB0006,linked,,not ready
+INC0010885,Access and accounts,KB0001,matched,0.2629,ready
+INC0011083,Expenses and travel,,none,0.1387,none
+INC0011264,Access and accounts,KB0001,matched,0.3161,ready
+INC0011412,HR and payroll,KB0012,linked,,not ready
+INC0011733,Access and accounts,KB0003,matched,0.3819,ready
+INC0011814,Access and accounts,KB0015,matched,0.3691,not ready
+INC0011896,Hardware,KB0007,linked,,ready
+INC0012570,Hardware,KB0006,linked,,not ready
+INC0012659,Network and remote access,,none,0.0756,none
+INC0012897,HR and payroll,KB0012,matched,0.4943,not ready
+INC0012908,Hardware,KB0008,matched,0.4634,ready
+INC0013147,HR and payroll,KB0012,matched,0.4943,not ready
+INC0013237,Expenses and travel,,none,0.1387,none
+INC0013341,Hardware,KB0008,matched,0.6204,ready
+INC0010206,Access and accounts,KB0015,matched,0.4571,not ready
+INC0010279,Access and accounts,KB0001,matched,0.3864,ready
+INC0010299,Email and calendar,KB0004,matched,0.5762,not ready
+INC0010949,Email and calendar,KB0004,matched,0.4291,not ready
+INC0011005,Email and calendar,KB0004,matched,0.5762,not ready
+INC0011156,Software,KB0010,linked,,ready
+INC0011520,Network and remote access,KB0011,matched,0.46,not ready
+INC0011529,Access and accounts,KB0001,linked,,ready
+INC0011714,Access and accounts,KB0001,matched,0.3161,ready
+INC0011722,HR and payroll,KB0012,matched,0.3938,not ready
+INC0011815,Access and accounts,KB0003,linked,,ready
+INC0011846,HR and payroll,KB0012,matched,0.2791,not ready
+INC0012132,Network and remote access,,none,0.0,none
+INC0012334,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0012484,Access and accounts,KB0001,matched,0.341,ready
+INC0012489,Network and remote access,KB0011,matched,0.46,not ready
+INC0012642,Network and remote access,KB0011,matched,0.5569,not ready
+INC0012669,Software,KB0009,matched,0.4864,not ready
+INC0012928,Access and accounts,KB0001,matched,0.4383,ready
+INC0013017,Expenses and travel,,none,0.1387,none
+INC0013133,Access and accounts,KB0001,matched,0.3864,ready
+INC0013188,HR and payroll,KB0012,linked,,not ready
+INC0013282,Email and calendar,KB0004,matched,0.5762,not ready
+INC0013381,Hardware,KB0008,matched,0.4865,ready
+INC0010068,Access and accounts,KB0001,matched,0.2934,ready
+INC0010221,Hardware,KB0007,matched,0.5384,ready
+INC0010321,Access and accounts,KB0001,matched,0.341,ready
+INC0010325,Software,KB0010,matched,0.5004,ready
+INC0010435,Access and accounts,KB0001,matched,0.4383,ready
+INC0010679,Access and accounts,KB0001,linked,,ready
+INC0010711,HR and payroll,KB0012,matched,0.4943,not ready
+INC0010804,Hardware,KB0006,matched,0.4283,not ready
+INC0010876,Software,KB0010,matched,0.4406,ready
+INC0011023,Expenses and travel,,none,0.1047,none
+INC0011277,Software,KB0010,matched,0.4076,ready
+INC0011282,HR and payroll,KB0012,matched,0.3337,not ready
+INC0011346,Software,KB0010,matched,0.5004,ready
+INC0011501,Hardware,KB0006,matched,0.4361,not ready
+INC0011578,Access and accounts,KB0001,matched,0.3189,ready
+INC0011632,Access and accounts,,none,0.1338,none
+INC0011778,Access and accounts,,none,0.108,none
+INC0012084,HR and payroll,KB0012,matched,0.5592,not ready
+INC0012419,Access and accounts,KB0001,matched,0.2355,ready
+INC0012691,Hardware,KB0006,matched,0.4833,not ready
+INC0012778,Email and calendar,KB0004,linked,,not ready
+INC0012824,HR and payroll,,none,0.0,none
+INC0012992,HR and payroll,KB0012,matched,0.4943,not ready
+INC0013108,Access and accounts,KB0003,matched,0.3701,ready
+INC0013269,Access and accounts,KB0003,matched,0.3584,ready
+INC0010059,Email and calendar,KB0005,matched,0.6861,not ready
+INC0010090,Access and accounts,KB0001,matched,0.3864,ready
+INC0010289,Access and accounts,KB0001,matched,0.3864,ready
+INC0010290,Hardware,KB0006,linked,,not ready
+INC0010490,Hardware,KB0006,linked,,not ready
+INC0010549,Email and calendar,KB0004,matched,0.4291,not ready
+INC0011339,HR and payroll,,none,0.0,none
+INC0011403,Email and calendar,KB0004,matched,0.5633,not ready
+INC0011416,Access and accounts,KB0001,matched,0.3189,ready
+INC0011492,Access and accounts,KB0001,matched,0.4383,ready
+INC0011496,Access and accounts,KB0001,matched,0.3189,ready
+INC0011526,HR and payroll,,none,0.0,none
+INC0011727,Network and remote access,,none,0.0756,none
+INC0011962,Expenses and travel,,none,0.1387,none
+INC0012111,Expenses and travel,,none,0.1047,none
+INC0012255,Expenses and travel,,none,0.0987,none
+INC0012392,Email and calendar,KB0005,matched,0.6861,not ready
+INC0012569,Access and accounts,KB0003,matched,0.4302,ready
+INC0012785,Access and accounts,KB0003,matched,0.3908,ready
+INC0012891,HR and payroll,,none,0.0,none
+INC0012917,Network and remote access,KB0011,matched,0.4344,not ready
+INC0012952,Expenses and travel,,none,0.1387,none
+INC0012954,Access and accounts,KB0003,matched,0.3693,ready
+INC0013082,Software,KB0009,matched,0.3615,not ready
+INC0013277,Access and accounts,KB0003,linked,,ready
+INC0013336,Expenses and travel,KB0013,linked,,not ready
+INC0013360,Access and accounts,KB0001,matched,0.3161,ready
+INC0013565,Access and accounts,KB0015,matched,0.4571,not ready
+INC0010127,Hardware,KB0008,matched,0.3499,ready
+INC0010168,Access and accounts,KB0015,matched,0.3559,not ready
+INC0010238,Email and calendar,KB0004,linked,,not ready
+INC0010429,Software,KB0009,matched,0.5846,not ready
+INC0010524,Software,KB0010,matched,0.5004,ready
+INC0010526,Access and accounts,KB0001,matched,0.4383,ready
+INC0010954,Network and remote access,,none,0.1779,none
+INC0011314,Network and remote access,,none,0.1202,none
+INC0011445,Expenses and travel,,none,0.1047,none
+INC0011655,Access and accounts,KB0001,matched,0.3161,ready
+INC0011960,Email and calendar,KB0004,linked,,not ready
+INC0012434,HR and payroll,,none,0.0,none
+INC0012564,Email and calendar,KB0004,matched,0.5762,not ready
+INC0012699,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0013169,Hardware,KB0007,linked,,ready
+INC0013206,HR and payroll,KB0012,matched,0.4943,not ready
+INC0013293,Software,KB0010,matched,0.4253,ready
+INC0013390,Expenses and travel,,none,0.1387,none
+INC0013471,Access and accounts,KB0001,matched,0.2739,ready
+INC0013560,Hardware,KB0006,matched,0.3588,not ready
+INC0010388,HR and payroll,KB0012,matched,0.4943,not ready
+INC0010681,Access and accounts,KB0003,linked,,ready
+INC0010813,Access and accounts,KB0001,linked,,ready
+INC0011150,HR and payroll,,none,0.0,none
+INC0011243,Software,KB0010,linked,,ready
+INC0011349,Hardware,KB0007,matched,0.5644,ready
+INC0011615,Access and accounts,KB0001,matched,0.3346,ready
+INC0011732,Expenses and travel,KB0013,matched,0.4456,not ready
+INC0011766,Email and calendar,KB0004,linked,,not ready
+INC0012164,Expenses and travel,KB0014,linked,,not ready
+INC0012185,Software,KB0009,matched,0.308,not ready
+INC0012436,Network and remote access,,none,0.1779,none
+INC0012753,Hardware,KB0006,matched,0.4833,not ready
+INC0012820,Software,KB0009,matched,0.3615,not ready
+INC0012875,Network and remote access,,none,0.1202,none
+INC0012884,Hardware,KB0006,matched,0.348,not ready
+INC0013221,Network and remote access,KB0011,matched,0.46,not ready
+INC0013259,Email and calendar,KB0004,matched,0.5633,not ready
+INC0010256,Hardware,KB0006,matched,0.4833,not ready
+INC0010376,Access and accounts,KB0001,matched,0.3161,ready
+INC0010565,Email and calendar,KB0005,matched,0.6861,not ready
+INC0010821,Access and accounts,KB0001,matched,0.3161,ready
+INC0011075,Email and calendar,KB0005,linked,,not ready
+INC0011220,Access and accounts,KB0001,matched,0.3032,ready
+INC0012038,Network and remote access,KB0011,matched,0.5569,not ready
+INC0012086,Expenses and travel,KB0014,matched,0.4991,not ready
+INC0012098,Expenses and travel,KB0014,linked,,not ready
+INC0012338,Email and calendar,KB0004,linked,,not ready
+INC0012391,Hardware,KB0006,matched,0.4361,not ready
+INC0012550,Email and calendar,KB0004,matched,0.5633,not ready
+INC0012661,Access and accounts,KB0001,matched,0.3864,ready
+INC0012685,HR and payroll,KB0012,matched,0.4943,not ready
+INC0012765,Expenses and travel,KB0014,linked,,not ready
+INC0013062,Access and accounts,KB0003,matched,0.4146,ready
+INC0013072,Hardware,KB0007,matched,0.4127,ready
+INC0013167,Email and calendar,KB0004,matched,0.5762,not ready
+INC0013406,Network and remote access,KB0011,matched,0.6535,not ready
+INC0013503,Email and calendar,KB0004,linked,,not ready
+INC0013531,Network and remote access,,none,0.0,none
+INC0013540,Expenses and travel,KB0013,linked,,not ready
+INC0010036,Software,KB0009,matched,0.4864,not ready
+INC0010575,Hardware,KB0006,matched,0.4833,not ready
+INC0010893,Expenses and travel,,none,0.1396,none
+INC0010905,Hardware,KB0008,matched,0.6204,ready
+INC0010993,Network and remote access,KB0011,matched,0.6535,not ready
+INC0011187,Access and accounts,KB0003,matched,0.3908,ready
+INC0011906,Hardware,KB0006,linked,,not ready
+INC0011995,HR and payroll,KB0012,matched,0.5592,not ready
+INC0012091,Access and accounts,KB0001,linked,,ready
+INC0012595,Software,KB0010,matched,0.4406,ready
+INC0012695,Access and accounts,KB0015,matched,0.4571,not ready
+INC0012708,Access and accounts,KB0001,matched,0.341,ready
+INC0012739,Access and accounts,KB0001,linked,,ready
+INC0012752,Software,KB0010,matched,0.4797,ready
+INC0012916,Hardware,KB0006,matched,0.4361,not ready
+INC0012989,HR and payroll,KB0012,matched,0.4943,not ready
+INC0013312,Email and calendar,KB0004,linked,,not ready
+INC0010112,Expenses and travel,,none,0.1387,none
+INC0010118,Hardware,KB0007,linked,,ready
+INC0010538,Hardware,KB0006,matched,0.4321,not ready
+INC0010561,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0010838,Access and accounts,KB0001,linked,,ready
+INC0010911,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0010921,Hardware,KB0006,linked,,not ready
+INC0010947,Email and calendar,KB0004,linked,,not ready
+INC0010981,HR and payroll,KB0012,linked,,not ready
+INC0011123,Email and calendar,KB0004,matched,0.4291,not ready
+INC0011427,Access and accounts,KB0015,matched,0.4571,not ready
+INC0011516,Email and calendar,KB0004,linked,,not ready
+INC0011613,HR and payroll,KB0012,linked,,not ready
+INC0011755,Access and accounts,KB0001,matched,0.2355,ready
+INC0011865,Software,KB0009,matched,0.3615,not ready
+INC0012077,HR and payroll,KB0012,matched,0.3337,not ready
+INC0012092,Access and accounts,KB0001,matched,0.2739,ready
+INC0012100,Hardware,KB0006,linked,,not ready
+INC0012180,Expenses and travel,,none,0.1387,none
+INC0012272,Email and calendar,KB0005,matched,0.6861,not ready
+INC0012402,Access and accounts,KB0001,linked,,ready
+INC0012562,Hardware,KB0008,matched,0.452,ready
+INC0012634,HR and payroll,,none,0.0,none
+INC0012650,HR and payroll,KB0012,matched,0.3337,not ready
+INC0012676,Access and accounts,KB0001,matched,0.3161,ready
+INC0012878,Software,KB0009,matched,0.5846,not ready
+INC0012934,Email and calendar,KB0004,linked,,not ready
+INC0012976,Software,KB0009,matched,0.5846,not ready
+INC0013286,Software,KB0010,linked,,ready
+INC0013515,Hardware,KB0006,matched,0.4283,not ready
+INC0010111,HR and payroll,KB0012,linked,,not ready
+INC0010384,Access and accounts,KB0001,linked,,ready
+INC0010432,Hardware,KB0008,matched,0.6204,ready
+INC0010540,Expenses and travel,KB0013,linked,,not ready
+INC0010607,Access and accounts,KB0001,matched,0.3217,ready
+INC0010901,Access and accounts,KB0003,matched,0.4302,ready
+INC0010962,Expenses and travel,KB0014,matched,0.4197,not ready
+INC0011276,Software,KB0009,linked,,not ready
+INC0011303,Software,KB0009,matched,0.3615,not ready
+INC0011321,Expenses and travel,,none,0.1387,none
+INC0011421,HR and payroll,KB0012,matched,0.5592,not ready
+INC0011890,Access and accounts,KB0001,matched,0.3161,ready
+INC0011899,Access and accounts,KB0001,linked,,ready
+INC0012220,Software,KB0009,matched,0.5846,not ready
+INC0013130,Network and remote access,,none,0.0,none
+INC0013182,Access and accounts,KB0003,matched,0.4302,ready
+INC0013249,Hardware,KB0008,matched,0.4865,ready
+INC0013287,Network and remote access,,none,0.0,none
+INC0010467,Software,KB0010,linked,,ready
+INC0010471,Software,KB0009,matched,0.5846,not ready
+INC0010481,Network and remote access,,none,0.0,none
+INC0010806,Access and accounts,KB0001,matched,0.3189,ready
+INC0010890,Expenses and travel,KB0014,matched,0.4991,not ready
+INC0011061,Email and calendar,KB0004,matched,0.5762,not ready
+INC0011165,Access and accounts,KB0015,matched,0.3559,not ready
+INC0011172,Email and calendar,KB0004,matched,0.5633,not ready
+INC0011236,Software,KB0009,matched,0.5846,not ready
+INC0011252,Access and accounts,KB0001,matched,0.3864,ready
+INC0011263,Access and accounts,KB0001,matched,0.4383,ready
+INC0011434,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0011508,Access and accounts,KB0015,linked,,not ready
+INC0011726,Software,KB0009,matched,0.3816,not ready
+INC0011740,Email and calendar,KB0004,linked,,not ready
+INC0011860,Hardware,KB0006,matched,0.4361,not ready
+INC0012159,Network and remote access,KB0011,linked,,not ready
+INC0012205,Access and accounts,KB0001,linked,,ready
+INC0012269,HR and payroll,KB0012,matched,0.5592,not ready
+INC0012316,Email and calendar,KB0004,matched,0.4291,not ready
+INC0012411,Hardware,KB0008,linked,,ready
+INC0012696,Email and calendar,KB0005,matched,0.8051,not ready
+INC0013203,Hardware,KB0006,linked,,not ready
+INC0013475,Expenses and travel,KB0014,matched,0.5635,not ready
+INC0010567,Hardware,KB0006,matched,0.4833,not ready
+INC0010573,Access and accounts,KB0003,matched,0.4302,ready
+INC0010581,Software,KB0010,linked,,ready
+INC0010918,Access and accounts,KB0003,matched,0.4302,ready
+INC0011004,Access and accounts,KB0001,linked,,ready
+INC0011091,Hardware,KB0008,matched,0.452,ready
+INC0011318,Software,KB0010,matched,0.4253,ready
+INC0011376,Software,KB0010,matched,0.5004,ready
+INC0011955,Access and accounts,KB0015,matched,0.4571,not ready
+INC0012508,Access and accounts,KB0001,matched,0.341,ready
+INC0012728,Hardware,KB0006,matched,0.4283,not ready
+INC0012796,Network and remote access,,none,0.0,none
+INC0013089,Network and remote access,,none,0.1202,none
+INC0013234,HR and payroll,KB0012,matched,0.4522,not ready
+INC0013241,Hardware,KB0008,linked,,ready
+INC0013267,Email and calendar,KB0004,linked,,not ready
+INC0013595,Hardware,KB0007,matched,0.5384,ready
+INC0010262,Access and accounts,KB0001,linked,,ready
+INC0010433,Email and calendar,KB0004,matched,0.5762,not ready
+INC0010601,Access and accounts,KB0001,matched,0.3161,ready
+INC0010675,Hardware,KB0007,linked,,ready
+INC0010697,Hardware,KB0006,linked,,not ready
+INC0010768,Email and calendar,KB0004,matched,0.5762,not ready
+INC0011295,Access and accounts,KB0001,matched,0.3161,ready
+INC0011934,Network and remote access,KB0011,matched,0.6535,not ready
+INC0011966,Expenses and travel,KB0013,linked,,not ready
+INC0011986,Network and remote access,KB0011,linked,,not ready
+INC0012604,Expenses and travel,KB0013,matched,0.4066,not ready
+INC0012662,Software,KB0010,matched,0.5004,ready
+INC0012858,Network and remote access,,none,0.0,none
+INC0012883,Hardware,KB0006,matched,0.4361,not ready
+INC0012975,Expenses and travel,,none,0.1387,none
+INC0012990,Software,KB0010,matched,0.5004,ready
+INC0013135,Email and calendar,KB0004,matched,0.4291,not ready
+INC0013391,Access and accounts,KB0001,linked,,ready
+INC0010348,Access and accounts,KB0003,linked,,ready
+INC0010555,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0010618,Hardware,KB0007,matched,0.4127,ready
+INC0010660,Hardware,KB0008,matched,0.4865,ready
+INC0011178,HR and payroll,KB0012,linked,,not ready
+INC0011198,Email and calendar,KB0004,matched,0.5762,not ready
+INC0012176,Access and accounts,KB0015,matched,0.4571,not ready
+INC0012226,HR and payroll,,none,0.0,none
+INC0012262,Access and accounts,KB0001,matched,0.3372,ready
+INC0012469,Hardware,KB0008,matched,0.4865,ready
+INC0012551,Hardware,KB0006,matched,0.4283,not ready
+INC0012612,HR and payroll,,none,0.0,none
+INC0012628,HR and payroll,KB0012,linked,,not ready
+INC0012857,Access and accounts,KB0001,matched,0.2739,ready
+INC0013214,Email and calendar,KB0005,matched,0.6861,not ready
+INC0013225,Email and calendar,KB0005,linked,,not ready
+INC0013441,Hardware,KB0007,matched,0.5384,ready
+INC0010096,Access and accounts,KB0003,matched,0.3693,ready
+INC0010144,Software,KB0010,matched,0.4797,ready
+INC0010173,Network and remote access,,none,0.1779,none
+INC0010287,Expenses and travel,KB0014,matched,0.4991,not ready
+INC0010339,Network and remote access,KB0011,matched,0.6535,not ready
+INC0010343,Email and calendar,KB0004,matched,0.5501,not ready
+INC0010385,Expenses and travel,KB0014,matched,0.4999,not ready
+INC0010542,Email and calendar,KB0004,matched,0.5762,not ready
+INC0011040,Email and calendar,KB0004,matched,0.5633,not ready
+INC0011334,Network and remote access,,none,0.1202,none
+INC0011377,Access and accounts,KB0001,linked,,ready
+INC0011537,Hardware,KB0008,linked,,ready
+INC0011687,Hardware,KB0007,matched,0.5384,ready
+INC0011915,Hardware,KB0006,matched,0.4833,not ready
+INC0012050,Access and accounts,KB0001,matched,0.3161,ready
+INC0012327,Network and remote access,KB0011,matched,0.46,not ready
+INC0012463,Access and accounts,KB0003,linked,,ready
+INC0012492,Hardware,KB0008,matched,0.6204,ready
+INC0012829,Hardware,KB0006,matched,0.3588,not ready
+INC0012913,Access and accounts,KB0001,linked,,ready
+INC0013041,Access and accounts,KB0015,linked,,not ready
+INC0013092,Software,KB0009,matched,0.4864,not ready
+INC0013417,Hardware,KB0006,linked,,not ready
+INC0013547,Access and accounts,KB0001,matched,0.3161,ready
+INC0010172,Access and accounts,KB0003,linked,,ready
+INC0010222,Hardware,KB0006,matched,0.4819,not ready
+INC0010228,Network and remote access,,none,0.0,none
+INC0010324,Access and accounts,KB0003,matched,0.4302,ready
+INC0010508,Network and remote access,,none,0.1379,none
+INC0010602,Network and remote access,,none,0.0,none
+INC0010668,Software,KB0009,matched,0.5846,not ready
+INC0010805,HR and payroll,,none,0.0,none
+INC0010912,Hardware,KB0008,matched,0.4865,ready
+INC0011134,Access and accounts,KB0001,matched,0.2739,ready
+INC0011206,Hardware,KB0006,matched,0.4833,not ready
+INC0011306,Software,KB0009,matched,0.4864,not ready
+INC0011351,Software,KB0010,matched,0.5004,ready
+INC0011382,Hardware,KB0006,matched,0.4321,not ready
+INC0011676,Email and calendar,KB0004,linked,,not ready
+INC0011748,Expenses and travel,,none,0.0981,none
+INC0011855,Software,KB0009,matched,0.5026,not ready
+INC0011883,Access and accounts,KB0001,matched,0.3189,ready
+INC0011979,Network and remote access,KB0011,linked,,not ready
+INC0012124,Access and accounts,KB0003,linked,,ready
+INC0012151,Access and accounts,KB0003,linked,,ready
+INC0012195,Access and accounts,KB0003,linked,,ready
+INC0012429,Access and accounts,KB0001,linked,,ready
+INC0012740,HR and payroll,KB0012,matched,0.3337,not ready
+INC0012837,Hardware,KB0006,matched,0.4361,not ready
+INC0013281,Network and remote access,,none,0.1202,none
+INC0013307,HR and payroll,KB0012,matched,0.3337,not ready
+INC0013397,Access and accounts,KB0001,matched,0.2934,ready
+INC0013432,Expenses and travel,,none,0.1047,none
+INC0013478,Expenses and travel,KB0014,matched,0.5635,not ready
+INC0013480,Expenses and travel,,none,0.1396,none
+INC0013550,HR and payroll,KB0012,matched,0.4943,not ready
+INC0013598,Access and accounts,KB0003,matched,0.4302,ready
+INC0010021,HR and payroll,KB0012,linked,,not ready
+INC0010025,Email and calendar,KB0004,matched,0.5501,not ready
+INC0010213,Hardware,KB0006,matched,0.4833,not ready
+INC0010515,Expenses and travel,KB0013,linked,,not ready
+INC0010521,Hardware,KB0006,matched,0.4833,not ready
+INC0010584,Access and accounts,KB0001,linked,,ready
+INC0010599,Network and remote access,,none,0.1779,none
+INC0010861,Network and remote access,,none,0.0,none
+INC0011079,Access and accounts,KB0001,matched,0.3161,ready
+INC0011177,HR and payroll,,none,0.0,none
+INC0011249,Access and accounts,KB0001,linked,,ready
+INC0011345,Network and remote access,,none,0.0,none
+INC0011554,HR and payroll,,none,0.0,none
+INC0011633,Access and accounts,KB0001,matched,0.2355,ready
+INC0011782,Email and calendar,KB0005,matched,0.8051,not ready
+INC0011795,Network and remote access,,none,0.1779,none
+INC0011891,Access and accounts,KB0001,linked,,ready
+INC0011963,Access and accounts,,none,0.1338,none
+INC0012131,HR and payroll,KB0012,linked,,not ready
+INC0012293,HR and payroll,KB0012,matched,0.4943,not ready
+INC0012356,Hardware,KB0006,matched,0.4361,not ready
+INC0012443,Hardware,KB0007,matched,0.4359,ready
+INC0012515,Software,KB0009,linked,,not ready
+INC0012590,Access and accounts,KB0001,matched,0.3189,ready
+INC0012805,HR and payroll,,none,0.0,none
+INC0012828,Expenses and travel,KB0013,matched,0.4066,not ready
+INC0013138,Network and remote access,KB0011,matched,0.356,not ready
+INC0013514,Hardware,KB0006,linked,,not ready
+INC0010013,Access and accounts,KB0001,matched,0.4383,ready
+INC0010298,Hardware,KB0007,linked,,ready
+INC0010402,Software,KB0010,linked,,ready
+INC0010519,Software,KB0010,linked,,ready
+INC0011037,Hardware,KB0006,matched,0.4819,not ready
+INC0011125,Hardware,KB0006,matched,0.4361,not ready
+INC0011396,Network and remote access,KB0011,linked,,not ready
+INC0011402,Expenses and travel,,none,0.1387,none
+INC0011451,Software,KB0010,linked,,ready
+INC0011465,Hardware,KB0006,matched,0.348,not ready
+INC0011622,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0011672,Access and accounts,KB0001,matched,0.3161,ready
+INC0011965,Hardware,KB0007,matched,0.337,ready
+INC0012206,Expenses and travel,,none,0.1054,none
+INC0012280,Access and accounts,KB0003,linked,,ready
+INC0012322,Network and remote access,,none,0.0,none
+INC0012372,Email and calendar,KB0005,linked,,not ready
+INC0012531,Access and accounts,KB0001,matched,0.3864,ready
+INC0012675,Access and accounts,KB0001,linked,,ready
+INC0012716,HR and payroll,KB0012,linked,,not ready
+INC0013394,Access and accounts,KB0001,matched,0.341,ready
+INC0010024,Software,KB0010,matched,0.4797,ready
+INC0010553,Hardware,KB0007,matched,0.4127,ready
+INC0010666,Hardware,KB0008,linked,,ready
+INC0010815,Access and accounts,KB0001,matched,0.341,ready
+INC0010982,Access and accounts,KB0001,matched,0.341,ready
+INC0010996,Network and remote access,KB0011,matched,0.6535,not ready
+INC0011000,Access and accounts,KB0015,linked,,not ready
+INC0011013,Access and accounts,KB0001,matched,0.3161,ready
+INC0011320,HR and payroll,,none,0.0,none
+INC0011348,Network and remote access,,none,0.0,none
+INC0011513,Access and accounts,KB0003,matched,0.4302,ready
+INC0011777,Software,KB0010,linked,,ready
+INC0011779,Network and remote access,,none,0.0,none
+INC0012184,Hardware,KB0006,matched,0.4321,not ready
+INC0012618,Hardware,KB0008,matched,0.5246,ready
+INC0012826,Software,KB0009,matched,0.4864,not ready
+INC0012856,Access and accounts,KB0003,matched,0.4594,ready
+INC0012950,Hardware,KB0006,linked,,not ready
+INC0013223,Hardware,KB0008,linked,,ready
+INC0013299,Network and remote access,KB0011,matched,0.4344,not ready
+INC0010368,Hardware,KB0006,linked,,not ready
+INC0010779,Email and calendar,KB0005,matched,0.8051,not ready
+INC0010818,Network and remote access,KB0011,matched,0.46,not ready
+INC0011074,HR and payroll,KB0012,matched,0.4127,not ready
+INC0011160,Email and calendar,KB0004,matched,0.556,not ready
+INC0011161,Email and calendar,KB0004,linked,,not ready
+INC0011226,Email and calendar,KB0005,linked,,not ready
+INC0011228,Network and remote access,,none,0.0,none
+INC0011272,Access and accounts,KB0001,linked,,ready
+INC0011467,Access and accounts,KB0001,linked,,ready
+INC0011544,Access and accounts,KB0001,matched,0.341,ready
+INC0011650,Email and calendar,KB0004,matched,0.4291,not ready
+INC0011662,Access and accounts,KB0003,matched,0.4594,ready
+INC0011745,Network and remote access,,none,0.1279,none
+INC0011759,Hardware,KB0007,matched,0.6183,ready
+INC0011952,Software,KB0009,matched,0.4825,not ready
+INC0011967,Network and remote access,,none,0.1202,none
+INC0011968,Email and calendar,KB0005,matched,0.8051,not ready
+INC0011992,HR and payroll,KB0012,matched,0.4943,not ready
+INC0012002,HR and payroll,KB0012,matched,0.3337,not ready
+INC0012172,Access and accounts,KB0001,matched,0.3161,ready
+INC0012653,Hardware,KB0008,matched,0.6204,ready
+INC0012869,Access and accounts,KB0001,matched,0.3161,ready
+INC0012905,Hardware,KB0007,matched,0.4127,ready
+INC0013193,Email and calendar,KB0004,matched,0.5633,not ready
+INC0013376,HR and payroll,KB0012,matched,0.4127,not ready
+INC0013403,Access and accounts,KB0001,matched,0.3168,ready
+INC0010598,Access and accounts,KB0001,matched,0.3346,ready
+INC0010644,Access and accounts,KB0015,linked,,not ready
+INC0010705,Hardware,KB0007,linked,,ready
+INC0011052,HR and payroll,KB0012,matched,0.4943,not ready
+INC0011191,Network and remote access,,none,0.0,none
+INC0011283,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0011288,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0011609,Hardware,KB0006,matched,0.414,not ready
+INC0011991,Access and accounts,KB0001,linked,,ready
+INC0012096,Expenses and travel,KB0013,matched,0.4758,not ready
+INC0012143,Expenses and travel,,none,0.0981,none
+INC0012794,Access and accounts,KB0001,matched,0.3217,ready
+INC0012835,Hardware,KB0008,matched,0.6204,ready
+INC0013337,Access and accounts,KB0001,matched,0.3189,ready
+INC0013402,Software,KB0009,matched,0.5846,not ready
+INC0013473,Access and accounts,KB0001,linked,,ready
+INC0013522,HR and payroll,KB0012,linked,,not ready
+INC0013548,Email and calendar,KB0004,matched,0.4414,not ready
+INC0010107,Hardware,KB0007,linked,,ready
+INC0010140,Hardware,KB0006,linked,,not ready
+INC0010231,HR and payroll,,none,0.0,none
+INC0010254,Expenses and travel,KB0014,matched,0.5635,not ready
+INC0010342,Expenses and travel,KB0014,matched,0.4991,not ready
+INC0010406,Network and remote access,KB0011,matched,0.6535,not ready
+INC0010427,Software,KB0009,matched,0.4864,not ready
+INC0010787,Email and calendar,KB0005,matched,0.6861,not ready
+INC0011186,Network and remote access,KB0011,matched,0.6535,not ready
+INC0011333,Hardware,KB0008,matched,0.4865,ready
+INC0011530,Hardware,KB0006,matched,0.4361,not ready
+INC0011562,Hardware,KB0006,matched,0.4361,not ready
+INC0011645,Access and accounts,KB0001,matched,0.3161,ready
+INC0011738,Access and accounts,KB0001,linked,,ready
+INC0011888,Software,KB0009,matched,0.5846,not ready
+INC0011904,Email and calendar,KB0004,matched,0.4986,not ready
+INC0012062,Expenses and travel,,none,0.0987,none
+INC0012317,Hardware,KB0008,matched,0.4634,ready
+INC0012339,Network and remote access,,none,0.0,none
+INC0012439,Hardware,KB0008,linked,,ready
+INC0012537,Hardware,KB0006,linked,,not ready
+INC0012755,HR and payroll,KB0012,matched,0.5592,not ready
+INC0012848,Access and accounts,KB0001,matched,0.3372,ready
+INC0013043,Hardware,KB0006,linked,,not ready
+INC0013100,Access and accounts,KB0015,linked,,not ready
+INC0013139,Software,KB0010,linked,,ready
+INC0013185,Software,KB0009,linked,,not ready
+INC0010065,Email and calendar,KB0004,matched,0.5633,not ready
+INC0010200,Network and remote access,KB0011,matched,0.4344,not ready
+INC0010790,Network and remote access,,none,0.1379,none
+INC0010871,Software,KB0009,matched,0.3615,not ready
+INC0011154,Hardware,KB0008,matched,0.4634,ready
+INC0011164,Access and accounts,KB0015,matched,0.3198,not ready
+INC0011168,Access and accounts,KB0001,matched,0.3189,ready
+INC0011268,Network and remote access,,none,0.0,none
+INC0011612,Hardware,KB0008,matched,0.4865,ready
+INC0011811,Hardware,KB0008,matched,0.4422,ready
+INC0011961,Software,KB0009,matched,0.4864,not ready
+INC0012214,Email and calendar,KB0004,linked,,not ready
+INC0012549,Hardware,KB0008,matched,0.3499,ready
+INC0012553,Access and accounts,KB0001,matched,0.341,ready
+INC0012626,Access and accounts,KB0015,matched,0.4571,not ready
+INC0012809,Expenses and travel,KB0014,matched,0.5635,not ready
+INC0012997,Hardware,KB0007,matched,0.4127,ready
+INC0013121,Expenses and travel,KB0014,matched,0.5635,not ready
+INC0013186,Access and accounts,KB0001,matched,0.4383,ready
+INC0013274,Network and remote access,,none,0.1779,none
+INC0013306,Software,KB0010,matched,0.5004,ready
+INC0010329,Hardware,KB0008,matched,0.4865,ready
+INC0010536,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0010799,Hardware,KB0008,matched,0.3277,ready
+INC0010801,Expenses and travel,,none,0.1387,none
+INC0011126,Access and accounts,KB0001,linked,,ready
+INC0011201,Access and accounts,KB0001,linked,,ready
+INC0011239,Network and remote access,,none,0.0,none
+INC0011439,Access and accounts,KB0001,matched,0.3189,ready
+INC0011478,Software,KB0010,linked,,ready
+INC0011547,Software,KB0009,matched,0.3615,not ready
+INC0011879,Software,KB0010,matched,0.4076,ready
+INC0011918,Access and accounts,,none,0.1338,none
+INC0012004,Network and remote access,,none,0.1202,none
+INC0012074,Software,KB0010,matched,0.4406,ready
+INC0012547,Hardware,KB0008,matched,0.452,ready
+INC0012738,HR and payroll,KB0012,linked,,not ready
+INC0012808,Access and accounts,KB0003,matched,0.4048,ready
+INC0012812,Software,KB0009,matched,0.5846,not ready
+INC0013216,Access and accounts,KB0015,matched,0.3103,not ready
+INC0013254,Software,KB0010,matched,0.4797,ready
+INC0013276,HR and payroll,KB0012,linked,,not ready
+INC0013284,Access and accounts,KB0001,linked,,ready
+INC0013334,Hardware,KB0008,matched,0.544,ready
+INC0013594,Network and remote access,,none,0.0,none
+INC0010010,Software,KB0010,matched,0.5004,ready
+INC0010132,Network and remote access,,none,0.0,none
+INC0010212,Software,KB0009,matched,0.3615,not ready
+INC0010712,HR and payroll,KB0012,matched,0.3337,not ready
+INC0010951,Network and remote access,KB0011,matched,0.4344,not ready
+INC0011132,Software,KB0009,linked,,not ready
+INC0011196,Software,KB0010,linked,,ready
+INC0011558,Network and remote access,,none,0.0,none
+INC0012158,Expenses and travel,KB0013,matched,0.4547,not ready
+INC0012519,Access and accounts,KB0001,matched,0.2495,ready
+INC0012727,Access and accounts,KB0001,matched,0.3864,ready
+INC0012729,HR and payroll,KB0012,matched,0.3337,not ready
+INC0012966,Access and accounts,KB0003,matched,0.4594,ready
+INC0013351,Software,KB0010,matched,0.4797,ready
+INC0010050,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0010400,Expenses and travel,KB0014,matched,0.5635,not ready
+INC0010613,Access and accounts,KB0001,matched,0.3864,ready
+INC0010661,Software,KB0009,matched,0.5846,not ready
+INC0010898,Software,KB0010,matched,0.4797,ready
+INC0011029,Access and accounts,KB0001,matched,0.341,ready
+INC0011062,Access and accounts,KB0015,matched,0.4571,not ready
+INC0011207,Network and remote access,,none,0.0,none
+INC0011217,Hardware,KB0006,matched,0.4283,not ready
+INC0011471,Network and remote access,KB0011,linked,,not ready
+INC0011472,Network and remote access,,none,0.0,none
+INC0011511,Software,KB0009,linked,,not ready
+INC0011527,HR and payroll,KB0012,linked,,not ready
+INC0011670,Email and calendar,KB0004,matched,0.5762,not ready
+INC0012081,Expenses and travel,KB0013,matched,0.4547,not ready
+INC0012202,HR and payroll,KB0012,matched,0.4943,not ready
+INC0012257,Access and accounts,KB0001,matched,0.3864,ready
+INC0012366,Expenses and travel,,none,0.1387,none
+INC0012450,Software,KB0009,matched,0.4864,not ready
+INC0012581,HR and payroll,KB0012,matched,0.2663,not ready
+INC0012678,Network and remote access,KB0011,matched,0.356,not ready
+INC0012692,Access and accounts,KB0001,matched,0.3161,ready
+INC0012732,Access and accounts,KB0001,matched,0.3864,ready
+INC0013308,HR and payroll,,none,0.0,none
+INC0013392,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0013584,Hardware,KB0006,matched,0.4265,not ready
+INC0010422,Network and remote access,KB0011,matched,0.5336,not ready
+INC0010908,Network and remote access,KB0011,matched,0.3749,not ready
+INC0010940,Network and remote access,,none,0.0,none
+INC0011105,Access and accounts,KB0001,matched,0.3864,ready
+INC0011278,Access and accounts,KB0003,matched,0.3908,ready
+INC0011682,Network and remote access,,none,0.0,none
+INC0011857,Access and accounts,KB0001,matched,0.3372,ready
+INC0011929,HR and payroll,KB0012,linked,,not ready
+INC0012041,Expenses and travel,KB0013,linked,,not ready
+INC0012044,Access and accounts,KB0001,matched,0.341,ready
+INC0012089,Email and calendar,KB0004,matched,0.5762,not ready
+INC0012224,Hardware,KB0008,matched,0.4422,ready
+INC0012323,Network and remote access,,none,0.0,none
+INC0012735,Hardware,KB0006,matched,0.4833,not ready
+INC0012781,Hardware,KB0006,matched,0.4833,not ready
+INC0012821,Network and remote access,KB0011,linked,,not ready
+INC0013354,HR and payroll,KB0012,matched,0.2663,not ready
+INC0013388,Email and calendar,KB0004,linked,,not ready
+INC0013521,Access and accounts,KB0003,matched,0.4146,ready
+INC0013532,Hardware,KB0006,matched,0.4833,not ready
+INC0010002,HR and payroll,,none,0.0,none
+INC0010322,Email and calendar,KB0004,matched,0.4291,not ready
+INC0010617,Network and remote access,,none,0.0,none
+INC0010744,Hardware,KB0006,linked,,not ready
+INC0010945,Access and accounts,KB0003,matched,0.4048,ready
+INC0010992,Network and remote access,,none,0.0,none
+INC0011452,Software,KB0010,matched,0.4253,ready
+INC0011557,Access and accounts,KB0003,matched,0.4302,ready
+INC0011631,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0012385,Expenses and travel,,none,0.1387,none
+INC0012425,Access and accounts,,none,0.1338,none
+INC0012767,Hardware,KB0007,linked,,ready
+INC0013059,Access and accounts,KB0001,matched,0.3189,ready
+INC0013248,Software,KB0009,matched,0.3615,not ready
+INC0013599,Expenses and travel,,none,0.1387,none
+INC0010123,Network and remote access,,none,0.0,none
+INC0010139,Access and accounts,KB0003,matched,0.3701,ready
+INC0010245,Email and calendar,KB0004,matched,0.385,not ready
+INC0010409,Expenses and travel,,none,0.1387,none
+INC0010516,Software,KB0009,matched,0.4825,not ready
+INC0010730,Access and accounts,KB0001,linked,,ready
+INC0011193,Network and remote access,KB0011,matched,0.46,not ready
+INC0011222,Hardware,KB0008,matched,0.452,ready
+INC0011304,Expenses and travel,KB0013,matched,0.4626,not ready
+INC0011614,Access and accounts,KB0001,linked,,ready
+INC0011627,Software,KB0010,matched,0.5004,ready
+INC0012488,Expenses and travel,KB0013,linked,,not ready
+INC0012516,Hardware,KB0007,linked,,ready
+INC0012593,Email and calendar,KB0004,linked,,not ready
+INC0012771,Hardware,KB0008,matched,0.452,ready
+INC0012841,Access and accounts,KB0001,linked,,ready
+INC0012901,Expenses and travel,KB0014,matched,0.4991,not ready
+INC0012978,Access and accounts,KB0001,linked,,ready
+INC0013352,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0013491,HR and payroll,,none,0.0,none
+INC0013542,Access and accounts,KB0015,matched,0.3559,not ready
+INC0010106,Access and accounts,KB0015,linked,,not ready
+INC0010377,Hardware,KB0008,matched,0.4865,ready
+INC0010641,Software,KB0009,linked,,not ready
+INC0010700,Network and remote access,KB0011,matched,0.46,not ready
+INC0010731,Expenses and travel,,none,0.1387,none
+INC0010786,Access and accounts,KB0001,matched,0.3161,ready
+INC0010952,Network and remote access,,none,0.1779,none
+INC0011528,Hardware,KB0007,matched,0.4127,ready
+INC0011600,Network and remote access,,none,0.1779,none
+INC0011625,Access and accounts,KB0003,matched,0.4302,ready
+INC0011711,Access and accounts,KB0001,matched,0.3161,ready
+INC0011716,Access and accounts,KB0001,matched,0.2934,ready
+INC0012498,Access and accounts,KB0001,matched,0.2629,ready
+INC0012528,Access and accounts,KB0001,matched,0.341,ready
+INC0012717,Access and accounts,KB0001,matched,0.4383,ready
+INC0013032,Network and remote access,,none,0.1379,none
+INC0013255,Hardware,KB0007,matched,0.6183,ready
+INC0013340,Email and calendar,KB0004,linked,,not ready
+INC0013487,Access and accounts,KB0001,matched,0.3161,ready
+INC0013526,Expenses and travel,,none,0.1387,none
+INC0010629,Access and accounts,KB0001,matched,0.3864,ready
+INC0010772,HR and payroll,,none,0.0,none
+INC0011069,Network and remote access,,none,0.0,none
+INC0011081,Access and accounts,KB0001,matched,0.2934,ready
+INC0011103,Hardware,KB0007,linked,,ready
+INC0011149,Access and accounts,KB0001,matched,0.4383,ready
+INC0011182,HR and payroll,KB0012,matched,0.4522,not ready
+INC0011202,Access and accounts,KB0001,matched,0.2495,ready
+INC0011260,Access and accounts,KB0001,matched,0.4383,ready
+INC0011317,HR and payroll,KB0012,matched,0.4943,not ready
+INC0011828,Hardware,KB0006,matched,0.4833,not ready
+INC0012465,Software,KB0009,matched,0.3615,not ready
+INC0012606,HR and payroll,KB0012,matched,0.3337,not ready
+INC0012867,Network and remote access,,none,0.1202,none
+INC0013063,Access and accounts,KB0001,linked,,ready
+INC0013136,Access and accounts,KB0001,matched,0.3217,ready
+INC0013163,Access and accounts,KB0003,matched,0.3584,ready
+INC0013198,Software,KB0009,matched,0.5846,not ready
+INC0013320,Network and remote access,,none,0.0,none
+INC0013519,Access and accounts,KB0001,matched,0.341,ready
+INC0010091,Hardware,KB0007,matched,0.4127,ready
+INC0010664,Email and calendar,KB0004,linked,,not ready
+INC0010714,Network and remote access,KB0011,matched,0.46,not ready
+INC0010957,Access and accounts,KB0001,linked,,ready
+INC0011987,Hardware,KB0007,matched,0.558,ready
+INC0012095,HR and payroll,,none,0.0,none
+INC0012363,Network and remote access,KB0011,linked,,not ready
+INC0012418,Email and calendar,KB0005,matched,0.4279,not ready
+INC0012682,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0013110,Network and remote access,,none,0.0691,none
+INC0013314,Network and remote access,,none,0.1202,none
+INC0013330,Hardware,KB0007,matched,0.4127,ready
+INC0013421,Access and accounts,KB0001,linked,,ready
+INC0013554,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0010056,Access and accounts,KB0001,matched,0.2495,ready
+INC0010297,Network and remote access,,none,0.0691,none
+INC0010468,Software,KB0009,matched,0.3615,not ready
+INC0010693,Software,KB0010,linked,,ready
+INC0010773,HR and payroll,KB0012,matched,0.3337,not ready
+INC0011001,Hardware,KB0007,matched,0.4127,ready
+INC0011250,Access and accounts,KB0001,matched,0.4383,ready
+INC0011505,Access and accounts,KB0015,linked,,not ready
+INC0011594,Network and remote access,,none,0.0,none
+INC0011657,Access and accounts,KB0003,linked,,ready
+INC0012008,Access and accounts,KB0003,matched,0.4146,ready
+INC0012097,Email and calendar,KB0004,linked,,not ready
+INC0012123,Hardware,KB0006,matched,0.4283,not ready
+INC0012283,Hardware,KB0006,linked,,not ready
+INC0012558,Access and accounts,KB0001,matched,0.3161,ready
+INC0012560,HR and payroll,KB0012,linked,,not ready
+INC0013038,Hardware,KB0006,linked,,not ready
+INC0013168,HR and payroll,,none,0.0,none
+INC0013300,Expenses and travel,,none,0.1047,none
+INC0013433,Access and accounts,KB0003,matched,0.4302,ready
+INC0013465,Network and remote access,,none,0.1202,none
+INC0010034,Email and calendar,KB0004,linked,,not ready
+INC0010053,Network and remote access,,none,0.0,none
+INC0010398,Hardware,KB0008,matched,0.4634,ready
+INC0010469,Access and accounts,KB0003,matched,0.3701,ready
+INC0010473,Network and remote access,KB0011,matched,0.4344,not ready
+INC0010485,Expenses and travel,,none,0.1396,none
+INC0010497,Access and accounts,KB0001,matched,0.3372,ready
+INC0010620,Network and remote access,KB0011,matched,0.6535,not ready
+INC0010781,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0010882,Access and accounts,KB0003,linked,,ready
+INC0011289,Access and accounts,KB0015,linked,,not ready
+INC0011420,Access and accounts,KB0001,matched,0.3161,ready
+INC0011466,Access and accounts,KB0001,matched,0.3161,ready
+INC0011634,HR and payroll,KB0012,matched,0.2791,not ready
+INC0011699,Expenses and travel,,none,0.1387,none
+INC0011841,HR and payroll,,none,0.0,none
+INC0012114,Access and accounts,KB0001,matched,0.3864,ready
+INC0012307,Software,KB0010,linked,,ready
+INC0012382,Access and accounts,KB0001,matched,0.3161,ready
+INC0012580,HR and payroll,KB0012,matched,0.5592,not ready
+INC0012679,Access and accounts,KB0015,matched,0.4571,not ready
+INC0013126,Software,KB0009,matched,0.5846,not ready
+INC0013157,Software,KB0010,linked,,ready
+INC0013250,Expenses and travel,,none,0.1396,none
+INC0010067,Network and remote access,,none,0.1779,none
+INC0010087,HR and payroll,KB0012,linked,,not ready
+INC0010277,Software,KB0009,linked,,not ready
+INC0010278,Access and accounts,KB0015,matched,0.3559,not ready
+INC0010318,Network and remote access,KB0011,linked,,not ready
+INC0010337,Access and accounts,KB0001,matched,0.3346,ready
+INC0010616,Access and accounts,KB0001,matched,0.3161,ready
+INC0011117,Access and accounts,KB0001,matched,0.3161,ready
+INC0011902,Network and remote access,KB0011,matched,0.4344,not ready
+INC0012693,Email and calendar,KB0004,linked,,not ready
+INC0012863,Hardware,KB0008,matched,0.4422,ready
+INC0012982,Software,KB0009,matched,0.3615,not ready
+INC0013123,Network and remote access,,none,0.0,none
+INC0013245,Hardware,KB0006,matched,0.4361,not ready
+INC0013359,Hardware,KB0006,linked,,not ready
+INC0013460,Access and accounts,KB0001,matched,0.3161,ready
+INC0013501,Software,KB0010,linked,,ready
+INC0010028,Network and remote access,,none,0.0,none
+INC0010084,Access and accounts,KB0003,matched,0.3693,ready
+INC0010229,Network and remote access,,none,0.1779,none
+INC0010307,Hardware,KB0006,matched,0.4283,not ready
+INC0010420,Expenses and travel,KB0013,linked,,not ready
+INC0010589,Access and accounts,KB0015,linked,,not ready
+INC0010823,HR and payroll,,none,0.0,none
+INC0010937,Hardware,KB0006,matched,0.3588,not ready
+INC0011034,Hardware,KB0006,linked,,not ready
+INC0011084,HR and payroll,KB0012,linked,,not ready
+INC0011354,Access and accounts,KB0003,matched,0.3908,ready
+INC0011381,Access and accounts,KB0001,linked,,ready
+INC0011692,HR and payroll,KB0012,matched,0.5592,not ready
+INC0011730,Access and accounts,KB0001,linked,,ready
+INC0011897,Access and accounts,KB0001,matched,0.3161,ready
+INC0012058,Email and calendar,KB0004,matched,0.5762,not ready
+INC0012070,Access and accounts,KB0001,matched,0.3161,ready
+INC0012325,Expenses and travel,KB0014,matched,0.4991,not ready
+INC0012422,Expenses and travel,KB0013,matched,0.4066,not ready
+INC0012687,Email and calendar,KB0005,linked,,not ready
+INC0012698,Email and calendar,KB0004,matched,0.5501,not ready
+INC0012814,Hardware,KB0007,matched,0.4127,ready
+INC0012882,Hardware,KB0008,linked,,ready
+INC0012926,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0010073,Access and accounts,KB0001,matched,0.341,ready
+INC0010175,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0010191,Access and accounts,KB0003,matched,0.4302,ready
+INC0010195,Expenses and travel,KB0013,linked,,not ready
+INC0010414,Software,KB0009,matched,0.5846,not ready
+INC0010453,Access and accounts,KB0003,matched,0.4594,ready
+INC0010479,Hardware,KB0006,matched,0.4833,not ready
+INC0010847,Software,KB0010,matched,0.4406,ready
+INC0010958,Access and accounts,KB0001,linked,,ready
+INC0010983,Access and accounts,KB0003,linked,,ready
+INC0011046,Access and accounts,KB0001,matched,0.3864,ready
+INC0011138,Software,KB0009,matched,0.5026,not ready
+INC0011143,Access and accounts,KB0001,matched,0.4383,ready
+INC0011415,Software,KB0009,linked,,not ready
+INC0011717,Network and remote access,KB0011,matched,0.46,not ready
+INC0011756,Access and accounts,KB0015,matched,0.4571,not ready
+INC0011840,Access and accounts,KB0003,matched,0.4594,ready
+INC0012034,Software,KB0010,matched,0.4797,ready
+INC0012061,Network and remote access,,none,0.1779,none
+INC0012085,Access and accounts,KB0001,matched,0.3864,ready
+INC0012187,HR and payroll,KB0012,linked,,not ready
+INC0012309,Access and accounts,KB0003,linked,,ready
+INC0012396,Network and remote access,KB0011,matched,0.4344,not ready
+INC0012472,Network and remote access,,none,0.0,none
+INC0012512,Hardware,KB0008,matched,0.6204,ready
+INC0012670,Software,KB0009,matched,0.3615,not ready
+INC0013077,Access and accounts,KB0001,matched,0.4383,ready
+INC0013153,Email and calendar,KB0004,matched,0.5762,not ready
+INC0013222,Hardware,KB0007,linked,,ready
+INC0013396,Network and remote access,,none,0.1779,none
+INC0013543,Access and accounts,KB0003,matched,0.4146,ready
+INC0010303,Access and accounts,KB0003,matched,0.3693,ready
+INC0010341,Hardware,KB0007,matched,0.4816,ready
+INC0010387,Email and calendar,KB0004,matched,0.5633,not ready
+INC0010438,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0010487,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0010530,Network and remote access,,none,0.1202,none
+INC0010866,Email and calendar,KB0005,matched,0.6861,not ready
+INC0011006,Software,KB0010,linked,,ready
+INC0011137,Software,KB0010,linked,,ready
+INC0011145,Expenses and travel,,none,0.1387,none
+INC0011750,Hardware,KB0008,linked,,ready
+INC0011798,Access and accounts,KB0001,matched,0.4383,ready
+INC0011944,Hardware,KB0007,linked,,ready
+INC0011971,Access and accounts,KB0001,matched,0.4383,ready
+INC0011990,Software,KB0009,matched,0.401,not ready
+INC0012249,Expenses and travel,KB0013,matched,0.4456,not ready
+INC0012629,Email and calendar,KB0004,matched,0.494,not ready
+INC0012702,Access and accounts,KB0003,matched,0.3908,ready
+INC0012764,Email and calendar,KB0004,linked,,not ready
+INC0012903,HR and payroll,KB0012,matched,0.5592,not ready
+INC0012993,Software,KB0010,matched,0.5004,ready
+INC0013165,Software,KB0010,matched,0.4223,ready
+INC0013342,Access and accounts,KB0001,matched,0.3161,ready
+INC0010268,Access and accounts,KB0015,linked,,not ready
+INC0010399,Network and remote access,,none,0.0,none
+INC0010831,Access and accounts,,none,0.1024,none
+INC0010928,Access and accounts,KB0001,matched,0.2495,ready
+INC0011111,Access and accounts,KB0001,matched,0.4383,ready
+INC0011397,Software,KB0009,matched,0.4864,not ready
+INC0011907,Access and accounts,KB0001,matched,0.2934,ready
+INC0012046,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0012149,Access and accounts,KB0001,matched,0.4383,ready
+INC0012219,Email and calendar,KB0004,linked,,not ready
+INC0012596,Software,KB0009,linked,,not ready
+INC0012941,Expenses and travel,,none,0.0987,none
+INC0010057,Network and remote access,,none,0.0,none
+INC0010164,Hardware,KB0007,matched,0.5384,ready
+INC0010556,Network and remote access,,none,0.1202,none
+INC0010622,HR and payroll,KB0012,matched,0.3337,not ready
+INC0010944,Access and accounts,KB0001,matched,0.2355,ready
+INC0011153,HR and payroll,,none,0.0,none
+INC0011536,Access and accounts,KB0001,matched,0.3217,ready
+INC0011911,Software,KB0010,linked,,ready
+INC0011964,Access and accounts,KB0001,matched,0.3189,ready
+INC0012106,HR and payroll,KB0012,linked,,not ready
+INC0012138,Email and calendar,KB0004,matched,0.5762,not ready
+INC0012229,Expenses and travel,,none,0.1387,none
+INC0012335,Access and accounts,KB0001,matched,0.2355,ready
+INC0012874,Network and remote access,,none,0.1279,none
+INC0012880,Hardware,KB0008,matched,0.4865,ready
+INC0012945,Expenses and travel,,none,0.1387,none
+INC0013007,Software,KB0009,linked,,not ready
+INC0013242,HR and payroll,KB0012,matched,0.4522,not ready
+INC0010152,Access and accounts,KB0001,matched,0.4383,ready
+INC0010295,Hardware,KB0008,matched,0.544,ready
+INC0010595,Hardware,KB0007,linked,,ready
+INC0010680,Access and accounts,KB0003,matched,0.4594,ready
+INC0010715,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0010746,Software,KB0009,matched,0.3615,not ready
+INC0010843,Expenses and travel,KB0013,matched,0.4456,not ready
+INC0010863,Access and accounts,KB0001,linked,,ready
+INC0010989,Software,KB0010,matched,0.5004,ready
+INC0011293,Expenses and travel,KB0014,linked,,not ready
+INC0011418,Expenses and travel,,none,0.1396,none
+INC0011484,Hardware,KB0008,linked,,ready
+INC0011638,Software,KB0010,matched,0.4076,ready
+INC0012288,Hardware,KB0006,matched,0.4361,not ready
+INC0012473,HR and payroll,KB0012,matched,0.3337,not ready
+INC0012539,HR and payroll,KB0012,linked,,not ready
+INC0012893,Software,KB0009,linked,,not ready
+INC0012972,Access and accounts,KB0001,matched,0.3189,ready
+INC0012996,Hardware,KB0006,linked,,not ready
+INC0010012,Hardware,KB0008,matched,0.544,ready
+INC0010330,Access and accounts,KB0015,linked,,not ready
+INC0010527,Expenses and travel,KB0013,matched,0.396,not ready
+INC0010699,Network and remote access,,none,0.1779,none
+INC0010750,Hardware,KB0008,linked,,ready
+INC0011016,Software,KB0010,linked,,ready
+INC0011053,Network and remote access,,none,0.1202,none
+INC0011370,Expenses and travel,KB0013,linked,,not ready
+INC0011407,Hardware,KB0008,matched,0.4422,ready
+INC0011675,Access and accounts,KB0001,matched,0.4383,ready
+INC0012006,Hardware,KB0008,matched,0.544,ready
+INC0012031,Software,KB0009,matched,0.4825,not ready
+INC0012174,Email and calendar,KB0005,matched,0.8051,not ready
+INC0012282,Email and calendar,KB0004,matched,0.5762,not ready
+INC0012663,Access and accounts,KB0003,matched,0.4146,ready
+INC0012822,Expenses and travel,,none,0.1387,none
+INC0012872,Access and accounts,KB0001,matched,0.4383,ready
+INC0013044,Network and remote access,,none,0.0,none
+INC0013102,Email and calendar,KB0004,matched,0.4291,not ready
+INC0013328,Access and accounts,KB0001,matched,0.3161,ready
+INC0013506,Access and accounts,KB0003,matched,0.4302,ready
+INC0010129,HR and payroll,,none,0.0,none
+INC0010452,Email and calendar,KB0004,matched,0.5762,not ready
+INC0010932,Access and accounts,,none,0.1338,none
+INC0011297,HR and payroll,KB0012,linked,,not ready
+INC0011379,Access and accounts,KB0003,matched,0.4048,ready
+INC0011519,Expenses and travel,,none,0.1387,none
+INC0012082,Hardware,KB0007,matched,0.6183,ready
+INC0012264,Network and remote access,,none,0.0,none
+INC0013052,Access and accounts,KB0001,linked,,ready
+INC0013065,Software,KB0010,matched,0.5004,ready
+INC0013449,Hardware,KB0007,matched,0.558,ready
+INC0010134,Access and accounts,KB0015,linked,,not ready
+INC0010301,Hardware,KB0007,matched,0.6183,ready
+INC0010355,Expenses and travel,KB0013,linked,,not ready
+INC0010760,HR and payroll,KB0012,matched,0.5592,not ready
+INC0010766,Expenses and travel,,none,0.1396,none
+INC0012102,Access and accounts,KB0001,linked,,ready
+INC0012230,Access and accounts,KB0001,matched,0.4383,ready
+INC0012466,Hardware,KB0008,matched,0.6204,ready
+INC0012636,Hardware,KB0008,linked,,ready
+INC0012831,Hardware,KB0007,matched,0.4127,ready
+INC0012832,Hardware,KB0007,matched,0.4127,ready
+INC0012991,Network and remote access,KB0011,matched,0.3749,not ready
+INC0013142,Hardware,KB0006,linked,,not ready
+INC0010011,Network and remote access,,none,0.1779,none
+INC0010808,Expenses and travel,,none,0.1387,none
+INC0010874,Access and accounts,KB0001,matched,0.3161,ready
+INC0011192,Network and remote access,,none,0.1202,none
+INC0011338,Network and remote access,KB0011,linked,,not ready
+INC0011408,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0011470,Email and calendar,KB0004,matched,0.5633,not ready
+INC0011514,Software,KB0009,linked,,not ready
+INC0011637,Email and calendar,KB0005,matched,0.6861,not ready
+INC0011823,Access and accounts,KB0003,linked,,ready
+INC0012033,Access and accounts,KB0001,matched,0.3189,ready
+INC0012524,Expenses and travel,,none,0.0987,none
+INC0012788,Expenses and travel,KB0013,matched,0.4396,not ready
+INC0012892,Expenses and travel,KB0013,matched,0.4456,not ready
+INC0013019,Software,KB0010,linked,,ready
+INC0013252,Expenses and travel,,none,0.0981,none
+INC0013384,Access and accounts,KB0001,matched,0.3161,ready
+INC0013494,Expenses and travel,KB0013,matched,0.4396,not ready
+INC0010154,Email and calendar,KB0005,matched,0.6861,not ready
+INC0010204,Access and accounts,KB0001,matched,0.3161,ready
+INC0010272,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0010378,Hardware,KB0006,linked,,not ready
+INC0010444,Hardware,KB0007,matched,0.5384,ready
+INC0010510,Network and remote access,,none,0.0,none
+INC0010545,Email and calendar,KB0004,matched,0.4414,not ready
+INC0010662,Hardware,KB0006,matched,0.4833,not ready
+INC0010737,Software,KB0010,matched,0.5004,ready
+INC0010857,Network and remote access,,none,0.0,none
+INC0010902,Software,KB0009,matched,0.3615,not ready
+INC0011385,Access and accounts,KB0001,matched,0.3346,ready
+INC0011456,Access and accounts,KB0015,matched,0.4571,not ready
+INC0011469,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0011693,Email and calendar,KB0005,matched,0.6574,not ready
+INC0012030,Network and remote access,KB0011,linked,,not ready
+INC0012104,Software,KB0010,matched,0.5004,ready
+INC0012428,Network and remote access,,none,0.0,none
+INC0012627,HR and payroll,,none,0.0,none
+INC0012779,Network and remote access,,none,0.0,none
+INC0012870,Expenses and travel,,none,0.1387,none
+INC0013021,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0013074,Hardware,KB0006,matched,0.4283,not ready
+INC0013431,Access and accounts,KB0003,matched,0.4146,ready
+INC0010130,Network and remote access,KB0011,linked,,not ready
+INC0010300,Access and accounts,KB0001,matched,0.3189,ready
+INC0010916,Network and remote access,,none,0.0,none
+INC0010955,Access and accounts,KB0015,matched,0.3559,not ready
+INC0011030,Access and accounts,KB0003,matched,0.4302,ready
+INC0011049,Access and accounts,KB0001,matched,0.3346,ready
+INC0011167,Hardware,KB0008,linked,,ready
+INC0011330,Hardware,KB0007,matched,0.5384,ready
+INC0011359,Network and remote access,,none,0.0,none
+INC0011461,HR and payroll,KB0012,matched,0.3337,not ready
+INC0011718,Software,KB0009,matched,0.4864,not ready
+INC0012051,Expenses and travel,KB0014,matched,0.4991,not ready
+INC0012438,Software,KB0009,linked,,not ready
+INC0012440,Expenses and travel,,none,0.1396,none
+INC0012559,Software,KB0010,linked,,ready
+INC0012574,Hardware,KB0008,linked,,ready
+INC0012625,HR and payroll,KB0012,linked,,not ready
+INC0012647,Network and remote access,,none,0.0,none
+INC0012900,Email and calendar,KB0004,linked,,not ready
+INC0013004,HR and payroll,,none,0.0,none
+INC0013183,Email and calendar,KB0004,matched,0.5633,not ready
+INC0013246,Access and accounts,KB0003,matched,0.3584,ready
+INC0013355,HR and payroll,KB0012,matched,0.2791,not ready
+INC0013447,Email and calendar,KB0004,matched,0.4291,not ready
+INC0013546,Email and calendar,KB0004,linked,,not ready
+INC0010535,Network and remote access,KB0011,matched,0.356,not ready
+INC0010578,Software,KB0009,matched,0.4825,not ready
+INC0010594,Software,KB0009,linked,,not ready
+INC0010646,Software,KB0009,matched,0.308,not ready
+INC0010727,Expenses and travel,,none,0.1047,none
+INC0010880,Access and accounts,KB0001,linked,,ready
+INC0011036,Expenses and travel,,none,0.1387,none
+INC0011043,Access and accounts,KB0015,matched,0.4571,not ready
+INC0011248,Access and accounts,,none,0.1338,none
+INC0011433,Network and remote access,,none,0.0,none
+INC0011610,Access and accounts,KB0001,matched,0.3161,ready
+INC0011735,Access and accounts,KB0001,matched,0.3161,ready
+INC0011885,Software,KB0010,linked,,ready
+INC0012150,Email and calendar,KB0004,matched,0.4291,not ready
+INC0012245,Email and calendar,KB0004,matched,0.4414,not ready
+INC0012444,HR and payroll,KB0012,matched,0.4127,not ready
+INC0012825,Access and accounts,KB0003,matched,0.4594,ready
+INC0012894,Network and remote access,,none,0.1279,none
+INC0013177,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0013470,Access and accounts,KB0003,matched,0.4594,ready
+INC0013485,Hardware,KB0006,linked,,not ready
+INC0013563,Access and accounts,KB0001,matched,0.3189,ready
+INC0010482,Access and accounts,KB0015,matched,0.4571,not ready
+INC0010625,HR and payroll,KB0012,matched,0.3337,not ready
+INC0010632,Email and calendar,KB0004,matched,0.5633,not ready
+INC0011163,Network and remote access,,none,0.0,none
+INC0011208,Software,KB0009,matched,0.5846,not ready
+INC0011347,Hardware,KB0006,linked,,not ready
+INC0011688,Hardware,KB0008,matched,0.4865,ready
+INC0011786,Email and calendar,KB0004,linked,,not ready
+INC0012555,Network and remote access,KB0011,matched,0.46,not ready
+INC0012611,HR and payroll,KB0012,linked,,not ready
+INC0012833,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0012932,Access and accounts,KB0015,linked,,not ready
+INC0013315,Email and calendar,KB0004,linked,,not ready
+INC0013413,Software,KB0009,matched,0.4864,not ready
+INC0010078,Email and calendar,KB0004,matched,0.4291,not ready
+INC0010128,Software,KB0010,linked,,ready
+INC0010194,Network and remote access,,none,0.0,none
+INC0010264,Network and remote access,,none,0.0,none
+INC0010311,Software,KB0010,linked,,ready
+INC0010392,Hardware,KB0008,matched,0.4865,ready
+INC0010449,Expenses and travel,,none,0.1387,none
+INC0010470,Hardware,KB0008,matched,0.6204,ready
+INC0010747,Expenses and travel,KB0013,matched,0.4456,not ready
+INC0011054,Access and accounts,KB0015,matched,0.4571,not ready
+INC0011836,Expenses and travel,KB0014,matched,0.5635,not ready
+INC0012019,Hardware,KB0006,matched,0.4361,not ready
+INC0012163,Network and remote access,KB0011,linked,,not ready
+INC0012191,Hardware,KB0006,linked,,not ready
+INC0012306,Hardware,KB0007,matched,0.6183,ready
+INC0012540,Email and calendar,KB0005,matched,0.6861,not ready
+INC0012665,Access and accounts,,none,0.1338,none
+INC0012750,Network and remote access,KB0011,matched,0.5336,not ready
+INC0012761,Software,KB0009,matched,0.4864,not ready
+INC0012850,Expenses and travel,KB0013,matched,0.4456,not ready
+INC0013379,Software,KB0010,matched,0.4406,ready
+INC0010031,HR and payroll,KB0012,matched,0.2663,not ready
+INC0010069,Access and accounts,KB0015,matched,0.3559,not ready
+INC0010189,Software,KB0009,matched,0.5846,not ready
+INC0010411,Access and accounts,,none,0.1338,none
+INC0010596,Hardware,KB0006,matched,0.4321,not ready
+INC0010626,Hardware,KB0007,linked,,ready
+INC0010853,Email and calendar,KB0004,matched,0.5501,not ready
+INC0011639,Email and calendar,KB0004,matched,0.385,not ready
+INC0011656,Access and accounts,KB0001,matched,0.3161,ready
+INC0012346,Access and accounts,KB0001,matched,0.341,ready
+INC0012655,Access and accounts,KB0001,linked,,ready
+INC0012889,Access and accounts,KB0003,matched,0.4146,ready
+INC0012918,Expenses and travel,KB0014,linked,,not ready
+INC0013134,Expenses and travel,,none,0.1387,none
+INC0013525,Hardware,KB0008,matched,0.4634,ready
+INC0010071,Expenses and travel,KB0013,linked,,not ready
+INC0010782,Expenses and travel,,none,0.1396,none
+INC0010794,Network and remote access,KB0011,linked,,not ready
+INC0010840,Software,KB0010,linked,,ready
+INC0010978,Access and accounts,KB0001,linked,,ready
+INC0010984,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0011003,HR and payroll,,none,0.0,none
+INC0011216,Expenses and travel,,none,0.1396,none
+INC0011436,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0011770,Software,KB0010,matched,0.4797,ready
+INC0012013,HR and payroll,KB0012,matched,0.2791,not ready
+INC0012274,Access and accounts,KB0001,linked,,ready
+INC0012285,Network and remote access,KB0011,matched,0.46,not ready
+INC0012369,Software,KB0009,matched,0.4864,not ready
+INC0012387,Access and accounts,KB0001,matched,0.3217,ready
+INC0012399,Access and accounts,KB0003,matched,0.4146,ready
+INC0012568,Access and accounts,KB0001,matched,0.3346,ready
+INC0012709,Network and remote access,,none,0.0,none
+INC0012723,Access and accounts,KB0001,matched,0.2934,ready
+INC0012776,Hardware,KB0007,matched,0.6183,ready
+INC0013093,Hardware,KB0008,matched,0.4634,ready
+INC0013178,Hardware,KB0006,matched,0.4283,not ready
+INC0013378,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0010369,HR and payroll,KB0012,matched,0.3337,not ready
+INC0010500,Expenses and travel,,none,0.1387,none
+INC0010718,Access and accounts,KB0001,linked,,ready
+INC0010980,Access and accounts,KB0001,matched,0.3217,ready
+INC0011136,Network and remote access,,none,0.0,none
+INC0011285,Software,KB0009,matched,0.4825,not ready
+INC0011355,Network and remote access,KB0011,matched,0.6535,not ready
+INC0011458,Hardware,KB0008,linked,,ready
+INC0011715,Network and remote access,,none,0.1202,none
+INC0011746,HR and payroll,,none,0.0,none
+INC0012295,Access and accounts,KB0001,linked,,ready
+INC0012336,Expenses and travel,KB0014,matched,0.4357,not ready
+INC0012337,Access and accounts,KB0003,matched,0.4302,ready
+INC0012343,Email and calendar,KB0004,linked,,not ready
+INC0012400,Access and accounts,KB0001,linked,,ready
+INC0012514,Hardware,KB0008,linked,,ready
+INC0012567,Access and accounts,KB0001,matched,0.3032,ready
+INC0012603,Software,KB0009,matched,0.5846,not ready
+INC0012876,Hardware,KB0007,linked,,ready
+INC0013258,Network and remote access,,none,0.0,none
+INC0010077,Access and accounts,KB0001,matched,0.3168,ready
+INC0010143,Access and accounts,KB0001,matched,0.3161,ready
+INC0010211,Access and accounts,KB0001,matched,0.341,ready
+INC0010319,Hardware,KB0008,matched,0.4634,ready
+INC0010421,Email and calendar,KB0004,linked,,not ready
+INC0010434,Software,KB0010,linked,,ready
+INC0011706,Access and accounts,KB0001,matched,0.3161,ready
+INC0011872,Access and accounts,KB0001,matched,0.2934,ready
+INC0011880,Software,KB0009,matched,0.4825,not ready
+INC0011957,Hardware,KB0007,linked,,ready
+INC0012012,Software,KB0010,matched,0.4253,ready
+INC0012198,HR and payroll,,none,0.0,none
+INC0012234,Access and accounts,KB0001,linked,,ready
+INC0012620,Email and calendar,KB0004,matched,0.4291,not ready
+INC0012643,HR and payroll,,none,0.0,none
+INC0012886,Hardware,KB0008,linked,,ready
+INC0012957,Expenses and travel,,none,0.1396,none
+INC0013149,Access and accounts,KB0015,linked,,not ready
+INC0013190,Access and accounts,KB0015,matched,0.4571,not ready
+INC0013209,Software,KB0009,matched,0.3615,not ready
+INC0010022,Expenses and travel,KB0013,linked,,not ready
+INC0010100,Network and remote access,KB0011,matched,0.4344,not ready
+INC0010224,Software,KB0010,linked,,ready
+INC0010569,Software,KB0010,matched,0.5004,ready
+INC0010673,Access and accounts,,none,0.1024,none
+INC0010691,HR and payroll,KB0012,matched,0.3337,not ready
+INC0010720,Expenses and travel,KB0013,linked,,not ready
+INC0010793,Hardware,KB0006,matched,0.4361,not ready
+INC0010834,Access and accounts,KB0003,linked,,ready
+INC0010864,Network and remote access,,none,0.1779,none
+INC0011104,Access and accounts,KB0001,linked,,ready
+INC0011169,Email and calendar,KB0004,matched,0.4986,not ready
+INC0011212,Access and accounts,KB0015,linked,,not ready
+INC0011290,Software,KB0009,linked,,not ready
+INC0011503,Software,KB0009,linked,,not ready
+INC0011524,HR and payroll,,none,0.0,none
+INC0011550,Email and calendar,KB0004,matched,0.4291,not ready
+INC0011559,Software,KB0010,linked,,ready
+INC0011757,Access and accounts,KB0001,matched,0.4383,ready
+INC0011808,Hardware,KB0006,linked,,not ready
+INC0011917,Network and remote access,,none,0.0,none
+INC0012116,Hardware,KB0008,matched,0.6204,ready
+INC0012144,HR and payroll,KB0012,matched,0.5592,not ready
+INC0012368,HR and payroll,KB0012,linked,,not ready
+INC0012409,Access and accounts,KB0015,matched,0.3103,not ready
+INC0012497,Expenses and travel,KB0013,matched,0.4456,not ready
+INC0012681,Hardware,KB0008,linked,,ready
+INC0012843,Access and accounts,KB0001,matched,0.3161,ready
+INC0012881,Expenses and travel,,none,0.1396,none
+INC0012937,Network and remote access,,none,0.1202,none
+INC0013164,Expenses and travel,,none,0.1387,none
+INC0013317,Access and accounts,KB0003,linked,,ready
+INC0010138,HR and payroll,KB0012,matched,0.5592,not ready
+INC0010148,Software,KB0010,matched,0.4253,ready
+INC0010205,Access and accounts,KB0003,matched,0.4146,ready
+INC0010232,Access and accounts,KB0001,linked,,ready
+INC0010360,Expenses and travel,,none,0.0987,none
+INC0010568,Expenses and travel,,none,0.1396,none
+INC0010572,Network and remote access,,none,0.0,none
+INC0010844,HR and payroll,,none,0.0,none
+INC0010878,Hardware,KB0006,matched,0.4265,not ready
+INC0011195,Hardware,KB0006,matched,0.4283,not ready
+INC0011232,Access and accounts,KB0001,matched,0.4383,ready
+INC0011371,Hardware,KB0006,matched,0.4833,not ready
+INC0011414,Network and remote access,,none,0.0,none
+INC0011454,Hardware,KB0008,matched,0.4634,ready
+INC0011518,Expenses and travel,,none,0.1387,none
+INC0011569,Hardware,KB0008,linked,,ready
+INC0011587,Email and calendar,KB0004,matched,0.4291,not ready
+INC0012076,Email and calendar,KB0005,matched,0.5144,not ready
+INC0012534,Email and calendar,KB0005,matched,0.6861,not ready
+INC0012617,Hardware,KB0008,matched,0.4865,ready
+INC0012842,Software,KB0009,matched,0.4825,not ready
+INC0013289,Hardware,KB0006,matched,0.4361,not ready
+INC0013463,Access and accounts,KB0001,matched,0.4383,ready
+INC0010032,HR and payroll,KB0012,matched,0.5592,not ready
+INC0010247,Expenses and travel,KB0014,matched,0.5635,not ready
+INC0010517,Software,KB0009,matched,0.3615,not ready
+INC0010728,Hardware,KB0008,matched,0.4634,ready
+INC0011064,Access and accounts,KB0001,matched,0.3189,ready
+INC0011141,Hardware,KB0007,matched,0.4127,ready
+INC0011238,Software,KB0010,linked,,ready
+INC0011404,Hardware,KB0006,matched,0.4361,not ready
+INC0011423,Access and accounts,KB0001,linked,,ready
+INC0011830,Access and accounts,KB0001,matched,0.3161,ready
+INC0011974,Software,KB0009,matched,0.3615,not ready
+INC0012217,Expenses and travel,KB0013,matched,0.4758,not ready
+INC0012467,Email and calendar,KB0004,matched,0.385,not ready
+INC0012522,Hardware,KB0007,matched,0.5384,ready
+INC0012736,Software,KB0009,linked,,not ready
+INC0012774,Software,KB0010,matched,0.5004,ready
+INC0012947,Hardware,KB0008,matched,0.4634,ready
+INC0013018,Access and accounts,KB0001,linked,,ready
+INC0013219,Software,KB0009,linked,,not ready
+INC0013231,Expenses and travel,KB0014,matched,0.4991,not ready
+INC0013266,HR and payroll,,none,0.0,none
+INC0013451,Hardware,KB0008,matched,0.4634,ready
+INC0013502,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0010122,Hardware,KB0006,matched,0.4283,not ready
+INC0010157,HR and payroll,,none,0.0,none
+INC0010180,Network and remote access,,none,0.0,none
+INC0010314,Hardware,KB0006,matched,0.4283,not ready
+INC0010333,Expenses and travel,,none,0.1387,none
+INC0010694,Access and accounts,KB0015,matched,0.3103,not ready
+INC0010733,Software,KB0009,matched,0.4864,not ready
+INC0010749,Email and calendar,KB0004,matched,0.4291,not ready
+INC0010868,Access and accounts,KB0001,matched,0.4383,ready
+INC0011335,Hardware,KB0008,matched,0.4634,ready
+INC0011523,HR and payroll,KB0012,linked,,not ready
+INC0011920,Software,KB0009,matched,0.3615,not ready
+INC0011969,Email and calendar,KB0004,linked,,not ready
+INC0012373,Access and accounts,KB0001,matched,0.2355,ready
+INC0012660,Expenses and travel,KB0013,linked,,not ready
+INC0012944,Access and accounts,KB0001,matched,0.3864,ready
+INC0012994,Network and remote access,,none,0.0,none
+INC0013125,Expenses and travel,,none,0.0981,none
+INC0013450,Email and calendar,KB0004,linked,,not ready
+INC0010169,Access and accounts,KB0001,matched,0.3189,ready
+INC0010181,Hardware,KB0008,matched,0.4865,ready
+INC0010227,HR and payroll,KB0012,matched,0.4943,not ready
+INC0010237,Hardware,KB0008,matched,0.4865,ready
+INC0010281,Access and accounts,KB0003,matched,0.4594,ready
+INC0010323,Hardware,KB0008,matched,0.6204,ready
+INC0010593,Email and calendar,KB0004,linked,,not ready
+INC0010826,Email and calendar,KB0004,linked,,not ready
+INC0010900,Software,KB0009,matched,0.401,not ready
+INC0010970,Software,KB0009,matched,0.3615,not ready
+INC0011039,Network and remote access,,none,0.1779,none
+INC0011051,Access and accounts,KB0001,matched,0.2934,ready
+INC0011242,Access and accounts,KB0003,linked,,ready
+INC0011504,Software,KB0010,matched,0.5004,ready
+INC0011664,Network and remote access,,none,0.0,none
+INC0012024,Access and accounts,KB0001,linked,,ready
+INC0012032,HR and payroll,,none,0.0,none
+INC0012351,Network and remote access,KB0011,matched,0.6535,not ready
+INC0012630,Access and accounts,KB0001,matched,0.2739,ready
+INC0013162,HR and payroll,,none,0.0,none
+INC0013541,Network and remote access,,none,0.0,none
+INC0010230,Software,KB0010,matched,0.4223,ready
+INC0010317,Access and accounts,KB0001,matched,0.3161,ready
+INC0010382,Network and remote access,KB0011,linked,,not ready
+INC0010612,Network and remote access,,none,0.0,none
+INC0010637,Email and calendar,KB0004,matched,0.5633,not ready
+INC0010655,Access and accounts,KB0001,matched,0.3161,ready
+INC0010848,Expenses and travel,,none,0.1387,none
+INC0011098,Access and accounts,KB0001,matched,0.4383,ready
+INC0011116,Access and accounts,KB0003,linked,,ready
+INC0011292,Access and accounts,KB0003,matched,0.3701,ready
+INC0011322,HR and payroll,KB0012,matched,0.4522,not ready
+INC0011409,Software,KB0009,matched,0.3816,not ready
+INC0011580,Email and calendar,KB0004,matched,0.5633,not ready
+INC0011581,HR and payroll,KB0012,matched,0.3337,not ready
+INC0011602,Hardware,KB0006,matched,0.4361,not ready
+INC0011847,HR and payroll,KB0012,matched,0.5592,not ready
+INC0012003,Expenses and travel,KB0013,matched,0.4456,not ready
+INC0012113,Hardware,KB0007,linked,,ready
+INC0012297,Access and accounts,KB0003,matched,0.4302,ready
+INC0012538,Email and calendar,KB0005,matched,0.5144,not ready
+INC0013006,Access and accounts,KB0001,matched,0.3864,ready
+INC0013297,Email and calendar,KB0004,matched,0.5762,not ready
+INC0010188,Hardware,KB0006,matched,0.4265,not ready
+INC0010757,HR and payroll,KB0012,matched,0.2663,not ready
+INC0010875,Hardware,KB0006,matched,0.4283,not ready
+INC0010973,Access and accounts,KB0001,linked,,ready
+INC0011048,HR and payroll,KB0012,linked,,not ready
+INC0011360,Access and accounts,KB0001,linked,,ready
+INC0011525,Expenses and travel,KB0013,linked,,not ready
+INC0011629,Expenses and travel,KB0014,matched,0.4991,not ready
+INC0012179,Access and accounts,KB0003,matched,0.4302,ready
+INC0012804,Access and accounts,KB0003,matched,0.4302,ready
+INC0012923,Hardware,KB0007,matched,0.337,ready
+INC0013030,Software,KB0010,matched,0.5004,ready
+INC0013197,Expenses and travel,,none,0.1387,none
+INC0010458,Expenses and travel,KB0014,matched,0.5133,not ready
+INC0010541,Network and remote access,,none,0.1779,none
+INC0010701,Access and accounts,KB0001,matched,0.341,ready
+INC0010764,HR and payroll,KB0012,matched,0.5592,not ready
+INC0010859,Email and calendar,KB0005,matched,0.4279,not ready
+INC0010869,Software,KB0010,linked,,ready
+INC0011033,Access and accounts,KB0001,matched,0.4383,ready
+INC0011673,Hardware,KB0008,matched,0.4634,ready
+INC0011822,Email and calendar,KB0004,matched,0.5633,not ready
+INC0011881,Network and remote access,,none,0.0,none
+INC0012175,Expenses and travel,KB0013,linked,,not ready
+INC0012496,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0012784,Access and accounts,KB0001,linked,,ready
+INC0013057,Access and accounts,KB0001,matched,0.341,ready
+INC0010044,Hardware,KB0006,matched,0.4361,not ready
+INC0010340,Access and accounts,KB0001,matched,0.2739,ready
+INC0010580,Access and accounts,KB0001,matched,0.2934,ready
+INC0010726,Software,KB0009,linked,,not ready
+INC0010736,Email and calendar,KB0004,matched,0.4291,not ready
+INC0010856,Expenses and travel,KB0014,linked,,not ready
+INC0011073,Network and remote access,KB0011,linked,,not ready
+INC0011086,Software,KB0010,matched,0.5004,ready
+INC0011340,HR and payroll,,none,0.0,none
+INC0011619,Email and calendar,KB0004,linked,,not ready
+INC0011762,Hardware,KB0008,linked,,ready
+INC0011784,Hardware,KB0006,matched,0.4361,not ready
+INC0011837,Expenses and travel,KB0013,matched,0.396,not ready
+INC0012358,Access and accounts,KB0001,matched,0.341,ready
+INC0012415,Expenses and travel,,none,0.0987,none
+INC0012474,Software,KB0009,matched,0.401,not ready
+INC0012571,HR and payroll,,none,0.0,none
+INC0012754,HR and payroll,KB0012,matched,0.5592,not ready
+INC0012800,Network and remote access,,none,0.1379,none
+INC0012977,Access and accounts,KB0001,matched,0.3161,ready
+INC0013120,Email and calendar,KB0004,matched,0.4291,not ready
+INC0013243,Expenses and travel,KB0014,linked,,not ready
+INC0010440,Hardware,KB0006,matched,0.4361,not ready
+INC0010845,HR and payroll,KB0012,matched,0.5592,not ready
+INC0011021,Software,KB0010,matched,0.5004,ready
+INC0011267,Access and accounts,KB0001,matched,0.3189,ready
+INC0011313,Network and remote access,,none,0.0,none
+INC0011366,Access and accounts,KB0003,matched,0.4594,ready
+INC0011548,Software,KB0009,linked,,not ready
+INC0011783,Expenses and travel,,none,0.1396,none
+INC0011942,Hardware,KB0007,linked,,ready
+INC0011954,Access and accounts,KB0001,matched,0.4383,ready
+INC0012067,Access and accounts,KB0001,matched,0.2355,ready
+INC0012137,Access and accounts,KB0001,matched,0.2355,ready
+INC0012384,HR and payroll,KB0012,linked,,not ready
+INC0012523,Network and remote access,,none,0.1202,none
+INC0012683,Access and accounts,KB0001,matched,0.3864,ready
+INC0012888,Hardware,KB0006,matched,0.4833,not ready
+INC0013240,Software,KB0009,linked,,not ready
+INC0013409,Expenses and travel,,none,0.1387,none
+INC0013537,Hardware,KB0008,linked,,ready
+INC0010117,Email and calendar,KB0005,linked,,not ready
+INC0010282,Software,KB0009,matched,0.3615,not ready
+INC0010302,Software,KB0009,matched,0.4864,not ready
+INC0010499,Access and accounts,KB0015,linked,,not ready
+INC0010896,Hardware,KB0008,matched,0.4634,ready
+INC0010931,Access and accounts,KB0001,matched,0.341,ready
+INC0010967,Access and accounts,KB0001,matched,0.3161,ready
+INC0011477,Software,KB0009,matched,0.2951,not ready
+INC0011611,Access and accounts,KB0001,matched,0.3864,ready
+INC0011804,HR and payroll,KB0012,matched,0.3938,not ready
+INC0011996,Access and accounts,KB0001,matched,0.3346,ready
+INC0012037,Access and accounts,KB0015,linked,,not ready
+INC0012270,Access and accounts,KB0001,linked,,ready
+INC0012314,HR and payroll,KB0012,linked,,not ready
+INC0012510,Access and accounts,KB0001,matched,0.3189,ready
+INC0012639,Access and accounts,KB0015,matched,0.4571,not ready
+INC0013156,Expenses and travel,,none,0.1387,none
+INC0013226,Hardware,KB0007,matched,0.4127,ready
+INC0013582,Access and accounts,KB0001,matched,0.341,ready
+INC0010040,Expenses and travel,,none,0.1396,none
+INC0010163,Access and accounts,KB0001,matched,0.3161,ready
+INC0010363,Network and remote access,,none,0.0,none
+INC0010496,Access and accounts,KB0001,matched,0.3864,ready
+INC0010867,Access and accounts,KB0003,matched,0.3908,ready
+INC0011017,HR and payroll,,none,0.0,none
+INC0011119,Software,KB0009,matched,0.5846,not ready
+INC0011302,Expenses and travel,,none,0.1396,none
+INC0011315,HR and payroll,KB0012,linked,,not ready
+INC0011326,Access and accounts,KB0003,matched,0.3584,ready
+INC0011586,Software,KB0009,matched,0.4864,not ready
+INC0012109,HR and payroll,,none,0.0,none
+INC0012241,Network and remote access,KB0011,matched,0.3749,not ready
+INC0012266,Access and accounts,KB0001,matched,0.3864,ready
+INC0012388,Expenses and travel,KB0014,matched,0.4991,not ready
+INC0012500,Access and accounts,KB0001,matched,0.3161,ready
+INC0012505,Software,KB0009,linked,,not ready
+INC0013263,Software,KB0009,matched,0.4864,not ready
+INC0013280,Access and accounts,KB0001,matched,0.341,ready
+INC0013420,Network and remote access,,none,0.1779,none
+INC0013529,Access and accounts,KB0015,matched,0.3103,not ready
+INC0010176,Expenses and travel,KB0013,linked,,not ready
+INC0010186,Access and accounts,KB0001,matched,0.4383,ready
+INC0010689,Email and calendar,KB0004,matched,0.556,not ready
+INC0011353,Expenses and travel,KB0013,matched,0.4456,not ready
+INC0011391,Hardware,KB0007,matched,0.5644,ready
+INC0011643,Email and calendar,KB0004,matched,0.5762,not ready
+INC0011884,HR and payroll,KB0012,matched,0.3337,not ready
+INC0011901,Network and remote access,,none,0.1279,none
+INC0012298,Network and remote access,,none,0.0,none
+INC0012340,Access and accounts,KB0015,matched,0.4571,not ready
+INC0012447,Expenses and travel,,none,0.1396,none
+INC0012548,HR and payroll,KB0012,linked,,not ready
+INC0012641,Access and accounts,KB0003,linked,,ready
+INC0012873,Expenses and travel,KB0013,matched,0.4758,not ready
+INC0012899,Network and remote access,,none,0.0,none
+INC0013073,Access and accounts,KB0001,matched,0.4383,ready
+INC0013395,Access and accounts,KB0003,matched,0.3693,ready
+INC0013469,Access and accounts,KB0001,matched,0.3161,ready
+INC0013490,Hardware,KB0007,matched,0.5384,ready
+INC0010259,Software,KB0009,matched,0.3816,not ready
+INC0010315,Access and accounts,KB0003,matched,0.4594,ready
+INC0010959,Hardware,KB0006,matched,0.4283,not ready
+INC0011741,Network and remote access,KB0011,linked,,not ready
+INC0011975,HR and payroll,KB0012,matched,0.4943,not ready
+INC0012480,Expenses and travel,KB0014,matched,0.5635,not ready
+INC0013029,HR and payroll,,none,0.0,none
+INC0013159,Access and accounts,,none,0.1338,none
+INC0013382,Email and calendar,KB0004,linked,,not ready
+INC0013545,Software,KB0009,matched,0.5846,not ready
+INC0010935,Hardware,KB0007,linked,,ready
+INC0010943,Hardware,KB0008,linked,,ready
+INC0010988,HR and payroll,KB0012,matched,0.3938,not ready
+INC0011159,Network and remote access,KB0011,linked,,not ready
+INC0011166,Access and accounts,KB0003,matched,0.4146,ready
+INC0011181,Hardware,KB0006,matched,0.4361,not ready
+INC0011534,Access and accounts,KB0001,matched,0.2355,ready
+INC0011686,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0011941,Hardware,KB0008,matched,0.4422,ready
+INC0012007,Expenses and travel,KB0013,linked,,not ready
+INC0012146,Expenses and travel,KB0013,matched,0.4456,not ready
+INC0012324,Access and accounts,KB0001,matched,0.341,ready
+INC0012457,Software,KB0010,matched,0.5004,ready
+INC0012493,Network and remote access,,none,0.1202,none
+INC0012504,Access and accounts,KB0003,matched,0.4302,ready
+INC0012598,Access and accounts,KB0001,matched,0.3189,ready
+INC0013036,HR and payroll,,none,0.0,none
+INC0013045,Software,KB0009,linked,,not ready
+INC0013103,Hardware,KB0007,matched,0.5384,ready
+INC0013151,Access and accounts,KB0001,matched,0.3161,ready
+INC0013556,Network and remote access,,none,0.0,none
+INC0013589,Hardware,KB0006,matched,0.4283,not ready
+INC0010131,Software,KB0010,matched,0.4076,ready
+INC0010288,HR and payroll,,none,0.0,none
+INC0010463,Access and accounts,KB0001,linked,,ready
+INC0010590,Expenses and travel,,none,0.1396,none
+INC0011142,Access and accounts,KB0001,matched,0.3864,ready
+INC0011233,Hardware,KB0008,matched,0.4865,ready
+INC0011323,Hardware,KB0008,matched,0.6204,ready
+INC0011453,Expenses and travel,KB0013,linked,,not ready
+INC0011493,Access and accounts,KB0001,linked,,ready
+INC0011704,Hardware,KB0007,matched,0.4127,ready
+INC0011708,Access and accounts,KB0003,matched,0.4594,ready
+INC0012263,Hardware,KB0007,matched,0.6183,ready
+INC0012853,Access and accounts,KB0001,matched,0.3168,ready
+INC0012987,Hardware,KB0006,linked,,not ready
+INC0013069,Hardware,KB0006,matched,0.414,not ready
+INC0013483,Hardware,KB0008,matched,0.4865,ready
+INC0010147,Hardware,KB0007,matched,0.4127,ready
+INC0010215,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0010361,Software,KB0009,matched,0.4864,not ready
+INC0011152,Expenses and travel,,none,0.1047,none
+INC0011194,Access and accounts,KB0001,matched,0.3161,ready
+INC0012460,Access and accounts,KB0001,matched,0.341,ready
+INC0012898,Access and accounts,,none,0.1024,none
+INC0013358,Email and calendar,KB0004,linked,,not ready
+INC0013454,Hardware,KB0008,matched,0.3277,ready
+INC0010836,Email and calendar,KB0005,linked,,not ready
+INC0010927,Software,KB0009,linked,,not ready
+INC0011050,Access and accounts,KB0001,matched,0.3161,ready
+INC0011184,Access and accounts,KB0001,matched,0.3161,ready
+INC0011552,Access and accounts,KB0003,matched,0.4048,ready
+INC0011603,Access and accounts,KB0003,matched,0.4594,ready
+INC0011721,Network and remote access,,none,0.0756,none
+INC0011754,Access and accounts,KB0001,matched,0.3189,ready
+INC0011848,Access and accounts,KB0001,matched,0.3189,ready
+INC0011894,Expenses and travel,KB0014,matched,0.4991,not ready
+INC0012027,Expenses and travel,,none,0.1387,none
+INC0012090,Software,KB0009,matched,0.3615,not ready
+INC0012186,Email and calendar,KB0004,matched,0.5633,not ready
+INC0012404,Access and accounts,KB0003,linked,,ready
+INC0012572,Access and accounts,KB0003,matched,0.4594,ready
+INC0012998,Expenses and travel,,none,0.1047,none
+INC0013009,Hardware,KB0006,linked,,not ready
+INC0013068,Email and calendar,KB0005,matched,0.4451,not ready
+INC0013179,Expenses and travel,,none,0.1387,none
+INC0010457,Hardware,KB0006,linked,,not ready
+INC0010534,Hardware,KB0006,matched,0.4833,not ready
+INC0010717,Access and accounts,KB0001,linked,,ready
+INC0010762,Expenses and travel,,none,0.1387,none
+INC0010820,Access and accounts,KB0001,matched,0.3161,ready
+INC0010964,Access and accounts,KB0001,matched,0.341,ready
+INC0011065,Access and accounts,KB0001,matched,0.3864,ready
+INC0011170,HR and payroll,KB0012,matched,0.4943,not ready
+INC0011210,Software,KB0009,matched,0.4864,not ready
+INC0011386,Hardware,KB0007,linked,,ready
+INC0011576,Expenses and travel,KB0014,matched,0.4991,not ready
+INC0011859,Network and remote access,,none,0.1379,none
+INC0011926,HR and payroll,,none,0.0,none
+INC0012078,Access and accounts,KB0001,matched,0.3161,ready
+INC0012225,Expenses and travel,KB0013,matched,0.396,not ready
+INC0012243,Expenses and travel,KB0014,linked,,not ready
+INC0012360,HR and payroll,KB0012,linked,,not ready
+INC0012371,Hardware,KB0008,matched,0.4634,ready
+INC0012430,Access and accounts,KB0003,linked,,ready
+INC0012502,Access and accounts,KB0001,linked,,ready
+INC0012529,Email and calendar,KB0004,linked,,not ready
+INC0013115,Access and accounts,KB0015,matched,0.3559,not ready
+INC0013192,HR and payroll,KB0012,matched,0.5592,not ready
+INC0013232,Software,KB0010,linked,,ready
+INC0010001,Access and accounts,KB0001,matched,0.4383,ready
+INC0010436,Expenses and travel,KB0014,matched,0.5635,not ready
+INC0010477,Network and remote access,,none,0.1202,none
+INC0010609,Hardware,KB0007,matched,0.6183,ready
+INC0010791,Email and calendar,KB0004,matched,0.5633,not ready
+INC0010798,Access and accounts,KB0001,matched,0.341,ready
+INC0010936,Access and accounts,KB0015,matched,0.3691,not ready
+INC0011442,Access and accounts,KB0003,matched,0.4594,ready
+INC0011459,Access and accounts,KB0003,matched,0.3584,ready
+INC0011535,Hardware,KB0007,linked,,ready
+INC0011545,HR and payroll,KB0012,matched,0.2791,not ready
+INC0011583,Software,KB0010,matched,0.5004,ready
+INC0012052,HR and payroll,KB0012,linked,,not ready
+INC0012200,Hardware,KB0007,matched,0.5384,ready
+INC0012303,Network and remote access,,none,0.1279,none
+INC0012390,Expenses and travel,,none,0.1387,none
+INC0012726,Access and accounts,KB0001,matched,0.3161,ready
+INC0012758,Access and accounts,KB0015,linked,,not ready
+INC0013106,Email and calendar,KB0004,matched,0.5762,not ready
+INC0013496,Network and remote access,,none,0.0,none
+INC0013536,Access and accounts,KB0003,linked,,ready
+INC0013591,Hardware,KB0007,linked,,ready
+INC0010093,Access and accounts,KB0015,matched,0.3559,not ready
+INC0010187,Network and remote access,,none,0.1202,none
+INC0010443,Hardware,KB0006,linked,,not ready
+INC0010539,Expenses and travel,KB0013,linked,,not ready
+INC0010610,Hardware,KB0006,matched,0.4283,not ready
+INC0010824,Email and calendar,KB0005,matched,0.5144,not ready
+INC0010851,Access and accounts,KB0001,matched,0.4383,ready
+INC0010892,Access and accounts,KB0001,matched,0.4383,ready
+INC0011230,Hardware,KB0006,linked,,not ready
+INC0011497,Expenses and travel,,none,0.0987,none
+INC0011878,Email and calendar,KB0004,linked,,not ready
+INC0012103,Email and calendar,KB0004,matched,0.5501,not ready
+INC0012125,Email and calendar,KB0005,matched,0.6861,not ready
+INC0012431,Access and accounts,KB0001,matched,0.4383,ready
+INC0012532,Software,KB0010,matched,0.5004,ready
+INC0012688,Network and remote access,KB0011,matched,0.46,not ready
+INC0012724,Expenses and travel,,none,0.1054,none
+INC0013088,Email and calendar,KB0004,matched,0.556,not ready
+INC0013195,Hardware,KB0007,linked,,ready
+INC0010269,Expenses and travel,KB0014,matched,0.5122,not ready
+INC0010352,Hardware,KB0006,matched,0.4321,not ready
+INC0010716,HR and payroll,KB0012,matched,0.3337,not ready
+INC0010915,Access and accounts,KB0001,matched,0.3161,ready
+INC0011121,Hardware,KB0007,linked,,ready
+INC0011128,Software,KB0009,matched,0.3615,not ready
+INC0011129,Software,KB0009,matched,0.5846,not ready
+INC0011401,Access and accounts,,none,0.1338,none
+INC0011406,HR and payroll,,none,0.0,none
+INC0011455,Access and accounts,KB0001,linked,,ready
+INC0012016,Access and accounts,KB0003,matched,0.4594,ready
+INC0012284,Access and accounts,KB0015,linked,,not ready
+INC0012342,Access and accounts,KB0001,matched,0.341,ready
+INC0012349,Access and accounts,KB0001,matched,0.3372,ready
+INC0012383,Expenses and travel,,none,0.1387,none
+INC0012631,Software,KB0010,linked,,ready
+INC0012657,Network and remote access,,none,0.0,none
+INC0012914,Expenses and travel,KB0014,linked,,not ready
+INC0013105,Hardware,KB0008,matched,0.544,ready
+INC0013189,HR and payroll,KB0012,linked,,not ready
+INC0013303,Access and accounts,KB0001,linked,,ready
+INC0013600,Access and accounts,KB0003,matched,0.4146,ready
+INC0010064,Access and accounts,KB0015,linked,,not ready
+INC0010092,Access and accounts,KB0003,matched,0.4302,ready
+INC0010623,Network and remote access,,none,0.0,none
+INC0010652,Hardware,KB0007,matched,0.6183,ready
+INC0010759,Hardware,KB0008,matched,0.3499,ready
+INC0011375,Network and remote access,KB0011,matched,0.4344,not ready
+INC0011449,Network and remote access,KB0011,matched,0.46,not ready
+INC0011500,Network and remote access,,none,0.0,none
+INC0011556,Access and accounts,KB0003,linked,,ready
+INC0011747,Hardware,KB0006,matched,0.4283,not ready
+INC0011791,Access and accounts,KB0001,matched,0.3161,ready
+INC0011874,HR and payroll,KB0012,matched,0.3337,not ready
+INC0012310,Email and calendar,KB0004,matched,0.4414,not ready
+INC0012426,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0013033,Expenses and travel,KB0013,linked,,not ready
+INC0013049,Software,KB0010,matched,0.5004,ready
+INC0013141,HR and payroll,KB0012,matched,0.3337,not ready
+INC0013458,Software,KB0009,matched,0.401,not ready
+INC0013498,Network and remote access,KB0011,matched,0.46,not ready
+INC0013597,Expenses and travel,,none,0.1396,none
+INC0010359,Access and accounts,KB0001,linked,,ready
+INC0010512,Expenses and travel,KB0014,matched,0.4357,not ready
+INC0010754,Network and remote access,,none,0.0,none
+INC0011099,Hardware,KB0008,matched,0.4634,ready
+INC0011373,Access and accounts,KB0001,linked,,ready
+INC0011438,Hardware,KB0006,matched,0.4833,not ready
+INC0011446,Software,KB0010,linked,,ready
+INC0011707,Software,KB0009,matched,0.3615,not ready
+INC0012018,Access and accounts,KB0015,matched,0.4571,not ready
+INC0012160,Software,KB0010,matched,0.4223,ready
+INC0012173,Software,KB0010,matched,0.4797,ready
+INC0012181,Hardware,KB0007,matched,0.6183,ready
+INC0012268,Expenses and travel,,none,0.1054,none
+INC0012446,Network and remote access,KB0011,linked,,not ready
+INC0013137,Access and accounts,KB0015,linked,,not ready
+INC0013411,Hardware,KB0008,matched,0.4865,ready
+INC0010349,Access and accounts,KB0001,matched,0.3189,ready
+INC0010551,Network and remote access,KB0011,matched,0.6535,not ready
+INC0010591,Hardware,KB0008,matched,0.6204,ready
+INC0010634,HR and payroll,KB0012,matched,0.4728,not ready
+INC0010738,Hardware,KB0008,linked,,ready
+INC0010963,Email and calendar,KB0005,linked,,not ready
+INC0011462,HR and payroll,KB0012,matched,0.4127,not ready
+INC0011521,Access and accounts,KB0001,matched,0.3161,ready
+INC0011561,Access and accounts,KB0001,linked,,ready
+INC0011573,Email and calendar,KB0004,linked,,not ready
+INC0011768,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0011873,Expenses and travel,,none,0.1396,none
+INC0011970,Hardware,KB0008,linked,,ready
+INC0012210,Expenses and travel,,none,0.1387,none
+INC0012530,Email and calendar,KB0004,linked,,not ready
+INC0012541,Network and remote access,,none,0.0,none
+INC0012619,Email and calendar,KB0004,matched,0.5762,not ready
+INC0012780,Access and accounts,KB0003,matched,0.4048,ready
+INC0013075,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0013091,Hardware,KB0008,matched,0.6204,ready
+INC0013564,HR and payroll,KB0012,matched,0.4728,not ready
+INC0010066,Hardware,KB0006,linked,,not ready
+INC0010135,Software,KB0010,matched,0.4797,ready
+INC0010199,Access and accounts,KB0001,matched,0.3161,ready
+INC0010257,Access and accounts,KB0001,linked,,ready
+INC0010574,Software,KB0009,matched,0.3615,not ready
+INC0010755,Access and accounts,KB0001,linked,,ready
+INC0011014,Access and accounts,KB0001,matched,0.3864,ready
+INC0011063,Hardware,KB0006,matched,0.4283,not ready
+INC0011485,Hardware,KB0007,matched,0.4127,ready
+INC0011538,Software,KB0010,linked,,ready
+INC0011551,Network and remote access,,none,0.0,none
+INC0011564,Software,KB0010,matched,0.4406,ready
+INC0011844,Access and accounts,KB0003,matched,0.3908,ready
+INC0012101,Hardware,KB0007,matched,0.5384,ready
+INC0012171,Network and remote access,,none,0.1202,none
+INC0012374,Software,KB0009,matched,0.4864,not ready
+INC0012830,Network and remote access,KB0011,linked,,not ready
+INC0012839,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0010335,HR and payroll,KB0012,matched,0.2663,not ready
+INC0010903,Email and calendar,KB0004,linked,,not ready
+INC0010917,Software,KB0010,matched,0.5004,ready
+INC0010950,Access and accounts,KB0015,linked,,not ready
+INC0011113,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0011255,Hardware,KB0006,linked,,not ready
+INC0011425,Software,KB0009,linked,,not ready
+INC0011490,Hardware,KB0006,matched,0.4283,not ready
+INC0011495,Email and calendar,KB0005,linked,,not ready
+INC0011590,Email and calendar,KB0004,matched,0.5501,not ready
+INC0011774,Network and remote access,,none,0.0,none
+INC0011785,Access and accounts,KB0001,matched,0.3864,ready
+INC0012094,Access and accounts,KB0001,matched,0.3161,ready
+INC0013456,Access and accounts,KB0001,matched,0.3161,ready
+INC0013461,HR and payroll,KB0012,matched,0.4943,not ready
+INC0013511,Network and remote access,,none,0.0756,none
+INC0010015,Email and calendar,KB0004,matched,0.5762,not ready
+INC0010017,Hardware,KB0006,linked,,not ready
+INC0010586,Access and accounts,KB0001,matched,0.3864,ready
+INC0010702,Software,KB0010,linked,,ready
+INC0010914,Expenses and travel,,none,0.1387,none
+INC0011025,Access and accounts,KB0001,matched,0.3864,ready
+INC0011197,Access and accounts,KB0015,matched,0.3198,not ready
+INC0011229,Email and calendar,KB0005,matched,0.8051,not ready
+INC0011273,Hardware,KB0006,matched,0.4833,not ready
+INC0011441,Expenses and travel,KB0013,matched,0.4758,not ready
+INC0011494,Access and accounts,KB0001,matched,0.3864,ready
+INC0011549,Software,KB0009,linked,,not ready
+INC0011567,Email and calendar,KB0004,matched,0.556,not ready
+INC0012318,Access and accounts,KB0003,matched,0.4594,ready
+INC0012483,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0012507,Network and remote access,,none,0.0,none
+INC0012605,HR and payroll,KB0012,linked,,not ready
+INC0012644,Expenses and travel,KB0014,matched,0.5635,not ready
+INC0012645,Expenses and travel,KB0014,matched,0.5133,not ready
+INC0013028,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0013035,Network and remote access,,none,0.1202,none
+INC0013054,Access and accounts,KB0001,matched,0.3217,ready
+INC0013111,Network and remote access,,none,0.0756,none
+INC0013362,Hardware,KB0006,matched,0.4283,not ready
+INC0013380,Hardware,KB0006,matched,0.4283,not ready
+INC0013434,Access and accounts,KB0001,linked,,ready
+INC0010038,Access and accounts,KB0001,matched,0.4383,ready
+INC0010403,Network and remote access,KB0011,matched,0.46,not ready
+INC0010560,Access and accounts,KB0001,linked,,ready
+INC0010942,Access and accounts,KB0001,matched,0.341,ready
+INC0011067,Software,KB0010,matched,0.4076,ready
+INC0011097,Access and accounts,KB0001,matched,0.4383,ready
+INC0011225,Expenses and travel,KB0014,linked,,not ready
+INC0011356,Network and remote access,KB0011,matched,0.46,not ready
+INC0011570,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0011623,Network and remote access,,none,0.1202,none
+INC0011751,Email and calendar,KB0004,matched,0.4291,not ready
+INC0011776,Access and accounts,KB0001,linked,,ready
+INC0011790,Access and accounts,KB0003,linked,,ready
+INC0012119,Email and calendar,KB0004,matched,0.556,not ready
+INC0012252,Hardware,KB0006,linked,,not ready
+INC0012782,Email and calendar,KB0005,matched,0.8051,not ready
+INC0012955,Access and accounts,KB0001,matched,0.341,ready
+INC0013025,Network and remote access,,none,0.0691,none
+INC0013181,Expenses and travel,,none,0.1396,none
+INC0013375,Access and accounts,KB0001,matched,0.3161,ready
+INC0013538,Access and accounts,KB0001,linked,,ready
+INC0010110,Hardware,KB0006,matched,0.4361,not ready
+INC0010185,Access and accounts,KB0015,matched,0.3691,not ready
+INC0010284,Network and remote access,,none,0.1779,none
+INC0011180,Access and accounts,KB0003,linked,,ready
+INC0011211,Hardware,KB0007,matched,0.6183,ready
+INC0011224,Hardware,KB0008,matched,0.6204,ready
+INC0011424,HR and payroll,,none,0.0,none
+INC0011430,HR and payroll,,none,0.0,none
+INC0011565,Access and accounts,KB0015,linked,,not ready
+INC0011663,Network and remote access,KB0011,matched,0.4344,not ready
+INC0012162,Access and accounts,KB0003,matched,0.4302,ready
+INC0012700,Software,KB0010,linked,,ready
+INC0012988,Network and remote access,,none,0.1779,none
+INC0013118,Email and calendar,KB0004,linked,,not ready
+INC0013253,Hardware,KB0008,matched,0.5246,ready
+INC0010006,HR and payroll,,none,0.0,none
+INC0010039,Network and remote access,,none,0.0,none
+INC0010146,Network and remote access,KB0011,linked,,not ready
+INC0010192,Access and accounts,KB0001,matched,0.3161,ready
+INC0010543,Hardware,KB0008,matched,0.4865,ready
+INC0011008,Hardware,KB0008,matched,0.4865,ready
+INC0011093,Access and accounts,KB0001,matched,0.2934,ready
+INC0011151,Hardware,KB0008,linked,,ready
+INC0011218,Access and accounts,KB0003,linked,,ready
+INC0011301,Network and remote access,,none,0.0,none
+INC0011593,Network and remote access,,none,0.1779,none
+INC0011749,HR and payroll,KB0012,linked,,not ready
+INC0011765,Software,KB0010,matched,0.4797,ready
+INC0011812,HR and payroll,KB0012,matched,0.3337,not ready
+INC0011909,Hardware,KB0007,linked,,ready
+INC0012066,Expenses and travel,KB0014,matched,0.5635,not ready
+INC0012421,Hardware,KB0006,linked,,not ready
+INC0012890,Software,KB0009,matched,0.3816,not ready
+INC0012910,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0012980,Software,KB0009,matched,0.3615,not ready
+INC0013011,Software,KB0010,matched,0.5004,ready
+INC0013272,HR and payroll,KB0012,matched,0.5592,not ready
+INC0013273,Expenses and travel,,none,0.1396,none
+INC0013389,Email and calendar,KB0004,matched,0.5762,not ready
+INC0013425,Hardware,KB0006,matched,0.4283,not ready
+INC0013476,Hardware,KB0006,matched,0.4833,not ready
+INC0013484,Access and accounts,KB0001,matched,0.4383,ready
+INC0013581,Software,KB0009,linked,,not ready
+INC0010079,Software,KB0010,matched,0.4797,ready
+INC0010105,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0010651,Email and calendar,KB0004,matched,0.4291,not ready
+INC0010672,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0010835,Hardware,KB0006,matched,0.4283,not ready
+INC0010941,Email and calendar,KB0004,matched,0.5762,not ready
+INC0010987,Network and remote access,KB0011,linked,,not ready
+INC0011085,Software,KB0010,matched,0.5004,ready
+INC0011179,Access and accounts,KB0003,matched,0.3908,ready
+INC0011331,HR and payroll,,none,0.0,none
+INC0011480,HR and payroll,KB0012,matched,0.3337,not ready
+INC0011810,Access and accounts,KB0003,matched,0.4146,ready
+INC0011877,HR and payroll,KB0012,linked,,not ready
+INC0011922,Access and accounts,KB0001,matched,0.4383,ready
+INC0012053,Email and calendar,KB0005,matched,0.8051,not ready
+INC0012147,Network and remote access,,none,0.0756,none
+INC0012364,Access and accounts,KB0003,matched,0.4302,ready
+INC0012471,Network and remote access,KB0011,linked,,not ready
+INC0012613,Email and calendar,KB0004,matched,0.494,not ready
+INC0013056,Hardware,KB0008,matched,0.6204,ready
+INC0013066,Hardware,KB0008,matched,0.6204,ready
+INC0013211,Access and accounts,KB0003,linked,,ready
+INC0013238,Network and remote access,,none,0.1379,none
+INC0010115,Access and accounts,KB0001,matched,0.3161,ready
+INC0010125,Email and calendar,KB0005,linked,,not ready
+INC0010263,Email and calendar,KB0004,matched,0.385,not ready
+INC0010328,Hardware,KB0007,matched,0.4816,ready
+INC0010507,Access and accounts,KB0001,linked,,ready
+INC0010734,Expenses and travel,,none,0.0981,none
+INC0010832,Software,KB0009,linked,,not ready
+INC0010976,Access and accounts,KB0001,linked,,ready
+INC0011011,Network and remote access,KB0011,linked,,not ready
+INC0011041,Network and remote access,,none,0.0,none
+INC0011311,Network and remote access,,none,0.0,none
+INC0011337,Hardware,KB0006,matched,0.4283,not ready
+INC0011389,Hardware,KB0006,matched,0.4283,not ready
+INC0011431,Access and accounts,KB0001,matched,0.341,ready
+INC0011435,Access and accounts,KB0015,matched,0.4571,not ready
+INC0011654,Expenses and travel,,none,0.1387,none
+INC0011681,Access and accounts,KB0001,matched,0.3864,ready
+INC0011806,Email and calendar,KB0004,matched,0.5762,not ready
+INC0011834,Access and accounts,KB0003,linked,,ready
+INC0012005,Access and accounts,KB0003,linked,,ready
+INC0012259,Access and accounts,KB0001,matched,0.2355,ready
+INC0012407,Hardware,KB0008,linked,,ready
+INC0012456,Network and remote access,,none,0.0,none
+INC0012575,Expenses and travel,KB0013,linked,,not ready
+INC0012902,Access and accounts,KB0015,linked,,not ready
+INC0013042,Network and remote access,KB0011,linked,,not ready
+INC0013305,Software,KB0009,matched,0.4864,not ready
+INC0013311,Software,KB0009,matched,0.3615,not ready
+INC0010051,Email and calendar,KB0005,matched,0.5144,not ready
+INC0010120,Access and accounts,KB0001,matched,0.2355,ready
+INC0010489,Software,KB0010,linked,,ready
+INC0010523,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0010906,Access and accounts,KB0003,matched,0.4302,ready
+INC0011012,Access and accounts,KB0003,linked,,ready
+INC0011057,Email and calendar,KB0004,linked,,not ready
+INC0011400,Access and accounts,KB0003,matched,0.4146,ready
+INC0011515,Expenses and travel,,none,0.1387,none
+INC0011588,Email and calendar,KB0004,linked,,not ready
+INC0011597,HR and payroll,,none,0.0,none
+INC0011658,Software,KB0010,matched,0.4797,ready
+INC0011819,Access and accounts,KB0001,linked,,ready
+INC0011981,Software,KB0010,linked,,ready
+INC0012079,HR and payroll,KB0012,linked,,not ready
+INC0012207,Network and remote access,,none,0.0,none
+INC0012437,Hardware,KB0006,linked,,not ready
+INC0012479,Hardware,KB0007,matched,0.4127,ready
+INC0012561,Access and accounts,KB0003,matched,0.4302,ready
+INC0012632,Expenses and travel,KB0014,matched,0.5133,not ready
+INC0012783,Email and calendar,KB0004,matched,0.5633,not ready
+INC0013158,HR and payroll,KB0012,matched,0.4728,not ready
+INC0013268,Access and accounts,KB0001,matched,0.3864,ready
+INC0013325,Network and remote access,KB0011,matched,0.4344,not ready
+INC0013329,Email and calendar,KB0005,linked,,not ready
+INC0013424,Expenses and travel,,none,0.0987,none
+INC0010407,HR and payroll,,none,0.0,none
+INC0010780,Access and accounts,KB0001,matched,0.3346,ready
+INC0011174,Email and calendar,KB0005,linked,,not ready
+INC0011269,Access and accounts,KB0001,matched,0.3161,ready
+INC0011274,Access and accounts,KB0003,linked,,ready
+INC0011684,Access and accounts,KB0001,matched,0.3864,ready
+INC0011809,Hardware,KB0007,matched,0.4127,ready
+INC0011856,Email and calendar,KB0004,linked,,not ready
+INC0012408,Access and accounts,KB0001,matched,0.3161,ready
+INC0012511,Access and accounts,KB0001,linked,,ready
+INC0012896,Email and calendar,KB0004,matched,0.4291,not ready
+INC0013098,Network and remote access,,none,0.0,none
+INC0013114,Access and accounts,KB0001,matched,0.3161,ready
+INC0013331,Expenses and travel,KB0013,linked,,not ready
+INC0013452,Access and accounts,KB0015,linked,,not ready
+INC0010114,Software,KB0010,matched,0.4076,ready
+INC0010478,Access and accounts,KB0003,matched,0.4302,ready
+INC0010719,Software,KB0009,matched,0.5846,not ready
+INC0011020,Access and accounts,KB0001,matched,0.3161,ready
+INC0011305,Access and accounts,KB0001,linked,,ready
+INC0011383,HR and payroll,KB0012,matched,0.4127,not ready
+INC0011447,Email and calendar,KB0004,matched,0.4291,not ready
+INC0011502,Network and remote access,KB0011,linked,,not ready
+INC0011697,Hardware,KB0007,matched,0.5644,ready
+INC0011734,Expenses and travel,,none,0.1387,none
+INC0011781,Access and accounts,KB0001,matched,0.3032,ready
+INC0011793,Network and remote access,,none,0.0,none
+INC0012591,Network and remote access,,none,0.0,none
+INC0012772,Access and accounts,KB0001,matched,0.3217,ready
+INC0012787,Network and remote access,KB0011,matched,0.3541,not ready
+INC0012797,Expenses and travel,,none,0.1387,none
+INC0012810,Access and accounts,KB0015,matched,0.4571,not ready
+INC0012959,Email and calendar,KB0005,linked,,not ready
+INC0013031,Expenses and travel,,none,0.1396,none
+INC0013131,Access and accounts,KB0001,linked,,ready
+INC0013588,Email and calendar,KB0005,matched,0.8051,not ready
+INC0010209,Expenses and travel,,none,0.0981,none
+INC0010550,HR and payroll,,none,0.0,none
+INC0010597,Access and accounts,KB0001,linked,,ready
+INC0010611,Network and remote access,,none,0.1202,none
+INC0010770,Expenses and travel,,none,0.1387,none
+INC0011728,Software,KB0009,matched,0.4864,not ready
+INC0012344,Software,KB0010,matched,0.4797,ready
+INC0012442,Network and remote access,,none,0.0,none
+INC0012649,Expenses and travel,KB0013,matched,0.4456,not ready
+INC0012818,Access and accounts,KB0003,linked,,ready
+INC0013119,HR and payroll,KB0012,matched,0.2791,not ready
+INC0013148,Network and remote access,,none,0.0,none
+INC0013154,Hardware,KB0006,matched,0.4361,not ready
+INC0013517,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0010019,Expenses and travel,KB0013,matched,0.4456,not ready
+INC0010819,Hardware,KB0008,matched,0.4865,ready
+INC0011254,Software,KB0010,matched,0.5004,ready
+INC0011517,Network and remote access,KB0011,linked,,not ready
+INC0011574,Access and accounts,,none,0.108,none
+INC0011667,Access and accounts,KB0015,linked,,not ready
+INC0011792,Access and accounts,KB0001,linked,,ready
+INC0011864,Network and remote access,,none,0.1779,none
+INC0012129,Hardware,KB0006,matched,0.348,not ready
+INC0012357,Expenses and travel,,none,0.1387,none
+INC0012453,Network and remote access,,none,0.1279,none
+INC0012592,Access and accounts,KB0001,matched,0.2934,ready
+INC0012656,Email and calendar,KB0004,linked,,not ready
+INC0013202,Email and calendar,KB0005,linked,,not ready
+INC0013333,Access and accounts,KB0001,matched,0.3161,ready
+INC0013348,HR and payroll,KB0012,matched,0.3938,not ready
+INC0013516,Hardware,KB0007,linked,,ready
+INC0013577,Access and accounts,KB0001,linked,,ready
+INC0013579,Hardware,KB0006,matched,0.4283,not ready
+INC0010116,Expenses and travel,,none,0.0981,none
+INC0010358,Expenses and travel,KB0014,matched,0.4197,not ready
+INC0010466,Access and accounts,KB0015,linked,,not ready
+INC0010975,Hardware,KB0006,matched,0.4833,not ready
+INC0011237,Hardware,KB0006,matched,0.4833,not ready
+INC0011575,HR and payroll,KB0012,linked,,not ready
+INC0011753,Access and accounts,KB0001,matched,0.341,ready
+INC0011802,Access and accounts,KB0001,linked,,ready
+INC0012087,Access and accounts,KB0003,matched,0.4302,ready
+INC0012433,Access and accounts,KB0001,linked,,ready
+INC0012714,Expenses and travel,,none,0.1387,none
+INC0013184,Hardware,KB0007,linked,,ready
+INC0013199,Hardware,KB0007,matched,0.6183,ready
+INC0010023,Access and accounts,KB0001,matched,0.3864,ready
+INC0010029,Hardware,KB0006,linked,,not ready
+INC0010062,Software,KB0010,matched,0.5004,ready
+INC0010179,Access and accounts,KB0001,linked,,ready
+INC0010336,Software,KB0010,matched,0.4797,ready
+INC0010375,Access and accounts,KB0001,linked,,ready
+INC0010552,Access and accounts,KB0003,matched,0.4146,ready
+INC0010707,Email and calendar,KB0004,matched,0.5762,not ready
+INC0010792,Access and accounts,KB0001,linked,,ready
+INC0011158,Software,KB0010,matched,0.5004,ready
+INC0011291,Network and remote access,,none,0.0,none
+INC0011390,Network and remote access,,none,0.0,none
+INC0011522,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0011671,Access and accounts,KB0001,linked,,ready
+INC0011698,Access and accounts,KB0001,matched,0.3189,ready
+INC0011702,Software,KB0009,matched,0.4864,not ready
+INC0011713,Access and accounts,KB0001,matched,0.3189,ready
+INC0012011,Access and accounts,KB0001,matched,0.3032,ready
+INC0012177,Hardware,KB0008,linked,,ready
+INC0012386,Access and accounts,KB0001,matched,0.3189,ready
+INC0012401,Expenses and travel,,none,0.1387,none
+INC0012455,Access and accounts,KB0003,matched,0.4302,ready
+INC0012773,Access and accounts,KB0001,linked,,ready
+INC0013034,Access and accounts,KB0001,linked,,ready
+INC0013173,HR and payroll,KB0012,linked,,not ready
+INC0013356,Access and accounts,KB0001,matched,0.341,ready
+INC0013368,Software,KB0009,matched,0.3615,not ready
+INC0013410,Email and calendar,KB0005,linked,,not ready
+INC0010320,HR and payroll,KB0012,linked,,not ready
+INC0010548,Access and accounts,KB0003,matched,0.4594,ready
+INC0010571,Email and calendar,KB0005,matched,0.6861,not ready
+INC0010929,Hardware,KB0007,matched,0.5384,ready
+INC0011087,Hardware,KB0006,matched,0.4283,not ready
+INC0011266,Access and accounts,KB0001,matched,0.2739,ready
+INC0011737,Email and calendar,KB0004,matched,0.4291,not ready
+INC0011932,Hardware,KB0007,matched,0.4127,ready
+INC0012026,Expenses and travel,KB0014,matched,0.4197,not ready
+INC0012168,Network and remote access,,none,0.0691,none
+INC0012253,Expenses and travel,,none,0.0981,none
+INC0012470,Expenses and travel,,none,0.1387,none
+INC0012526,Access and accounts,KB0001,matched,0.3161,ready
+INC0012792,Hardware,KB0006,matched,0.4833,not ready
+INC0013022,Access and accounts,KB0015,matched,0.3498,not ready
+INC0013453,HR and payroll,KB0012,linked,,not ready
+INC0010035,Access and accounts,KB0003,matched,0.4594,ready
+INC0010338,Hardware,KB0007,matched,0.4816,ready
+INC0010344,Access and accounts,KB0015,linked,,not ready
+INC0010528,Email and calendar,KB0004,linked,,not ready
+INC0010708,HR and payroll,KB0012,matched,0.3337,not ready
+INC0011245,Hardware,KB0007,matched,0.558,ready
+INC0011481,Network and remote access,,none,0.0,none
+INC0011950,Hardware,KB0007,matched,0.4816,ready
+INC0011985,Software,KB0009,matched,0.4864,not ready
+INC0012156,Hardware,KB0006,linked,,not ready
+INC0012495,Access and accounts,KB0001,matched,0.3161,ready
+INC0012763,Network and remote access,,none,0.0,none
+INC0012887,Software,KB0009,linked,,not ready
+INC0012935,Software,KB0010,linked,,ready
+INC0012971,Software,KB0010,linked,,ready
+INC0012981,Access and accounts,KB0003,matched,0.4594,ready
+INC0013095,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0013150,Expenses and travel,,none,0.1387,none
+INC0013440,Hardware,KB0006,matched,0.4833,not ready
+INC0010137,Software,KB0009,matched,0.2951,not ready
+INC0010208,Software,KB0010,linked,,ready
+INC0010270,Network and remote access,KB0011,matched,0.5336,not ready
+INC0010334,Access and accounts,KB0001,matched,0.4383,ready
+INC0010713,Network and remote access,,none,0.1779,none
+INC0010796,Access and accounts,KB0001,linked,,ready
+INC0011328,Software,KB0010,matched,0.4223,ready
+INC0011352,Network and remote access,,none,0.1779,none
+INC0011426,Software,KB0010,matched,0.4797,ready
+INC0011498,Access and accounts,KB0001,matched,0.3161,ready
+INC0011568,Hardware,KB0008,linked,,ready
+INC0011892,Hardware,KB0006,linked,,not ready
+INC0012020,Access and accounts,KB0001,matched,0.3161,ready
+INC0012029,Expenses and travel,,none,0.1396,none
+INC0012088,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0012142,HR and payroll,KB0012,matched,0.3337,not ready
+INC0012638,Access and accounts,KB0001,matched,0.3161,ready
+INC0012836,HR and payroll,KB0012,linked,,not ready
+INC0012864,Hardware,KB0007,matched,0.4127,ready
+INC0012979,HR and payroll,KB0012,linked,,not ready
+INC0010004,Hardware,KB0006,matched,0.4833,not ready
+INC0010089,Access and accounts,KB0001,matched,0.4383,ready
+INC0010371,Hardware,KB0008,linked,,ready
+INC0010603,Hardware,KB0008,matched,0.4634,ready
+INC0010642,Network and remote access,,none,0.0,none
+INC0010706,Hardware,KB0007,linked,,ready
+INC0011066,Access and accounts,KB0001,matched,0.2495,ready
+INC0011101,Access and accounts,KB0003,matched,0.4594,ready
+INC0011364,Hardware,KB0008,linked,,ready
+INC0011365,Access and accounts,KB0001,linked,,ready
+INC0011803,Network and remote access,KB0011,matched,0.4344,not ready
+INC0011988,HR and payroll,KB0012,linked,,not ready
+INC0012107,Network and remote access,,none,0.0,none
+INC0012136,Access and accounts,KB0001,matched,0.341,ready
+INC0012189,Hardware,KB0007,matched,0.6183,ready
+INC0012380,HR and payroll,,none,0.0,none
+INC0012445,HR and payroll,,none,0.0,none
+INC0012582,Network and remote access,,none,0.0,none
+INC0013010,Network and remote access,,none,0.1779,none
+INC0013264,Expenses and travel,,none,0.1387,none
+INC0013318,HR and payroll,,none,0.0,none
+INC0013373,Access and accounts,KB0001,matched,0.3864,ready
+INC0013583,Access and accounts,KB0003,matched,0.4594,ready
+INC0010027,Network and remote access,,none,0.0,none
+INC0010426,Access and accounts,KB0003,matched,0.3701,ready
+INC0010658,Expenses and travel,KB0014,matched,0.4197,not ready
+INC0011231,Network and remote access,KB0011,linked,,not ready
+INC0011384,HR and payroll,KB0012,matched,0.4728,not ready
+INC0011653,Expenses and travel,,none,0.1387,none
+INC0011723,HR and payroll,,none,0.0,none
+INC0012192,Expenses and travel,,none,0.1396,none
+INC0012275,Email and calendar,KB0004,matched,0.5762,not ready
+INC0012725,Expenses and travel,,none,0.1387,none
+INC0012789,Network and remote access,,none,0.0,none
+INC0012953,Software,KB0009,matched,0.3615,not ready
+INC0013003,Access and accounts,KB0001,matched,0.4383,ready
+INC0013347,Access and accounts,KB0015,matched,0.3559,not ready
+INC0010009,Hardware,KB0008,matched,0.3277,ready
+INC0010048,Access and accounts,KB0001,matched,0.4383,ready
+INC0010081,HR and payroll,,none,0.0,none
+INC0010097,Software,KB0009,linked,,not ready
+INC0010104,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0010108,Access and accounts,KB0001,linked,,ready
+INC0010236,Access and accounts,KB0001,matched,0.2355,ready
+INC0010280,Software,KB0009,linked,,not ready
+INC0010308,Email and calendar,KB0004,linked,,not ready
+INC0010395,Email and calendar,KB0005,matched,0.6861,not ready
+INC0010462,Software,KB0009,matched,0.2951,not ready
+INC0010554,Hardware,KB0008,matched,0.6204,ready
+INC0010576,Network and remote access,,none,0.0,none
+INC0010600,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0010800,Hardware,KB0007,linked,,ready
+INC0010812,Software,KB0010,matched,0.5004,ready
+INC0011203,Software,KB0009,matched,0.3615,not ready
+INC0011491,Hardware,KB0007,linked,,ready
+INC0011560,Hardware,KB0008,linked,,ready
+INC0011933,Software,KB0009,linked,,not ready
+INC0012022,Software,KB0009,matched,0.3816,not ready
+INC0012128,Access and accounts,KB0001,matched,0.3161,ready
+INC0012420,Access and accounts,KB0001,matched,0.3161,ready
+INC0012585,Expenses and travel,,none,0.1047,none
+INC0012609,Access and accounts,KB0003,matched,0.4146,ready
+INC0012635,Hardware,KB0007,linked,,ready
+INC0012684,Network and remote access,,none,0.0,none
+INC0013191,HR and payroll,KB0012,matched,0.4943,not ready
+INC0013407,Email and calendar,KB0004,matched,0.385,not ready
+INC0013561,Expenses and travel,KB0014,linked,,not ready
+INC0010030,Hardware,KB0007,matched,0.6183,ready
+INC0010525,Access and accounts,KB0001,matched,0.3161,ready
+INC0010676,Hardware,KB0007,matched,0.5644,ready
+INC0010765,Expenses and travel,KB0013,linked,,not ready
+INC0010816,Network and remote access,,none,0.1202,none
+INC0010839,Network and remote access,,none,0.1779,none
+INC0011112,Access and accounts,KB0001,matched,0.3161,ready
+INC0011977,Network and remote access,,none,0.1202,none
+INC0012055,Access and accounts,KB0003,matched,0.4146,ready
+INC0012278,Access and accounts,KB0001,matched,0.2629,ready
+INC0012345,Email and calendar,KB0004,linked,,not ready
+INC0012350,Access and accounts,KB0001,matched,0.3161,ready
+INC0012405,Hardware,KB0008,matched,0.6204,ready
+INC0012518,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0012816,Access and accounts,KB0001,linked,,ready
+INC0013228,Hardware,KB0007,matched,0.6183,ready
+INC0010101,HR and payroll,KB0012,linked,,not ready
+INC0010109,Network and remote access,KB0011,linked,,not ready
+INC0010151,Access and accounts,,none,0.1338,none
+INC0010476,Access and accounts,KB0001,matched,0.3161,ready
+INC0010488,Email and calendar,KB0005,matched,0.5877,not ready
+INC0010692,Access and accounts,KB0001,matched,0.3161,ready
+INC0010735,Access and accounts,KB0015,matched,0.3559,not ready
+INC0010986,Access and accounts,KB0003,matched,0.4146,ready
+INC0011279,Network and remote access,,none,0.1779,none
+INC0011357,Hardware,KB0006,matched,0.4819,not ready
+INC0011875,Access and accounts,KB0001,matched,0.3161,ready
+INC0012633,Expenses and travel,,none,0.1387,none
+INC0012791,Expenses and travel,KB0014,matched,0.5635,not ready
+INC0012927,Access and accounts,KB0003,matched,0.3693,ready
+INC0013217,Network and remote access,,none,0.1779,none
+INC0013239,Hardware,KB0006,matched,0.4283,not ready
+INC0010103,Expenses and travel,,none,0.1387,none
+INC0010124,Network and remote access,,none,0.0,none
+INC0010233,Access and accounts,KB0001,linked,,ready
+INC0010249,Access and accounts,KB0001,matched,0.2495,ready
+INC0010373,HR and payroll,KB0012,matched,0.5592,not ready
+INC0010537,Software,KB0009,linked,,not ready
+INC0010830,Access and accounts,KB0001,matched,0.2739,ready
+INC0010887,Software,KB0010,matched,0.5004,ready
+INC0011115,Hardware,KB0008,linked,,ready
+INC0011271,Network and remote access,,none,0.1202,none
+INC0011457,Network and remote access,,none,0.0691,none
+INC0011479,Network and remote access,KB0011,matched,0.46,not ready
+INC0011607,Email and calendar,KB0005,linked,,not ready
+INC0012208,HR and payroll,,none,0.0,none
+INC0012381,Network and remote access,KB0011,matched,0.6535,not ready
+INC0013071,Software,KB0009,linked,,not ready
+INC0013097,Software,KB0010,linked,,ready
+INC0013171,Access and accounts,KB0003,linked,,ready
+INC0013187,Access and accounts,KB0001,matched,0.2495,ready
+INC0013210,Hardware,KB0008,linked,,ready
+INC0013367,HR and payroll,,none,0.0,none
+INC0013527,Expenses and travel,KB0013,matched,0.4547,not ready
+INC0010133,Software,KB0010,matched,0.4406,ready
+INC0010182,Expenses and travel,KB0013,matched,0.4456,not ready
+INC0010777,HR and payroll,KB0012,matched,0.5592,not ready
+INC0010888,Expenses and travel,,none,0.1047,none
+INC0010956,Expenses and travel,KB0013,linked,,not ready
+INC0011094,HR and payroll,KB0012,linked,,not ready
+INC0011286,Software,KB0010,matched,0.4797,ready
+INC0011912,Access and accounts,KB0003,matched,0.4594,ready
+INC0011956,Access and accounts,KB0001,matched,0.3161,ready
+INC0012513,Network and remote access,,none,0.0,none
+INC0012544,Access and accounts,KB0001,matched,0.341,ready
+INC0013050,Software,KB0010,matched,0.5004,ready
+INC0013290,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0013553,Access and accounts,KB0001,matched,0.3864,ready
+INC0010045,Network and remote access,,none,0.0,none
+INC0010085,Software,KB0009,matched,0.3615,not ready
+INC0010102,Access and accounts,KB0001,matched,0.4383,ready
+INC0010294,Network and remote access,KB0011,matched,0.6535,not ready
+INC0010562,Access and accounts,KB0001,linked,,ready
+INC0010870,Hardware,KB0006,matched,0.4283,not ready
+INC0010909,HR and payroll,,none,0.0,none
+INC0011089,Network and remote access,,none,0.1779,none
+INC0011209,Hardware,KB0007,matched,0.6183,ready
+INC0011343,Network and remote access,,none,0.1779,none
+INC0012072,Expenses and travel,,none,0.0981,none
+INC0012267,Access and accounts,KB0001,matched,0.3161,ready
+INC0012517,Access and accounts,KB0001,linked,,ready
+INC0012607,Software,KB0009,matched,0.5846,not ready
+INC0012703,HR and payroll,,none,0.0,none
+INC0012757,HR and payroll,,none,0.0,none
+INC0012936,Expenses and travel,KB0013,linked,,not ready
+INC0012963,Access and accounts,KB0001,matched,0.341,ready
+INC0013128,Access and accounts,KB0001,matched,0.3161,ready
+INC0013350,Hardware,KB0006,linked,,not ready
+INC0010171,Software,KB0009,matched,0.4864,not ready
+INC0010442,Access and accounts,,none,0.1024,none
+INC0010493,Software,KB0009,matched,0.5846,not ready
+INC0010547,Hardware,KB0006,matched,0.4321,not ready
+INC0010608,Network and remote access,KB0011,matched,0.5569,not ready
+INC0010682,Expenses and travel,,none,0.1387,none
+INC0010743,Access and accounts,KB0001,matched,0.3032,ready
+INC0010769,Access and accounts,KB0001,linked,,ready
+INC0011246,Hardware,KB0007,matched,0.5644,ready
+INC0011298,Access and accounts,KB0001,matched,0.3864,ready
+INC0011327,HR and payroll,KB0012,matched,0.5592,not ready
+INC0011437,Expenses and travel,,none,0.1387,none
+INC0011540,Expenses and travel,KB0014,linked,,not ready
+INC0011621,Email and calendar,KB0004,matched,0.4291,not ready
+INC0012015,HR and payroll,KB0012,matched,0.2791,not ready
+INC0012121,Software,KB0009,matched,0.5846,not ready
+INC0012141,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0012170,Expenses and travel,KB0014,linked,,not ready
+INC0012331,Access and accounts,KB0001,matched,0.4383,ready
+INC0012494,HR and payroll,,none,0.0,none
+INC0012576,Hardware,KB0008,linked,,ready
+INC0012578,Email and calendar,KB0005,matched,0.5144,not ready
+INC0012689,Access and accounts,KB0001,matched,0.2934,ready
+INC0012915,Email and calendar,KB0004,linked,,not ready
+INC0012931,Access and accounts,KB0003,matched,0.4594,ready
+INC0013316,Access and accounts,KB0001,matched,0.3161,ready
+INC0013326,Software,KB0010,matched,0.4797,ready
+INC0013585,HR and payroll,KB0012,matched,0.4943,not ready
+INC0010394,Network and remote access,,none,0.0,none
+INC0010624,Access and accounts,KB0001,matched,0.3161,ready
+INC0010627,Access and accounts,KB0001,linked,,ready
+INC0011047,Access and accounts,KB0001,matched,0.4383,ready
+INC0011394,Access and accounts,KB0001,matched,0.4383,ready
+INC0011592,Email and calendar,KB0004,matched,0.4291,not ready
+INC0011820,Access and accounts,KB0001,linked,,ready
+INC0011931,Software,KB0009,matched,0.3816,not ready
+INC0011978,Email and calendar,KB0005,matched,0.8051,not ready
+INC0012215,Network and remote access,,none,0.1202,none
+INC0012300,Network and remote access,KB0011,matched,0.6535,not ready
+INC0012623,Hardware,KB0007,linked,,ready
+INC0012658,Access and accounts,KB0001,matched,0.3161,ready
+INC0012710,Network and remote access,,none,0.0,none
+INC0012715,Email and calendar,KB0004,linked,,not ready
+INC0012803,Software,KB0010,matched,0.4253,ready
+INC0012855,Hardware,KB0008,matched,0.4865,ready
+INC0013176,Expenses and travel,,none,0.1387,none
+INC0013419,Access and accounts,KB0015,matched,0.3691,not ready
+INC0013587,Email and calendar,KB0004,matched,0.4291,not ready
+INC0010503,Software,KB0009,linked,,not ready
+INC0010563,Hardware,KB0007,matched,0.4816,ready
+INC0011118,Expenses and travel,,none,0.1387,none
+INC0011265,Email and calendar,KB0005,matched,0.5877,not ready
+INC0011350,Software,KB0010,linked,,ready
+INC0011541,HR and payroll,KB0012,matched,0.4943,not ready
+INC0011696,Access and accounts,KB0001,matched,0.3189,ready
+INC0011739,Access and accounts,KB0001,matched,0.341,ready
+INC0011773,Access and accounts,KB0015,matched,0.4571,not ready
+INC0011889,Hardware,KB0006,matched,0.4833,not ready
+INC0012110,Access and accounts,KB0003,matched,0.4594,ready
+INC0012178,Expenses and travel,,none,0.1387,none
+INC0012395,Access and accounts,KB0001,matched,0.3161,ready
+INC0012533,Hardware,KB0007,matched,0.6346,ready
+INC0012668,Email and calendar,KB0004,matched,0.4291,not ready
+INC0012973,Software,KB0009,matched,0.4825,not ready
+INC0013523,Access and accounts,KB0001,matched,0.3161,ready
+INC0010014,Hardware,KB0008,matched,0.4865,ready
+INC0010327,HR and payroll,KB0012,linked,,not ready
+INC0010439,Email and calendar,KB0004,linked,,not ready
+INC0010724,HR and payroll,KB0012,linked,,not ready
+INC0011380,Expenses and travel,,none,0.1387,none
+INC0011617,Hardware,KB0008,matched,0.4634,ready
+INC0012023,Software,KB0009,matched,0.5846,not ready
+INC0012311,Access and accounts,KB0003,matched,0.4594,ready
+INC0012359,Access and accounts,KB0001,matched,0.2355,ready
+INC0012815,Access and accounts,KB0015,matched,0.4571,not ready
+INC0012859,Software,KB0009,linked,,not ready
+INC0012940,Hardware,KB0007,matched,0.5384,ready
+INC0013251,Network and remote access,KB0011,matched,0.4344,not ready
+INC0010197,Hardware,KB0006,matched,0.4265,not ready
+INC0010248,Network and remote access,,none,0.0,none
+INC0010605,Expenses and travel,KB0013,matched,0.5132,not ready
+INC0011009,Hardware,KB0007,linked,,ready
+INC0011018,Expenses and travel,,none,0.1047,none
+INC0011572,HR and payroll,,none,0.0,none
+INC0011646,Network and remote access,,none,0.0756,none
+INC0012240,Hardware,KB0008,matched,0.4865,ready
+INC0012393,Access and accounts,KB0001,matched,0.3161,ready
+INC0012461,Email and calendar,KB0005,linked,,not ready
+INC0012621,Access and accounts,KB0003,linked,,ready
+INC0012838,Email and calendar,KB0004,linked,,not ready
+INC0013508,Software,KB0009,matched,0.5846,not ready
+INC0013555,Expenses and travel,,none,0.1047,none
+INC0010008,Expenses and travel,,none,0.1054,none
+INC0010389,Expenses and travel,KB0013,matched,0.396,not ready
+INC0011764,Hardware,KB0008,linked,,ready
+INC0011845,Hardware,KB0007,linked,,ready
+INC0013023,Software,KB0009,matched,0.3615,not ready
+INC0013127,Access and accounts,KB0003,matched,0.4048,ready
+INC0013201,Software,KB0009,matched,0.5846,not ready
+INC0013244,Email and calendar,KB0004,matched,0.5633,not ready
+INC0013324,HR and payroll,KB0012,matched,0.3337,not ready
+INC0013504,Hardware,KB0008,matched,0.6204,ready
+INC0010033,Software,KB0009,matched,0.4825,not ready
+INC0010234,Software,KB0010,linked,,ready
+INC0010353,Access and accounts,KB0001,linked,,ready
+INC0010710,Hardware,KB0008,matched,0.6204,ready
+INC0010803,Software,KB0009,matched,0.3615,not ready
+INC0010877,Expenses and travel,,none,0.1387,none
+INC0011019,Access and accounts,KB0015,linked,,not ready
+INC0011088,HR and payroll,KB0012,matched,0.5592,not ready
+INC0011140,Hardware,KB0008,linked,,ready
+INC0011378,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0011387,Software,KB0010,matched,0.5004,ready
+INC0011736,Access and accounts,KB0001,matched,0.4383,ready
+INC0011800,Email and calendar,KB0004,matched,0.4291,not ready
+INC0011818,Software,KB0010,matched,0.5004,ready
+INC0011858,Hardware,KB0006,linked,,not ready
+INC0012009,Access and accounts,KB0015,linked,,not ready
+INC0012154,Software,KB0009,linked,,not ready
+INC0012394,Software,KB0009,matched,0.401,not ready
+INC0012986,HR and payroll,KB0012,matched,0.4943,not ready
+INC0013064,Network and remote access,,none,0.1279,none
+INC0013363,Expenses and travel,KB0014,linked,,not ready
+INC0013364,Network and remote access,,none,0.0756,none
+INC0013472,Access and accounts,KB0001,matched,0.3161,ready
+INC0013575,Network and remote access,,none,0.1779,none
+INC0010166,Software,KB0010,linked,,ready
+INC0010266,Email and calendar,KB0004,matched,0.5633,not ready
+INC0010614,Software,KB0010,linked,,ready
+INC0010891,Access and accounts,KB0003,linked,,ready
+INC0011281,Access and accounts,KB0001,matched,0.4383,ready
+INC0011428,HR and payroll,KB0012,matched,0.5592,not ready
+INC0011769,Network and remote access,,none,0.0,none
+INC0011862,Software,KB0010,matched,0.4253,ready
+INC0011923,Network and remote access,,none,0.1202,none
+INC0011945,Access and accounts,KB0001,matched,0.3161,ready
+INC0012218,HR and payroll,,none,0.0,none
+INC0012299,HR and payroll,,none,0.0,none
+INC0012348,Hardware,KB0006,linked,,not ready
+INC0012802,Hardware,KB0007,linked,,ready
+INC0013235,Access and accounts,KB0001,matched,0.3864,ready
+INC0013310,HR and payroll,KB0012,matched,0.5592,not ready
+INC0013444,Access and accounts,KB0015,linked,,not ready
+INC0010005,Email and calendar,KB0005,matched,0.6861,not ready
+INC0010170,HR and payroll,,none,0.0,none
+INC0010293,Access and accounts,KB0001,linked,,ready
+INC0010309,Expenses and travel,KB0014,linked,,not ready
+INC0010408,Access and accounts,KB0001,matched,0.3189,ready
+INC0010419,HR and payroll,KB0012,linked,,not ready
+INC0010456,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0010631,Access and accounts,KB0001,matched,0.3161,ready
+INC0010860,Expenses and travel,,none,0.0987,none
+INC0011476,HR and payroll,KB0012,matched,0.3938,not ready
+INC0011546,Network and remote access,,none,0.0,none
+INC0011678,Expenses and travel,KB0013,linked,,not ready
+INC0012048,Network and remote access,KB0011,linked,,not ready
+INC0012432,Network and remote access,,none,0.0,none
+INC0012968,Hardware,KB0006,matched,0.4361,not ready
+INC0013166,Email and calendar,KB0004,matched,0.4986,not ready
+INC0013323,Hardware,KB0006,matched,0.4833,not ready
+INC0013344,Software,KB0010,matched,0.5004,ready
+INC0013400,HR and payroll,KB0012,matched,0.3337,not ready
+INC0013412,Network and remote access,,none,0.1779,none
+INC0010080,Access and accounts,KB0015,matched,0.3198,not ready
+INC0010774,Access and accounts,KB0001,linked,,ready
+INC0010979,HR and payroll,,none,0.0,none
+INC0011474,HR and payroll,KB0012,matched,0.3337,not ready
+INC0011710,Software,KB0010,linked,,ready
+INC0012222,Expenses and travel,KB0013,matched,0.4456,not ready
+INC0012223,Software,KB0010,matched,0.4253,ready
+INC0012377,Expenses and travel,,none,0.1387,none
+INC0012406,Network and remote access,KB0011,matched,0.356,not ready
+INC0012458,Software,KB0009,matched,0.4864,not ready
+INC0012478,Email and calendar,KB0005,linked,,not ready
+INC0012485,Software,KB0009,matched,0.3615,not ready
+INC0012535,HR and payroll,,none,0.0,none
+INC0012823,Access and accounts,KB0001,matched,0.341,ready
+INC0013370,HR and payroll,KB0012,linked,,not ready
+INC0010210,Hardware,KB0006,linked,,not ready
+INC0011652,Software,KB0009,matched,0.4825,not ready
+INC0012877,Access and accounts,KB0015,linked,,not ready
+INC0013037,Hardware,KB0008,linked,,ready
+INC0013058,Access and accounts,KB0001,matched,0.3189,ready
+INC0013067,Access and accounts,KB0003,matched,0.4302,ready
+INC0013099,Network and remote access,,none,0.0,none
+INC0013313,Access and accounts,KB0003,matched,0.4594,ready
+INC0013505,HR and payroll,,none,0.0,none
+INC0013513,Network and remote access,,none,0.0,none
+INC0010588,HR and payroll,,none,0.0,none
+INC0010665,Network and remote access,,none,0.0691,none
+INC0010698,Access and accounts,KB0001,matched,0.4383,ready
+INC0010753,HR and payroll,,none,0.0,none
+INC0010802,Access and accounts,KB0003,matched,0.4302,ready
+INC0012060,Expenses and travel,,none,0.1047,none
+INC0012292,Network and remote access,,none,0.1779,none
+INC0012352,Software,KB0009,linked,,not ready
+INC0012597,Expenses and travel,KB0013,matched,0.4456,not ready
+INC0013143,Email and calendar,KB0004,matched,0.5633,not ready
+INC0010153,HR and payroll,,none,0.0,none
+INC0010396,HR and payroll,KB0012,matched,0.4522,not ready
+INC0010418,Access and accounts,KB0001,linked,,ready
+INC0010504,Expenses and travel,,none,0.1387,none
+INC0010783,Email and calendar,KB0004,matched,0.556,not ready
+INC0010825,Network and remote access,,none,0.1202,none
+INC0010895,HR and payroll,KB0012,matched,0.3337,not ready
+INC0011361,Hardware,KB0007,linked,,ready
+INC0011369,Hardware,KB0007,matched,0.5384,ready
+INC0011940,Network and remote access,KB0011,linked,,not ready
+INC0012134,Hardware,KB0008,linked,,ready
+INC0012251,Access and accounts,KB0003,linked,,ready
+INC0012545,Hardware,KB0007,linked,,ready
+INC0012671,Expenses and travel,KB0013,linked,,not ready
+INC0012730,Access and accounts,KB0001,matched,0.3161,ready
+INC0013361,Email and calendar,KB0004,linked,,not ready
+INC0013439,Network and remote access,KB0011,matched,0.6535,not ready
+INC0010136,Hardware,KB0008,matched,0.4634,ready
+INC0010174,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0010351,Network and remote access,,none,0.0,none
+INC0010354,Hardware,KB0008,matched,0.6204,ready
+INC0010533,Software,KB0010,linked,,ready
+INC0010643,Hardware,KB0007,matched,0.558,ready
+INC0010889,Access and accounts,KB0001,matched,0.3161,ready
+INC0011542,Hardware,KB0007,matched,0.558,ready
+INC0011608,HR and payroll,,none,0.0,none
+INC0011842,Access and accounts,KB0003,matched,0.4594,ready
+INC0011861,Expenses and travel,,none,0.1387,none
+INC0012228,Access and accounts,KB0001,matched,0.4383,ready
+INC0012587,Software,KB0010,matched,0.5004,ready
+INC0012762,Software,KB0010,matched,0.5004,ready
+INC0012769,Access and accounts,KB0003,linked,,ready
+INC0012911,Hardware,KB0006,matched,0.4283,not ready
+INC0013048,Network and remote access,,none,0.0,none
+INC0013442,Access and accounts,KB0001,matched,0.3864,ready
+INC0010007,Hardware,KB0006,matched,0.4283,not ready
+INC0010362,Access and accounts,KB0015,linked,,not ready
+INC0010502,Access and accounts,,none,0.1338,none
+INC0010630,Access and accounts,KB0003,matched,0.4146,ready
+INC0011031,Software,KB0010,linked,,ready
+INC0011336,Access and accounts,KB0015,matched,0.3559,not ready
+INC0011419,Software,KB0009,linked,,not ready
+INC0011473,Hardware,KB0007,matched,0.6183,ready
+INC0011703,Expenses and travel,,none,0.1387,none
+INC0011805,Email and calendar,KB0004,matched,0.385,not ready
+INC0011824,Network and remote access,,none,0.0,none
+INC0011998,Access and accounts,KB0003,linked,,ready
+INC0012248,Software,KB0009,matched,0.3615,not ready
+INC0012424,Hardware,KB0007,matched,0.5384,ready
+INC0012454,Expenses and travel,,none,0.1387,none
+INC0012525,Access and accounts,KB0003,linked,,ready
+INC0012588,Expenses and travel,,none,0.1387,none
+INC0012871,Hardware,KB0007,linked,,ready
+INC0013172,Access and accounts,,none,0.1338,none
+INC0013322,Access and accounts,KB0015,matched,0.3559,not ready
+INC0013418,Email and calendar,KB0004,matched,0.5633,not ready
+INC0013426,Hardware,KB0008,matched,0.3277,ready
+INC0013479,Access and accounts,KB0001,matched,0.4383,ready
+INC0013481,Hardware,KB0007,matched,0.4127,ready
+INC0010357,Software,KB0010,matched,0.5004,ready
+INC0010696,Email and calendar,KB0004,matched,0.556,not ready
+INC0010899,Hardware,KB0006,matched,0.4833,not ready
+INC0011002,Access and accounts,KB0001,linked,,ready
+INC0011024,Access and accounts,KB0001,linked,,ready
+INC0011026,Hardware,KB0006,matched,0.4833,not ready
+INC0011056,Expenses and travel,,none,0.0981,none
+INC0011307,Access and accounts,KB0001,matched,0.3168,ready
+INC0011854,Access and accounts,KB0001,linked,,ready
+INC0011905,Software,KB0009,linked,,not ready
+INC0011916,HR and payroll,KB0012,linked,,not ready
+INC0012039,Email and calendar,KB0004,linked,,not ready
+INC0012167,Hardware,KB0007,linked,,ready
+INC0012209,Expenses and travel,,none,0.1047,none
+INC0012287,Software,KB0009,linked,,not ready
+INC0012367,Access and accounts,KB0003,linked,,ready
+INC0012417,Network and remote access,KB0011,matched,0.4344,not ready
+INC0012441,Access and accounts,KB0001,matched,0.2495,ready
+INC0012509,Hardware,KB0008,linked,,ready
+INC0012651,Access and accounts,KB0003,linked,,ready
+INC0012697,Access and accounts,KB0001,matched,0.3864,ready
+INC0012909,Access and accounts,KB0003,matched,0.4146,ready
+INC0013144,Hardware,KB0008,matched,0.4865,ready
+INC0013321,Network and remote access,KB0011,matched,0.3541,not ready
+INC0013383,Network and remote access,KB0011,matched,0.3749,not ready
+INC0013443,Network and remote access,,none,0.1779,none
+INC0011388,Hardware,KB0008,matched,0.4634,ready
+INC0011392,Hardware,KB0006,matched,0.4361,not ready
+INC0011398,HR and payroll,KB0012,matched,0.4522,not ready
+INC0011429,Access and accounts,KB0001,linked,,ready
+INC0011665,Network and remote access,,none,0.1779,none
+INC0011799,Access and accounts,,none,0.1338,none
+INC0011936,Email and calendar,KB0004,linked,,not ready
+INC0012083,Email and calendar,KB0005,matched,0.6861,not ready
+INC0012117,Access and accounts,KB0001,linked,,ready
+INC0012273,Network and remote access,,none,0.1779,none
+INC0012347,Software,KB0009,linked,,not ready
+INC0012602,Email and calendar,KB0004,matched,0.5633,not ready
+INC0012948,Hardware,KB0007,matched,0.4127,ready
+INC0013094,Access and accounts,KB0015,matched,0.3559,not ready
+INC0013468,Access and accounts,KB0003,matched,0.4146,ready
+INC0013530,Email and calendar,KB0004,matched,0.5633,not ready
+INC0010216,Hardware,KB0008,matched,0.4634,ready
+INC0010390,Expenses and travel,,none,0.1387,none
+INC0010480,HR and payroll,KB0012,matched,0.3337,not ready
+INC0010628,Access and accounts,KB0001,linked,,ready
+INC0010723,Access and accounts,KB0003,matched,0.4302,ready
+INC0010807,Network and remote access,,none,0.0,none
+INC0010913,Access and accounts,KB0001,matched,0.3161,ready
+INC0011032,Access and accounts,KB0001,matched,0.2355,ready
+INC0011090,Access and accounts,KB0003,matched,0.4594,ready
+INC0011114,Network and remote access,,none,0.1779,none
+INC0011127,Access and accounts,KB0003,linked,,ready
+INC0011284,Network and remote access,,none,0.0,none
+INC0011296,Network and remote access,,none,0.1779,none
+INC0011368,HR and payroll,,none,0.0,none
+INC0012054,Hardware,KB0008,matched,0.4634,ready
+INC0012302,Access and accounts,KB0003,linked,,ready
+INC0013109,Access and accounts,,none,0.1024,none
+INC0013175,HR and payroll,KB0012,matched,0.4943,not ready
+INC0013291,Software,KB0009,linked,,not ready
+INC0013343,Network and remote access,,none,0.1779,none
+INC0013416,Network and remote access,,none,0.1202,none
+INC0013457,Software,KB0009,matched,0.3816,not ready
+INC0013497,HR and payroll,KB0012,matched,0.5592,not ready
+INC0010239,Network and remote access,KB0011,matched,0.46,not ready
+INC0010974,Access and accounts,KB0001,matched,0.341,ready
+INC0011325,Access and accounts,KB0001,linked,,ready
+INC0011460,Email and calendar,KB0004,linked,,not ready
+INC0011644,Hardware,KB0007,linked,,ready
+INC0011780,Access and accounts,KB0003,linked,,ready
+INC0011910,Access and accounts,KB0001,matched,0.3161,ready
+INC0011927,Software,KB0009,linked,,not ready
+INC0011993,Software,KB0009,linked,,not ready
+INC0012071,Software,KB0009,matched,0.4864,not ready
+INC0012194,Email and calendar,KB0004,linked,,not ready
+INC0012491,Expenses and travel,KB0013,linked,,not ready
+INC0012610,Hardware,KB0008,matched,0.4865,ready
+INC0013113,Email and calendar,KB0004,matched,0.4291,not ready
+INC0013170,Access and accounts,,none,0.1338,none
+INC0013247,Access and accounts,KB0001,matched,0.2355,ready
+INC0013551,Network and remote access,KB0011,linked,,not ready
+INC0013557,HR and payroll,KB0012,matched,0.4943,not ready
+INC0013573,Access and accounts,KB0001,matched,0.2495,ready
+INC0010018,Expenses and travel,KB0013,linked,,not ready
+INC0010161,Access and accounts,KB0003,matched,0.4594,ready
+INC0010417,Access and accounts,KB0001,matched,0.3161,ready
+INC0010684,HR and payroll,KB0012,matched,0.5592,not ready
+INC0011096,Expenses and travel,KB0014,linked,,not ready
+INC0011102,Access and accounts,KB0001,linked,,ready
+INC0011928,Access and accounts,KB0015,matched,0.3498,not ready
+INC0012157,Software,KB0009,matched,0.3615,not ready
+INC0012239,Access and accounts,KB0001,matched,0.3161,ready
+INC0012276,Access and accounts,KB0001,matched,0.4383,ready
+INC0012320,Email and calendar,KB0005,matched,0.4451,not ready
+INC0012615,Access and accounts,KB0001,matched,0.3189,ready
+INC0012745,Expenses and travel,,none,0.1396,none
+INC0012759,Access and accounts,KB0001,matched,0.4383,ready
+INC0012860,Hardware,KB0008,matched,0.4865,ready
+INC0013552,Network and remote access,,none,0.1779,none
+INC0013566,HR and payroll,KB0012,matched,0.4943,not ready
+INC0010244,Hardware,KB0006,linked,,not ready
+INC0010431,Email and calendar,KB0004,linked,,not ready
+INC0010459,Software,KB0009,linked,,not ready
+INC0010633,Network and remote access,KB0011,matched,0.46,not ready
+INC0010659,Network and remote access,,none,0.0,none
+INC0010925,Access and accounts,,none,0.1338,none
+INC0011060,Access and accounts,KB0001,matched,0.341,ready
+INC0011077,HR and payroll,KB0012,linked,,not ready
+INC0011310,Access and accounts,KB0003,linked,,ready
+INC0011584,Network and remote access,KB0011,matched,0.5569,not ready
+INC0011606,Access and accounts,KB0001,matched,0.3372,ready
+INC0011833,Access and accounts,KB0003,linked,,ready
+INC0011835,Access and accounts,KB0001,matched,0.3161,ready
+INC0011843,Software,KB0010,linked,,ready
+INC0011973,Email and calendar,KB0005,matched,0.5877,not ready
+INC0012499,Email and calendar,KB0005,linked,,not ready
+INC0012834,Email and calendar,KB0004,matched,0.4291,not ready
+INC0013079,Access and accounts,KB0001,linked,,ready
+INC0013275,Access and accounts,KB0003,matched,0.3693,ready
+INC0013404,Access and accounts,KB0001,matched,0.3864,ready
+INC0013559,Network and remote access,KB0011,linked,,not ready
+INC0013572,Email and calendar,KB0004,matched,0.5633,not ready
+INC0010252,HR and payroll,,none,0.0,none
+INC0010255,HR and payroll,KB0012,linked,,not ready
+INC0010379,Hardware,KB0007,linked,,ready
+INC0010564,Software,KB0009,matched,0.5846,not ready
+INC0011042,Hardware,KB0006,matched,0.4833,not ready
+INC0012648,Hardware,KB0006,matched,0.4361,not ready
+INC0013386,Network and remote access,KB0011,linked,,not ready
+INC0013435,HR and payroll,KB0012,matched,0.3337,not ready
+INC0010094,HR and payroll,,none,0.0,none
+INC0010636,Expenses and travel,KB0013,matched,0.4456,not ready
+INC0010883,Email and calendar,KB0004,matched,0.5633,not ready
+INC0011185,Hardware,KB0006,matched,0.3588,not ready
+INC0011709,Network and remote access,,none,0.0,none
+INC0012028,Network and remote access,,none,0.0,none
+INC0012291,Access and accounts,KB0015,matched,0.4571,not ready
+INC0012546,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0012552,Access and accounts,KB0015,linked,,not ready
+INC0012624,Expenses and travel,,none,0.0981,none
+INC0013224,Access and accounts,KB0003,matched,0.4146,ready
+INC0013227,Email and calendar,KB0004,matched,0.5633,not ready
+INC0013349,HR and payroll,KB0012,matched,0.5592,not ready
+INC0013393,Access and accounts,KB0001,matched,0.3161,ready
+INC0013466,HR and payroll,KB0012,matched,0.4943,not ready
+INC0010142,Access and accounts,KB0003,matched,0.4594,ready
+INC0010273,Hardware,KB0006,matched,0.4833,not ready
+INC0010579,Hardware,KB0008,matched,0.4865,ready
+INC0010638,Email and calendar,KB0005,linked,,not ready
+INC0010842,Hardware,KB0007,matched,0.4816,ready
+INC0010873,Access and accounts,KB0001,linked,,ready
+INC0010994,Access and accounts,KB0003,matched,0.4594,ready
+INC0011214,Access and accounts,KB0015,linked,,not ready
+INC0011300,Email and calendar,KB0004,matched,0.5633,not ready
+INC0011531,Software,KB0009,linked,,not ready
+INC0011752,Software,KB0010,linked,,ready
+INC0011951,Access and accounts,KB0015,linked,,not ready
+INC0012161,Expenses and travel,,none,0.0981,none
+INC0012227,Hardware,KB0007,linked,,ready
+INC0012734,Network and remote access,,none,0.0,none
+INC0012840,Access and accounts,KB0003,matched,0.4302,ready
+INC0012933,Access and accounts,KB0015,matched,0.3559,not ready
+INC0013345,HR and payroll,,none,0.0,none
+INC0013353,Access and accounts,KB0001,matched,0.3189,ready
+INC0013492,Hardware,KB0006,matched,0.4361,not ready
+INC0010165,Software,KB0009,linked,,not ready
+INC0010310,Expenses and travel,,none,0.1387,none
+INC0010345,Access and accounts,KB0001,linked,,ready
+INC0010559,Access and accounts,KB0001,matched,0.3161,ready
+INC0010645,Access and accounts,KB0001,linked,,ready
+INC0010910,Software,KB0009,linked,,not ready
+INC0010946,Access and accounts,KB0001,linked,,ready
+INC0011080,Access and accounts,KB0001,matched,0.4383,ready
+INC0011640,Access and accounts,KB0001,matched,0.3161,ready
+INC0011863,Access and accounts,KB0001,matched,0.4383,ready
+INC0012001,Software,KB0009,matched,0.4864,not ready
+INC0012817,Network and remote access,,none,0.1379,none
+INC0013080,Expenses and travel,,none,0.1387,none
+INC0013427,Email and calendar,KB0004,linked,,not ready
+INC0013474,Software,KB0010,linked,,ready
+INC0013512,HR and payroll,KB0012,matched,0.3337,not ready
+INC0013534,Software,KB0010,matched,0.5004,ready
+INC0010026,Software,KB0010,matched,0.4797,ready
+INC0010437,Email and calendar,KB0004,matched,0.5762,not ready
+INC0010795,Expenses and travel,KB0014,matched,0.5635,not ready
+INC0011109,Hardware,KB0008,linked,,ready
+INC0011422,Access and accounts,,none,0.1338,none
+INC0011596,Hardware,KB0008,linked,,ready
+INC0011887,Access and accounts,KB0001,matched,0.3161,ready
+INC0011946,Software,KB0009,matched,0.5846,not ready
+INC0012197,Network and remote access,KB0011,linked,,not ready
+INC0012577,Software,KB0010,matched,0.4797,ready
+INC0012686,Hardware,KB0008,matched,0.544,ready
+INC0012743,Expenses and travel,KB0014,linked,,not ready
+INC0013002,Access and accounts,KB0001,matched,0.4383,ready
+INC0013196,HR and payroll,KB0012,linked,,not ready
+INC0010058,Expenses and travel,KB0014,matched,0.5635,not ready
+INC0010070,Access and accounts,KB0001,matched,0.3217,ready
+INC0010276,Access and accounts,KB0003,matched,0.3693,ready
+INC0010347,Access and accounts,KB0001,linked,,ready
+INC0010410,Access and accounts,KB0001,linked,,ready
+INC0010424,Access and accounts,KB0001,linked,,ready
+INC0010650,Network and remote access,,none,0.1779,none
+INC0010656,HR and payroll,KB0012,linked,,not ready
+INC0010817,Expenses and travel,,none,0.1396,none
+INC0010923,Expenses and travel,KB0013,matched,0.4758,not ready
+INC0010938,Email and calendar,KB0004,matched,0.4986,not ready
+INC0011010,HR and payroll,,none,0.0,none
+INC0011262,Access and accounts,KB0001,matched,0.3161,ready
+INC0011450,Access and accounts,KB0003,matched,0.4048,ready
+INC0011626,Expenses and travel,KB0013,linked,,not ready
+INC0011666,Hardware,KB0007,matched,0.558,ready
+INC0011788,Hardware,KB0006,matched,0.4361,not ready
+INC0011849,Access and accounts,KB0003,matched,0.4594,ready
+INC0011914,Hardware,KB0007,matched,0.4127,ready
+INC0012047,Hardware,KB0007,matched,0.6183,ready
+INC0012065,Software,KB0009,matched,0.3615,not ready
+INC0012375,Network and remote access,KB0011,matched,0.6535,not ready
+INC0012712,HR and payroll,KB0012,matched,0.4943,not ready
+INC0012742,Expenses and travel,,none,0.1396,none
+INC0012847,Hardware,KB0006,linked,,not ready
+INC0012995,Email and calendar,KB0005,matched,0.5877,not ready
+INC0013047,Expenses and travel,KB0014,matched,0.5635,not ready
+INC0013215,HR and payroll,KB0012,linked,,not ready
+INC0013261,Access and accounts,KB0001,matched,0.3161,ready
+INC0013271,Access and accounts,KB0001,linked,,ready
+INC0013500,Hardware,KB0007,linked,,ready
+INC0013562,Access and accounts,KB0003,linked,,ready
+INC0010016,HR and payroll,,none,0.0,none
+INC0010286,Hardware,KB0008,matched,0.3277,ready
+INC0010566,Email and calendar,KB0004,linked,,not ready
+INC0010855,Expenses and travel,KB0013,matched,0.4626,not ready
+INC0010997,Hardware,KB0006,matched,0.4361,not ready
+INC0011183,HR and payroll,KB0012,matched,0.5592,not ready
+INC0011223,Email and calendar,KB0004,linked,,not ready
+INC0011647,Hardware,KB0008,matched,0.4865,ready
+INC0011801,HR and payroll,,none,0.0,none
+INC0012139,Software,KB0009,linked,,not ready
+INC0012212,HR and payroll,KB0012,matched,0.3337,not ready
+INC0012452,Hardware,KB0006,matched,0.4283,not ready
+INC0012943,Network and remote access,KB0011,matched,0.46,not ready
+INC0012946,Access and accounts,KB0001,matched,0.3189,ready
+INC0012951,Hardware,KB0006,matched,0.4833,not ready
+INC0013146,Network and remote access,,none,0.0,none
+INC0013152,Hardware,KB0008,matched,0.4634,ready
+INC0013155,Hardware,KB0006,matched,0.4361,not ready
+INC0013161,Software,KB0009,linked,,not ready
+INC0013467,Email and calendar,KB0004,linked,,not ready
+INC0013477,Hardware,KB0006,linked,,not ready
+INC0010043,Software,KB0010,matched,0.4797,ready
+INC0010178,Email and calendar,KB0004,matched,0.4291,not ready
+INC0010448,Expenses and travel,,none,0.1387,none
+INC0010671,Hardware,KB0006,matched,0.4361,not ready
+INC0010894,Expenses and travel,KB0014,matched,0.4991,not ready
+INC0011148,Email and calendar,KB0004,matched,0.4414,not ready
+INC0011200,Access and accounts,KB0001,linked,,ready
+INC0011234,Access and accounts,,none,0.1338,none
+INC0011367,Access and accounts,,none,0.1338,none
+INC0011393,Access and accounts,KB0001,matched,0.3161,ready
+INC0011635,Expenses and travel,KB0013,linked,,not ready
+INC0012035,Hardware,KB0008,linked,,ready
+INC0012068,Software,KB0009,matched,0.4864,not ready
+INC0012410,HR and payroll,,none,0.0,none
+INC0012589,Expenses and travel,KB0013,matched,0.4456,not ready
+INC0012748,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0012756,Hardware,KB0006,linked,,not ready
+INC0013180,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0013438,Software,KB0010,matched,0.5004,ready
+INC0010423,Email and calendar,KB0004,matched,0.4986,not ready
+INC0010748,Access and accounts,KB0001,matched,0.2629,ready
+INC0010969,HR and payroll,KB0012,matched,0.2663,not ready
+INC0011045,Hardware,KB0006,linked,,not ready
+INC0011374,HR and payroll,,none,0.0,none
+INC0011411,Software,KB0009,linked,,not ready
+INC0011618,Software,KB0009,matched,0.5026,not ready
+INC0011691,Access and accounts,KB0003,linked,,ready
+INC0011924,Software,KB0010,matched,0.4406,ready
+INC0012099,Software,KB0010,linked,,ready
+INC0012133,Access and accounts,KB0001,matched,0.4383,ready
+INC0012155,Access and accounts,KB0003,linked,,ready
+INC0012254,Email and calendar,KB0004,linked,,not ready
+INC0012321,Hardware,KB0006,linked,,not ready
+INC0012451,Email and calendar,KB0004,linked,,not ready
+INC0012866,HR and payroll,KB0012,linked,,not ready
+INC0012974,Email and calendar,KB0004,linked,,not ready
+INC0013338,Access and accounts,KB0001,matched,0.3161,ready
+INC0013533,Expenses and travel,,none,0.1387,none
+INC0010055,Software,KB0009,matched,0.308,not ready
+INC0010604,Software,KB0009,matched,0.4864,not ready
+INC0010639,HR and payroll,,none,0.0,none
+INC0010761,Email and calendar,KB0004,matched,0.556,not ready
+INC0010775,Access and accounts,KB0001,matched,0.4383,ready
+INC0011486,Email and calendar,KB0004,matched,0.4291,not ready
+INC0011509,HR and payroll,KB0012,matched,0.4943,not ready
+INC0011679,Expenses and travel,,none,0.1387,none
+INC0011886,Email and calendar,KB0004,linked,,not ready
+INC0011895,Expenses and travel,,none,0.0987,none
+INC0011925,Access and accounts,KB0001,linked,,ready
+INC0012152,Software,KB0010,matched,0.4797,ready
+INC0012464,HR and payroll,KB0012,matched,0.4127,not ready
+INC0012554,Access and accounts,KB0001,linked,,ready
+INC0012798,Access and accounts,KB0001,linked,,ready
+INC0013174,Expenses and travel,KB0013,linked,,not ready
+INC0013260,Access and accounts,KB0001,matched,0.2495,ready
+INC0013304,Hardware,KB0006,linked,,not ready
+INC0010346,Access and accounts,KB0001,linked,,ready
+INC0010383,Access and accounts,KB0001,linked,,ready
+INC0010413,HR and payroll,KB0012,matched,0.4728,not ready
+INC0010483,Network and remote access,,none,0.1779,none
+INC0010653,Software,KB0009,linked,,not ready
+INC0011227,Hardware,KB0006,matched,0.4265,not ready
+INC0011244,Access and accounts,KB0015,matched,0.4571,not ready
+INC0011543,Access and accounts,KB0001,matched,0.3864,ready
+INC0011604,Email and calendar,KB0004,linked,,not ready
+INC0011760,Hardware,KB0006,matched,0.4283,not ready
+INC0011876,Hardware,KB0008,matched,0.4634,ready
+INC0012238,Expenses and travel,,none,0.1396,none
+INC0012403,Software,KB0009,linked,,not ready
+INC0012468,Network and remote access,,none,0.1202,none
+INC0012475,Access and accounts,KB0001,matched,0.3161,ready
+INC0013122,Access and accounts,KB0001,matched,0.4383,ready
+INC0013124,Hardware,KB0006,matched,0.4283,not ready
+INC0013200,Email and calendar,KB0004,matched,0.4291,not ready
+INC0013233,Software,KB0009,matched,0.4825,not ready
+INC0013309,Hardware,KB0008,matched,0.4634,ready
+INC0013495,Software,KB0009,matched,0.3615,not ready
+INC0010020,Access and accounts,KB0003,linked,,ready
+INC0010557,Access and accounts,KB0003,linked,,ready
+INC0010649,Access and accounts,KB0003,linked,,ready
+INC0010725,Access and accounts,KB0001,matched,0.4383,ready
+INC0010729,Access and accounts,KB0001,matched,0.3372,ready
+INC0010809,Hardware,KB0006,matched,0.4833,not ready
+INC0010948,Hardware,KB0006,matched,0.4833,not ready
+INC0011092,HR and payroll,,none,0.0,none
+INC0011235,Expenses and travel,,none,0.1396,none
+INC0011417,Expenses and travel,KB0013,matched,0.4456,not ready
+INC0011744,Hardware,KB0007,matched,0.6183,ready
+INC0011832,HR and payroll,KB0012,matched,0.4943,not ready
+INC0012130,HR and payroll,KB0012,matched,0.5592,not ready
+INC0012135,Hardware,KB0008,matched,0.452,ready
+INC0012355,Network and remote access,KB0011,linked,,not ready
+INC0012378,Email and calendar,KB0004,matched,0.385,not ready
+INC0012423,Access and accounts,KB0003,matched,0.4146,ready
+INC0012563,Software,KB0010,linked,,ready
+INC0012637,Email and calendar,KB0004,linked,,not ready
+INC0012744,Expenses and travel,KB0013,linked,,not ready
+INC0013096,HR and payroll,KB0012,linked,,not ready
+INC0013377,Network and remote access,KB0011,matched,0.6535,not ready
+INC0013462,Access and accounts,,none,0.108,none
+INC0013499,Network and remote access,,none,0.1202,none
+INC0010156,Software,KB0010,matched,0.5004,ready
+INC0010243,Access and accounts,KB0015,matched,0.3498,not ready
+INC0010365,Expenses and travel,,none,0.1387,none
+INC0010461,Hardware,KB0006,matched,0.4321,not ready
+INC0010475,Software,KB0010,linked,,ready
+INC0010953,Software,KB0009,matched,0.4825,not ready
+INC0011035,Access and accounts,KB0001,matched,0.3217,ready
+INC0011146,Network and remote access,,none,0.1279,none
+INC0011605,Expenses and travel,,none,0.0981,none
+INC0012073,Network and remote access,,none,0.1779,none
+INC0012182,Expenses and travel,KB0013,linked,,not ready
+INC0012427,Hardware,KB0008,linked,,ready
+INC0012506,Expenses and travel,KB0014,linked,,not ready
+INC0012721,Software,KB0010,linked,,ready
+INC0012746,Network and remote access,,none,0.0,none
+INC0012813,HR and payroll,KB0012,matched,0.5592,not ready
+INC0012868,Expenses and travel,KB0014,matched,0.5635,not ready
+INC0012922,Expenses and travel,,none,0.1396,none
+INC0012956,Email and calendar,KB0004,linked,,not ready
+INC0013090,Access and accounts,KB0001,linked,,ready
+INC0013229,Email and calendar,KB0005,matched,0.5144,not ready
+INC0013374,Hardware,KB0008,linked,,ready
+INC0013568,Email and calendar,KB0004,matched,0.4291,not ready
+INC0010003,Access and accounts,KB0001,matched,0.341,ready
+INC0010049,Network and remote access,,none,0.0,none
+INC0010292,Hardware,KB0006,matched,0.4283,not ready
+INC0010810,Access and accounts,KB0001,matched,0.4383,ready
+INC0010827,Access and accounts,KB0015,matched,0.3691,not ready
+INC0010960,HR and payroll,KB0012,matched,0.5592,not ready
+INC0011015,Network and remote access,,none,0.0,none
+INC0011028,Software,KB0009,matched,0.5846,not ready
+INC0011059,Network and remote access,,none,0.0,none
+INC0011796,HR and payroll,KB0012,matched,0.4943,not ready
+INC0012341,Network and remote access,,none,0.0,none
+INC0012614,Access and accounts,KB0003,matched,0.4146,ready
+INC0012705,Email and calendar,KB0005,matched,0.6861,not ready
+INC0012718,Software,KB0009,linked,,not ready
+INC0012939,Hardware,KB0008,matched,0.4865,ready
+INC0013001,Software,KB0009,matched,0.5846,not ready
+INC0013046,Email and calendar,KB0004,matched,0.4291,not ready
+INC0013507,Hardware,KB0008,matched,0.544,ready
+INC0010404,Access and accounts,KB0003,matched,0.4146,ready
+INC0010752,Access and accounts,KB0001,linked,,ready
+INC0010797,Software,KB0010,matched,0.4797,ready
+INC0010852,Access and accounts,KB0001,linked,,ready
+INC0010966,Email and calendar,KB0004,matched,0.5633,not ready
+INC0011215,Software,KB0009,matched,0.4825,not ready
+INC0011659,Expenses and travel,KB0014,linked,,not ready
+INC0011817,Hardware,KB0006,matched,0.4361,not ready
+INC0011852,Expenses and travel,KB0014,matched,0.4991,not ready
+INC0012204,Access and accounts,,none,0.108,none
+INC0012211,Access and accounts,KB0001,matched,0.3189,ready
+INC0012244,HR and payroll,KB0012,matched,0.3337,not ready
+INC0012397,Access and accounts,KB0001,linked,,ready
+INC0012907,Access and accounts,KB0001,linked,,ready
+INC0012961,Email and calendar,KB0005,matched,0.8051,not ready
+INC0013455,Software,KB0009,matched,0.4864,not ready
+INC0010193,HR and payroll,KB0012,linked,,not ready
+INC0010428,HR and payroll,KB0012,matched,0.4943,not ready
+INC0010455,Software,KB0009,matched,0.5846,not ready
+INC0010767,Access and accounts,KB0001,matched,0.341,ready
+INC0010922,Hardware,KB0007,matched,0.5384,ready
+INC0011007,Software,KB0009,linked,,not ready
+INC0011280,Access and accounts,KB0001,matched,0.3864,ready
+INC0011642,Access and accounts,KB0003,matched,0.4594,ready
+INC0011690,Access and accounts,KB0001,matched,0.2739,ready
+INC0011797,Network and remote access,KB0011,matched,0.46,not ready
+INC0011913,Expenses and travel,,none,0.1396,none
+INC0011989,Access and accounts,KB0003,matched,0.3584,ready
+INC0012036,Access and accounts,KB0001,matched,0.4383,ready
+INC0012193,Network and remote access,KB0011,matched,0.3541,not ready
+INC0012236,Expenses and travel,,none,0.0987,none
+INC0012608,Expenses and travel,KB0014,linked,,not ready
+INC0013005,Access and accounts,KB0001,matched,0.341,ready
+INC0013055,Network and remote access,KB0011,matched,0.3541,not ready
+INC0013129,Hardware,KB0008,matched,0.544,ready
+INC0013207,Hardware,KB0007,matched,0.337,ready
+INC0013486,Hardware,KB0006,linked,,not ready
+INC0013570,Hardware,KB0008,matched,0.6204,ready
+INC0013592,Expenses and travel,KB0013,matched,0.4758,not ready
+INC0010225,Hardware,KB0007,matched,0.4127,ready
+INC0010667,Access and accounts,KB0001,matched,0.3372,ready
+INC0011173,Access and accounts,KB0001,matched,0.4383,ready
+INC0011432,Hardware,KB0007,linked,,ready
+INC0011464,Access and accounts,KB0015,matched,0.3198,not ready
+INC0011539,Network and remote access,,none,0.0,none
+INC0011787,Access and accounts,KB0003,matched,0.4302,ready
+INC0011816,Network and remote access,KB0011,matched,0.3749,not ready
+INC0011976,Hardware,KB0007,matched,0.6183,ready
+INC0012201,HR and payroll,KB0012,linked,,not ready
+INC0013398,Email and calendar,KB0004,linked,,not ready
+INC0010113,Network and remote access,,none,0.0,none
+INC0010201,Hardware,KB0007,matched,0.4127,ready
+INC0010218,Hardware,KB0006,matched,0.3588,not ready
+INC0010451,Access and accounts,,none,0.1024,none
+INC0010484,Access and accounts,KB0003,linked,,ready
+INC0010991,Access and accounts,KB0001,matched,0.3864,ready
+INC0011413,Email and calendar,KB0004,matched,0.4414,not ready
+INC0011488,Hardware,KB0008,matched,0.452,ready
+INC0011507,Hardware,KB0007,matched,0.337,ready
+INC0011512,Access and accounts,KB0001,matched,0.341,ready
+INC0011677,Network and remote access,,none,0.1779,none
+INC0011701,Hardware,KB0007,matched,0.4127,ready
+INC0011869,Access and accounts,KB0001,matched,0.341,ready
+INC0012108,Hardware,KB0006,matched,0.4265,not ready
+INC0012354,HR and payroll,,none,0.0,none
+INC0012376,Network and remote access,,none,0.1202,none
+INC0012579,Network and remote access,,none,0.1202,none
+INC0012690,Hardware,KB0007,matched,0.6346,ready
+INC0012722,Expenses and travel,,none,0.1387,none
+INC0012749,Network and remote access,,none,0.0691,none
+INC0012751,Network and remote access,,none,0.0,none
+INC0012827,Software,KB0010,matched,0.4797,ready
+INC0012924,Network and remote access,,none,0.1202,none
+INC0012969,Network and remote access,,none,0.1379,none
+INC0013061,Software,KB0010,matched,0.4797,ready
+INC0013578,Network and remote access,,none,0.1202,none
+INC0010054,Network and remote access,KB0011,matched,0.5336,not ready
+INC0010099,Access and accounts,KB0003,linked,,ready
+INC0010285,Hardware,KB0006,linked,,not ready
+INC0010305,Software,KB0009,matched,0.3615,not ready
+INC0010529,Access and accounts,KB0015,matched,0.3691,not ready
+INC0010570,Access and accounts,KB0001,linked,,ready
+INC0010621,Software,KB0009,linked,,not ready
+INC0010789,HR and payroll,,none,0.0,none
+INC0011131,Software,KB0009,linked,,not ready
+INC0011162,Hardware,KB0008,linked,,ready
+INC0011358,Hardware,KB0006,matched,0.4819,not ready
+INC0011444,Hardware,KB0006,linked,,not ready
+INC0011468,Expenses and travel,,none,0.1387,none
+INC0011850,HR and payroll,KB0012,linked,,not ready
+INC0012459,Email and calendar,KB0004,matched,0.5633,not ready
+INC0013279,Access and accounts,KB0001,matched,0.3217,ready
+INC0013371,Network and remote access,KB0011,linked,,not ready
+INC0010177,Email and calendar,KB0004,linked,,not ready
+INC0010372,Access and accounts,KB0003,linked,,ready
+INC0010486,Email and calendar,KB0004,linked,,not ready
+INC0010520,Expenses and travel,,none,0.1387,none
+INC0010703,Software,KB0009,linked,,not ready
+INC0010758,Software,KB0009,matched,0.3816,not ready
+INC0010784,Access and accounts,,none,0.1338,none
+INC0010854,Access and accounts,KB0001,matched,0.3161,ready
+INC0010904,Hardware,KB0006,matched,0.4283,not ready
+INC0010995,HR and payroll,KB0012,matched,0.4943,not ready
+INC0010999,Access and accounts,KB0001,matched,0.4383,ready
+INC0011270,Hardware,KB0008,matched,0.6204,ready
+INC0011487,HR and payroll,,none,0.0,none
+INC0012261,Network and remote access,,none,0.0,none
+INC0012476,Software,KB0009,matched,0.401,not ready
+INC0012584,Software,KB0010,matched,0.5004,ready
+INC0012652,Hardware,KB0008,matched,0.6204,ready
+INC0012673,Hardware,KB0008,linked,,ready
+INC0012819,Access and accounts,KB0001,linked,,ready
+INC0012844,Network and remote access,,none,0.0,none
+INC0013257,Access and accounts,KB0003,linked,,ready
+INC0013298,Hardware,KB0006,matched,0.4265,not ready
+INC0010690,Access and accounts,KB0001,matched,0.3864,ready
+INC0010785,Access and accounts,KB0003,linked,,ready
+INC0010837,Expenses and travel,KB0013,matched,0.4456,not ready
+INC0010872,Access and accounts,,none,0.1338,none
+INC0011190,Access and accounts,KB0001,matched,0.2495,ready
+INC0011363,Hardware,KB0008,matched,0.4865,ready
+INC0011440,HR and payroll,,none,0.0,none
+INC0011448,Hardware,KB0008,matched,0.6204,ready
+INC0011761,Access and accounts,KB0001,matched,0.2495,ready
+INC0011893,Access and accounts,KB0003,matched,0.4048,ready
+INC0011982,Hardware,KB0006,matched,0.4361,not ready
+INC0012279,Hardware,KB0008,linked,,ready
+INC0012583,Hardware,KB0006,matched,0.3588,not ready
+INC0012586,Expenses and travel,,none,0.1387,none
+INC0012720,Hardware,KB0008,linked,,ready
+INC0012766,Access and accounts,KB0001,matched,0.3864,ready
+INC0012906,Network and remote access,KB0011,matched,0.46,not ready
+INC0012925,Expenses and travel,,none,0.1396,none
+INC0013528,Access and accounts,KB0003,linked,,ready
+INC0010160,Hardware,KB0006,matched,0.4833,not ready
+INC0011076,Hardware,KB0006,matched,0.4361,not ready
+INC0011362,HR and payroll,KB0012,matched,0.5592,not ready
+INC0011399,Access and accounts,KB0015,matched,0.4571,not ready
+INC0011566,Hardware,KB0006,linked,,not ready
+INC0011763,Access and accounts,KB0001,matched,0.3864,ready
+INC0011908,Network and remote access,,none,0.0,none
+INC0012010,Network and remote access,KB0011,matched,0.6535,not ready
+INC0012025,Network and remote access,KB0011,matched,0.6535,not ready
+INC0012127,Expenses and travel,KB0014,matched,0.5625,not ready
+INC0012277,HR and payroll,KB0012,matched,0.5592,not ready
+INC0012289,Hardware,KB0006,matched,0.4833,not ready
+INC0012329,Access and accounts,KB0001,matched,0.3161,ready
+INC0012379,Hardware,KB0006,matched,0.4819,not ready
+INC0012435,Email and calendar,KB0004,matched,0.4291,not ready
+INC0012527,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0012536,Hardware,KB0006,linked,,not ready
+INC0013053,Expenses and travel,,none,0.1387,none
+INC0013464,HR and payroll,KB0012,matched,0.4127,not ready
+INC0010095,Software,KB0010,linked,,ready
+INC0010495,Access and accounts,KB0001,matched,0.3864,ready
+INC0010583,Hardware,KB0006,matched,0.4833,not ready
+INC0010778,Network and remote access,,none,0.0691,none
+INC0011038,Access and accounts,KB0003,matched,0.4594,ready
+INC0011308,Access and accounts,KB0003,matched,0.4302,ready
+INC0011443,Hardware,KB0006,matched,0.3588,not ready
+INC0011628,Hardware,KB0008,matched,0.6204,ready
+INC0011660,Network and remote access,KB0011,matched,0.46,not ready
+INC0011958,Hardware,KB0007,matched,0.558,ready
+INC0012216,Access and accounts,KB0001,matched,0.3161,ready
+INC0012242,Hardware,KB0008,linked,,ready
+INC0012271,Email and calendar,KB0005,matched,0.5144,not ready
+INC0012290,Email and calendar,KB0004,matched,0.4291,not ready
+INC0012666,Access and accounts,KB0001,matched,0.3189,ready
+INC0012706,Expenses and travel,KB0014,linked,,not ready
+INC0012707,Hardware,KB0006,matched,0.4283,not ready
+INC0013160,Access and accounts,KB0003,linked,,ready
+INC0013285,Expenses and travel,KB0013,matched,0.5246,not ready
+INC0013488,Access and accounts,KB0003,linked,,ready

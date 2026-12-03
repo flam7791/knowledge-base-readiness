@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "note": "Every figure here is an ASSUMPTION to be agreed with the service owner and finance. None is measured.",
+  "currency": "EUR",
+  "loaded_cost_per_agent_hour": 55.0,
+  "deflection_rate": {"low": 0.10, "base": 0.20, "high": 0.30},
+  "deflection_rate_meaning": "Share of tickets on a topic with a ready article that a knowledge agent resolves without a person handling them.",
+  "agent_cost_per_conversation": 0.06,
+  "conversations_per_deflected_ticket": 2.0,
+  "build_cost": 15000.0,
+  "hours_to_fix_article": 3.0,
+  "hours_to_write_article": 6.0,
+  "maintenance_hours_per_article_per_year": 2.0
+}

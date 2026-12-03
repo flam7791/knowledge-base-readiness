@@ -1,0 +1,659 @@
+{
+  "meta": {
+    "tool": "kbready",
+    "version": "0.1.0",
+    "rules_version": "0.1.0",
+    "sample_data": true
+  },
+  "as_of": "2027-03-31",
+  "knowledge_base": {
+    "total": 15,
+    "ready": 5,
+    "fix": 6,
+    "not_usable": 4,
+    "ready_threshold": 90,
+    "by_rule": [
+      {
+        "rule": "R01",
+        "name": "Named owner",
+        "articles_failing": 1
+      },
+      {
+        "rule": "R02",
+        "name": "Reviewed recently",
+        "articles_failing": 4
+      },
+      {
+        "rule": "R03",
+        "name": "Published",
+        "articles_failing": 2
+      },
+      {
+        "rule": "R04",
+        "name": "Clear title",
+        "articles_failing": 3
+      },
+      {
+        "rule": "R05",
+        "name": "Answerable length",
+        "articles_failing": 1
+      },
+      {
+        "rule": "R06",
+        "name": "Steps for a task",
+        "articles_failing": 1
+      },
+      {
+        "rule": "R07",
+        "name": "Self-contained",
+        "articles_failing": 2
+      },
+      {
+        "rule": "R08",
+        "name": "No relative dates",
+        "articles_failing": 1
+      },
+      {
+        "rule": "R09",
+        "name": "No personal data or secrets",
+        "articles_failing": 2
+      },
+      {
+        "rule": "R10",
+        "name": "Acronyms defined",
+        "articles_failing": 1
+      },
+      {
+        "rule": "R11",
+        "name": "Not a duplicate",
+        "articles_failing": 1
+      }
+    ],
+    "articles": [
+      {
+        "id": "KB0001",
+        "title": "Reset your password",
+        "category": "Access and accounts",
+        "owner": "Identity team lead",
+        "status": "ready",
+        "score": 100,
+        "failed": []
+      },
+      {
+        "id": "KB0002",
+        "title": "Password reset",
+        "category": "Access and accounts",
+        "owner": "Identity team lead",
+        "status": "fix",
+        "score": 60,
+        "failed": [
+          {
+            "rule": "R02",
+            "name": "Reviewed recently",
+            "severity": "fix",
+            "reason": "last reviewed 1124 days ago (limit 365)"
+          },
+          {
+            "rule": "R04",
+            "name": "Clear title",
+            "severity": "fix",
+            "reason": "title has 2 word(s)"
+          },
+          {
+            "rule": "R11",
+            "name": "Not a duplicate",
+            "severity": "fix",
+            "reason": "near-duplicate of KB0001, which was reviewed more recently"
+          }
+        ]
+      },
+      {
+        "id": "KB0003",
+        "title": "Move multi-factor sign-in to a new phone",
+        "category": "Access and accounts",
+        "owner": "Identity team lead",
+        "status": "ready",
+        "score": 100,
+        "failed": []
+      },
+      {
+        "id": "KB0004",
+        "title": "Request access to a shared mailbox",
+        "category": "Email and calendar",
+        "owner": null,
+        "status": "fix",
+        "score": 70,
+        "failed": [
+          {
+            "rule": "R01",
+            "name": "Named owner",
+            "severity": "fix",
+            "reason": "no owner recorded"
+          },
+          {
+            "rule": "R06",
+            "name": "Steps for a task",
+            "severity": "fix",
+            "reason": "a task article without numbered steps"
+          }
+        ]
+      },
+      {
+        "id": "KB0005",
+        "title": "Calendar",
+        "category": "Email and calendar",
+        "owner": "Messaging team",
+        "status": "fix",
+        "score": 65,
+        "failed": [
+          {
+            "rule": "R02",
+            "name": "Reviewed recently",
+            "severity": "fix",
+            "reason": "last reviewed 421 days ago (limit 365)"
+          },
+          {
+            "rule": "R04",
+            "name": "Clear title",
+            "severity": "fix",
+            "reason": "title has 1 word(s)"
+          },
+          {
+            "rule": "R05",
+            "name": "Answerable length",
+            "severity": "fix",
+            "reason": "8 words (minimum 40)"
+          }
+        ]
+      },
+      {
+        "id": "KB0006",
+        "title": "Speed up a slow laptop",
+        "category": "Hardware",
+        "owner": "End-user computing lead",
+        "status": "fix",
+        "score": 75,
+        "failed": [
+          {
+            "rule": "R07",
+            "name": "Self-contained",
+            "severity": "fix",
+            "reason": "points outside itself: 'see attached'"
+          },
+          {
+            "rule": "R08",
+            "name": "No relative dates",
+            "severity": "fix",
+            "reason": "relative date(s): 'recently'"
+          }
+        ]
+      },
+      {
+        "id": "KB0007",
+        "title": "Connect a second monitor to a docking station",
+        "category": "Hardware",
+        "owner": "End-user computing lead",
+        "status": "ready",
+        "score": 100,
+        "failed": []
+      },
+      {
+        "id": "KB0008",
+        "title": "Add a network printer",
+        "category": "Hardware",
+        "owner": "End-user computing lead",
+        "status": "ready",
+        "score": 100,
+        "failed": []
+      },
+      {
+        "id": "KB0009",
+        "title": "How to request software",
+        "category": "Software",
+        "owner": "Software asset manager",
+        "status": "not usable",
+        "score": 85,
+        "failed": [
+          {
+            "rule": "R02",
+            "name": "Reviewed recently",
+            "severity": "fix",
+            "reason": "last reviewed 805 days ago (limit 365)"
+          },
+          {
+            "rule": "R03",
+            "name": "Published",
+            "severity": "blocker",
+            "reason": "status is retired"
+          }
+        ]
+      },
+      {
+        "id": "KB0010",
+        "title": "Fix audio and video in Teams calls",
+        "category": "Software",
+        "owner": "Collaboration team",
+        "status": "ready",
+        "score": 100,
+        "failed": []
+      },
+      {
+        "id": "KB0011",
+        "title": "Guest Wi-Fi for visitors",
+        "category": "Network and remote access",
+        "owner": "Network team",
+        "status": "not usable",
+        "score": 100,
+        "failed": [
+          {
+            "rule": "R09",
+            "name": "No personal data or secrets",
+            "severity": "blocker",
+            "reason": "contains a password or secret"
+          }
+        ]
+      },
+      {
+        "id": "KB0012",
+        "title": "Download your payslip from the HR portal",
+        "category": "HR and payroll",
+        "owner": "Payroll manager",
+        "status": "fix",
+        "score": 85,
+        "failed": [
+          {
+            "rule": "R02",
+            "name": "Reviewed recently",
+            "severity": "fix",
+            "reason": "last reviewed 659 days ago (limit 365)"
+          }
+        ]
+      },
+      {
+        "id": "KB0013",
+        "title": "Book business travel",
+        "category": "Expenses and travel",
+        "owner": "Travel coordinator",
+        "status": "not usable",
+        "score": 85,
+        "failed": [
+          {
+            "rule": "R07",
+            "name": "Self-contained",
+            "severity": "fix",
+            "reason": "points outside itself: 'contact me'"
+          },
+          {
+            "rule": "R09",
+            "name": "No personal data or secrets",
+            "severity": "blocker",
+            "reason": "contains a phone number"
+          }
+        ]
+      },
+      {
+        "id": "KB0014",
+        "title": "Expenses FAQ v2 FINAL",
+        "category": "Expenses and travel",
+        "owner": "Finance operations",
+        "status": "fix",
+        "score": 85,
+        "failed": [
+          {
+            "rule": "R04",
+            "name": "Clear title",
+            "severity": "fix",
+            "reason": "title has 4 word(s) and vague word(s): faq, final"
+          },
+          {
+            "rule": "R10",
+            "name": "Acronyms defined",
+            "severity": "fix",
+            "reason": "undefined acronym(s): ECF, TEM"
+          }
+        ]
+      },
+      {
+        "id": "KB0015",
+        "title": "Set up accounts for a new starter",
+        "category": "Access and accounts",
+        "owner": "Identity team lead",
+        "status": "not usable",
+        "score": 100,
+        "failed": [
+          {
+            "rule": "R03",
+            "name": "Published",
+            "severity": "blocker",
+            "reason": "status is draft"
+          }
+        ]
+      }
+    ]
+  },
+  "demand": {
+    "tickets": 2400,
+    "handle_hours": 588.6,
+    "linked_to_article": 613,
+    "coverage_pct": {
+      "ready": 38.4,
+      "not ready": 44.1,
+      "none": 17.5
+    },
+    "categories": [
+      {
+        "category": "Access and accounts",
+        "tickets": 662,
+        "handle_hours": 126.3,
+        "covered_ready_pct": 84.9,
+        "covered_not_ready_pct": 12.5,
+        "uncovered_pct": 2.6
+      },
+      {
+        "category": "Email and calendar",
+        "tickets": 216,
+        "handle_hours": 36.0,
+        "covered_ready_pct": 0.0,
+        "covered_not_ready_pct": 100.0,
+        "uncovered_pct": 0.0
+      },
+      {
+        "category": "Expenses and travel",
+        "tickets": 341,
+        "handle_hours": 78.1,
+        "covered_ready_pct": 0.0,
+        "covered_not_ready_pct": 62.8,
+        "uncovered_pct": 37.2
+      },
+      {
+        "category": "HR and payroll",
+        "tickets": 219,
+        "handle_hours": 58.9,
+        "covered_ready_pct": 0.0,
+        "covered_not_ready_pct": 67.1,
+        "uncovered_pct": 32.9
+      },
+      {
+        "category": "Hardware",
+        "tickets": 384,
+        "handle_hours": 120.8,
+        "covered_ready_pct": 61.5,
+        "covered_not_ready_pct": 38.5,
+        "uncovered_pct": 0.0
+      },
+      {
+        "category": "Network and remote access",
+        "tickets": 287,
+        "handle_hours": 81.6,
+        "covered_ready_pct": 0.0,
+        "covered_not_ready_pct": 28.9,
+        "uncovered_pct": 71.1
+      },
+      {
+        "category": "Software",
+        "tickets": 291,
+        "handle_hours": 87.0,
+        "covered_ready_pct": 42.6,
+        "covered_not_ready_pct": 57.4,
+        "uncovered_pct": 0.0
+      }
+    ],
+    "gaps": [
+      {
+        "category": "Network and remote access",
+        "terms": [
+          "vpn",
+          "laptop",
+          "remote"
+        ],
+        "tickets": 204,
+        "handle_hours": 73.4,
+        "example_tickets": [
+          "INC0010007",
+          "INC0010018",
+          "INC0010037"
+        ]
+      },
+      {
+        "category": "Expenses and travel",
+        "terms": [
+          "receipt",
+          "currency",
+          "rate"
+        ],
+        "tickets": 127,
+        "handle_hours": 37.6,
+        "example_tickets": [
+          "INC0010032",
+          "INC0010072",
+          "INC0010093"
+        ]
+      },
+      {
+        "category": "HR and payroll",
+        "terms": [
+          "leave",
+          "parental",
+          "paternity"
+        ],
+        "tickets": 72,
+        "handle_hours": 34.6,
+        "example_tickets": [
+          "INC0010060",
+          "INC0010061",
+          "INC0010087"
+        ]
+      },
+      {
+        "category": "Access and accounts",
+        "terms": [
+          "starting",
+          "employee",
+          "monday"
+        ],
+        "tickets": 17,
+        "handle_hours": 4.6,
+        "example_tickets": [
+          "INC0010042",
+          "INC0010202",
+          "INC0010362"
+        ]
+      }
+    ],
+    "fix_first": [
+      {
+        "id": "KB0006",
+        "title": "Speed up a slow laptop",
+        "status": "fix",
+        "tickets": 148,
+        "handle_hours": 64.3,
+        "rules": [
+          "R07",
+          "R08"
+        ]
+      },
+      {
+        "id": "KB0009",
+        "title": "How to request software",
+        "status": "not usable",
+        "tickets": 167,
+        "handle_hours": 55.3,
+        "rules": [
+          "R02",
+          "R03"
+        ]
+      },
+      {
+        "id": "KB0004",
+        "title": "Request access to a shared mailbox",
+        "status": "fix",
+        "tickets": 151,
+        "handle_hours": 27.2,
+        "rules": [
+          "R01",
+          "R06"
+        ]
+      },
+      {
+        "id": "KB0013",
+        "title": "Book business travel",
+        "status": "not usable",
+        "tickets": 110,
+        "handle_hours": 24.8,
+        "rules": [
+          "R07",
+          "R09"
+        ]
+      },
+      {
+        "id": "KB0012",
+        "title": "Download your payslip from the HR portal",
+        "status": "fix",
+        "tickets": 147,
+        "handle_hours": 24.2,
+        "rules": [
+          "R02"
+        ]
+      }
+    ],
+    "months_covered": 6.02
+  },
+  "business_case": {
+    "status": "estimate",
+    "label": "ESTIMATE from measured ticket demand and the assumptions below; nothing here is a measured saving.",
+    "currency": "EUR",
+    "measured": {
+      "tickets_in_file": 2400,
+      "months_covered": 6.02
+    },
+    "assumptions": {
+      "currency": "EUR",
+      "loaded_cost_per_agent_hour": 55.0,
+      "deflection_rate": {
+        "low": 0.1,
+        "base": 0.2,
+        "high": 0.3
+      },
+      "agent_cost_per_conversation": 0.06,
+      "conversations_per_deflected_ticket": 2.0,
+      "build_cost": 15000.0,
+      "hours_to_fix_article": 3.0,
+      "hours_to_write_article": 6.0,
+      "maintenance_hours_per_article_per_year": 2.0
+    },
+    "deflection_rate_meaning": "Share of tickets on a topic with a ready article that a knowledge agent resolves without a person handling them.",
+    "scopes": {
+      "as_is": {
+        "tickets_in_scope_per_year": 1838,
+        "handle_hours_in_scope_per_year": 372,
+        "articles_in_scope": 5,
+        "content_hours_one_off": 0.0,
+        "one_off_cost": 15000,
+        "maintenance_cost_per_year": 550,
+        "scenarios": {
+          "low": {
+            "deflection_rate_pct": 10.0,
+            "tickets_deflected_per_year": 184,
+            "hours_saved_per_year": 37,
+            "benefit_per_year": 2048,
+            "agent_run_cost_per_year": 22,
+            "net_first_year": -13524,
+            "payback_months": 122.0
+          },
+          "base": {
+            "deflection_rate_pct": 20.0,
+            "tickets_deflected_per_year": 368,
+            "hours_saved_per_year": 74,
+            "benefit_per_year": 4095,
+            "agent_run_cost_per_year": 44,
+            "net_first_year": -11499,
+            "payback_months": 51.4
+          },
+          "high": {
+            "deflection_rate_pct": 30.0,
+            "tickets_deflected_per_year": 551,
+            "hours_saved_per_year": 112,
+            "benefit_per_year": 6143,
+            "agent_run_cost_per_year": 66,
+            "net_first_year": -9473,
+            "payback_months": 32.6
+          }
+        }
+      },
+      "after_fixes": {
+        "tickets_in_scope_per_year": 3279,
+        "handle_hours_in_scope_per_year": 763,
+        "articles_in_scope": 10,
+        "content_hours_one_off": 15.0,
+        "one_off_cost": 15825,
+        "maintenance_cost_per_year": 1100,
+        "scenarios": {
+          "low": {
+            "deflection_rate_pct": 10.0,
+            "tickets_deflected_per_year": 328,
+            "hours_saved_per_year": 76,
+            "benefit_per_year": 4194,
+            "agent_run_cost_per_year": 39,
+            "net_first_year": -12770,
+            "payback_months": 62.2
+          },
+          "base": {
+            "deflection_rate_pct": 20.0,
+            "tickets_deflected_per_year": 656,
+            "hours_saved_per_year": 153,
+            "benefit_per_year": 8389,
+            "agent_run_cost_per_year": 79,
+            "net_first_year": -8615,
+            "payback_months": 26.3
+          },
+          "high": {
+            "deflection_rate_pct": 30.0,
+            "tickets_deflected_per_year": 984,
+            "hours_saved_per_year": 229,
+            "benefit_per_year": 12583,
+            "agent_run_cost_per_year": 118,
+            "net_first_year": -4460,
+            "payback_months": 16.7
+          }
+        }
+      },
+      "after_gaps": {
+        "tickets_in_scope_per_year": 4116,
+        "handle_hours_in_scope_per_year": 1062,
+        "articles_in_scope": 14,
+        "content_hours_one_off": 39.0,
+        "one_off_cost": 17145,
+        "maintenance_cost_per_year": 1540,
+        "scenarios": {
+          "low": {
+            "deflection_rate_pct": 10.0,
+            "tickets_deflected_per_year": 412,
+            "hours_saved_per_year": 106,
+            "benefit_per_year": 5841,
+            "agent_run_cost_per_year": 49,
+            "net_first_year": -12893,
+            "payback_months": 48.4
+          },
+          "base": {
+            "deflection_rate_pct": 20.0,
+            "tickets_deflected_per_year": 823,
+            "hours_saved_per_year": 212,
+            "benefit_per_year": 11682,
+            "agent_run_cost_per_year": 99,
+            "net_first_year": -7102,
+            "payback_months": 20.5
+          },
+          "high": {
+            "deflection_rate_pct": 30.0,
+            "tickets_deflected_per_year": 1235,
+            "hours_saved_per_year": 319,
+            "benefit_per_year": 17523,
+            "agent_run_cost_per_year": 148,
+            "net_first_year": -1310,
+            "payback_months": 13.0
+          }
+        }
+      }
+    }
+  }
+}

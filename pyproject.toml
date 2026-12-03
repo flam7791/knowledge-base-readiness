@@ -1,0 +1,15 @@
+[project]
+name = "kbready"
+version = "0.1.0"
+description = "Knowledge-base readiness for AI agents: readiness rules, ticket demand coverage, gaps, fix-first list and a labelled business case."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Flavio Mericio"}]
+dependencies = []
+
+[project.scripts]
+kbready = "kbready.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
