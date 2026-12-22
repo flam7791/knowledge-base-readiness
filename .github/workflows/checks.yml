@@ -34,5 +34,9 @@ jobs:
         run: python evals/check_note.py reports/example/facts.json reports/example/note.md data/sample/tickets.csv
       - name: Skill limits
         run: python tools/check_limits.py --platform claude-skill agent/readiness-brief
+      - name: Engineering standards (ai-engineering-framework)
+        run: |
+          pip install "git+https://github.com/flam7791/ai-engineering-framework@v0.3.0"
+          aief check --strict .
       - name: Scrub for internal material
         run: python tools/scrub_check.py .

@@ -71,6 +71,8 @@ Check any draft before it goes out: `python evals/check_note.py reports/latest/f
 
 ## Running it in production
 
+Intended use, failure modes and human oversight are in the [system card](SYSTEM_CARD.md).
+
 Designed for production; operated as a prototype. [OPERATIONS.md](OPERATIONS.md) sets out the sample operating model: a release gate before the first note reaches a service owner (assumptions agreed with finance, matching audited on a sample of tickets), a monthly re-run that tracks coverage as articles are fixed, every confirmed failure becoming a regression case, and a runbook for the incident that matters most here: a secret or a person's details reaching a note or an agent's answer.
 
 ## Design decisions
