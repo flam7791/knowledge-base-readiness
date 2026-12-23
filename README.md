@@ -1,10 +1,16 @@
 # knowledge-base-readiness
 
-**Before anyone builds an AI agent on a knowledge base: which articles an agent can safely answer from, which demand has no article at all, which fixes pay back first, and whether the business case holds under cautious assumptions. Rules as code, service-desk tickets as the measure of demand, and an agent that drafts the service owner's decision note.**
+[![checks](https://github.com/flam7791/knowledge-base-readiness/actions/workflows/checks.yml/badge.svg)](https://github.com/flam7791/knowledge-base-readiness/actions/workflows/checks.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 
-## The problem
+**Is this knowledge base ready for an AI agent? Find out before building one.**
 
-Most knowledge agents fail on the content, not the model. The articles are stale, written for people who can open the attachment, duplicated in three versions that disagree, or missing for the questions people actually ask. A pilot is launched, answers are wrong, trust goes, and the conclusion is "AI does not work here". The question to answer first is cheaper and more useful: is this knowledge base ready, where is the demand it misses, and what would it take to make an agent worth it?
+**The problem.** Most knowledge agents fail on the content, not the model: articles are stale, duplicated, or missing for the questions people really ask.
+
+![Service-desk example: 5 of 15 articles are ready, and the business case says not yet](docs/img/result.png)
+
+**The result.** Service-desk tickets show what people need; rules show which articles can answer it. In the example, building now would pay back in 31 months, and after nine content fixes in about a year.
+
+> Independent project. Every organisation in it is fictional and all data is synthetic.
 
 ## What it does
 
@@ -94,6 +100,4 @@ More in [docs/design-decisions.md](docs/design-decisions.md).
 
 ## Author
 
-Built by Flavio ([@flam7791](https://github.com/flam7791)), a Certified Data Management Professional (CDMP) who designs knowledge, information and AI governance for large organisations and builds AI automation for SMEs.
-
-MIT licence.
+Built by Flavio ([@flam7791](https://github.com/flam7791)). MIT licence.
